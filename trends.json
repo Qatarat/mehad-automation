@@ -540,15 +540,15 @@
       "pass_rate": "50.4%"
     },
     {
-      "run_number": 288,
-      "run_url": "https://github.com/Qatarat/mehad-automation/actions/runs/47026420447",
-      "timestamp": "2026-12-03T04:30:48.449586Z",
-      "passed": 1700,
-      "failed": 2349,
-      "total": 4049,
-      "actual_tests_run": 4049,
-      "bugs": 2349,
-      "pass_rate": "42.0%"
+      "run_number": 289,
+      "run_url": "https://github.com/Qatarat/mehad-automation/actions/runs/47269796908",
+      "timestamp": "2026-12-04T05:35:47.666276Z",
+      "passed": 2628,
+      "failed": 2324,
+      "total": 4952,
+      "actual_tests_run": 4952,
+      "bugs": 2324,
+      "pass_rate": "53.1%"
     }
   ],
   "fingerprints": {
@@ -623,7 +623,7 @@
     },
     "9252bcf5ad3d": {
       "first_seen_run": 19,
-      "last_seen_run": 288,
+      "last_seen_run": 289,
       "runs_seen": [
         108,
         113,
@@ -654,12 +654,12 @@
         163,
         164,
         165,
-        288
+        289
       ]
     },
     "01cd6b2d1b53": {
       "first_seen_run": 19,
-      "last_seen_run": 288,
+      "last_seen_run": 289,
       "runs_seen": [
         108,
         113,
@@ -690,7 +690,7 @@
         163,
         164,
         165,
-        288
+        289
       ]
     },
     "3fb581456488": {
@@ -792,7 +792,7 @@
     },
     "d89a19962de5": {
       "first_seen_run": 19,
-      "last_seen_run": 288,
+      "last_seen_run": 289,
       "runs_seen": [
         108,
         113,
@@ -823,12 +823,12 @@
         163,
         164,
         165,
-        288
+        289
       ]
     },
     "c0c999130a00": {
       "first_seen_run": 19,
-      "last_seen_run": 288,
+      "last_seen_run": 289,
       "runs_seen": [
         108,
         113,
@@ -859,12 +859,12 @@
         163,
         164,
         165,
-        288
+        289
       ]
     },
     "01585086b351": {
       "first_seen_run": 19,
-      "last_seen_run": 288,
+      "last_seen_run": 289,
       "runs_seen": [
         58,
         59,
@@ -895,12 +895,12 @@
         113,
         115,
         116,
-        288
+        289
       ]
     },
     "de41860e2619": {
       "first_seen_run": 19,
-      "last_seen_run": 288,
+      "last_seen_run": 289,
       "runs_seen": [
         61,
         62,
@@ -931,12 +931,12 @@
         97,
         99,
         120,
-        288
+        289
       ]
     },
     "61bdca766f4e": {
       "first_seen_run": 19,
-      "last_seen_run": 288,
+      "last_seen_run": 289,
       "runs_seen": [
         108,
         113,
@@ -967,12 +967,12 @@
         163,
         164,
         165,
-        288
+        289
       ]
     },
     "046ef2e7920e": {
       "first_seen_run": 22,
-      "last_seen_run": 288,
+      "last_seen_run": 289,
       "runs_seen": [
         108,
         113,
@@ -1003,7 +1003,7 @@
         163,
         164,
         165,
-        288
+        289
       ]
     },
     "236233a5f1e7": {
@@ -1080,17 +1080,16 @@
     },
     "8051c8d53756": {
       "first_seen_run": 25,
-      "last_seen_run": 288,
+      "last_seen_run": 140,
       "runs_seen": [
         25,
         85,
-        140,
-        288
+        140
       ]
     },
     "318b5b7cebe6": {
       "first_seen_run": 26,
-      "last_seen_run": 288,
+      "last_seen_run": 289,
       "runs_seen": [
         108,
         113,
@@ -1121,7 +1120,7 @@
         163,
         164,
         165,
-        288
+        289
       ]
     },
     "533ca8e32f99": {
@@ -1191,8 +1190,9 @@
     },
     "52c7810d02ae": {
       "first_seen_run": 43,
-      "last_seen_run": 288,
+      "last_seen_run": 99,
       "runs_seen": [
+        63,
         64,
         65,
         66,
@@ -1221,8 +1221,7 @@
         95,
         96,
         97,
-        99,
-        288
+        99
       ]
     },
     "2d6417a982e3": {
@@ -1655,7 +1654,7 @@
     },
     "8ca35425dc86": {
       "first_seen_run": 68,
-      "last_seen_run": 165,
+      "last_seen_run": 289,
       "runs_seen": [
         68,
         137,
@@ -1669,7 +1668,8 @@
         162,
         163,
         164,
-        165
+        165,
+        289
       ]
     },
     "658b3916bc1d": {
@@ -2170,42 +2170,7 @@
     },
     "1ed052ee1522": {
       "first_seen_run": 108,
-      "last_seen_run": 165,
-      "runs_seen": [
-        108,
-        113,
-        115,
-        116,
-        117,
-        118,
-        119,
-        120,
-        122,
-        123,
-        125,
-        127,
-        128,
-        129,
-        130,
-        132,
-        135,
-        137,
-        155,
-        156,
-        157,
-        158,
-        159,
-        160,
-        161,
-        162,
-        163,
-        164,
-        165
-      ]
-    },
-    "92b5903f61b4": {
-      "first_seen_run": 108,
-      "last_seen_run": 288,
+      "last_seen_run": 289,
       "runs_seen": [
         108,
         113,
@@ -2236,7 +2201,43 @@
         163,
         164,
         165,
-        288
+        289
+      ]
+    },
+    "92b5903f61b4": {
+      "first_seen_run": 108,
+      "last_seen_run": 289,
+      "runs_seen": [
+        108,
+        113,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        122,
+        123,
+        125,
+        127,
+        128,
+        129,
+        130,
+        132,
+        135,
+        137,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        289
       ]
     },
     "1b38ec907c90": {
@@ -2437,41 +2438,55 @@
         165
       ]
     },
-    "a5fb68cd9244": {
-      "first_seen_run": 288,
-      "last_seen_run": 288,
+    "4c14a1979e56": {
+      "first_seen_run": 289,
+      "last_seen_run": 289,
       "runs_seen": [
-        288
+        289
+      ]
+    },
+    "c928eec8deb5": {
+      "first_seen_run": 289,
+      "last_seen_run": 289,
+      "runs_seen": [
+        289
+      ]
+    },
+    "a5fb68cd9244": {
+      "first_seen_run": 289,
+      "last_seen_run": 289,
+      "runs_seen": [
+        289
+      ]
+    },
+    "d745e4939338": {
+      "first_seen_run": 289,
+      "last_seen_run": 289,
+      "runs_seen": [
+        289
       ]
     },
     "160140a0210a": {
-      "first_seen_run": 288,
-      "last_seen_run": 288,
+      "first_seen_run": 289,
+      "last_seen_run": 289,
       "runs_seen": [
-        288
+        289
       ]
     },
-    "465027ea3b23": {
-      "first_seen_run": 288,
-      "last_seen_run": 288,
+    "e45bdd5361c1": {
+      "first_seen_run": 289,
+      "last_seen_run": 289,
       "runs_seen": [
-        288
+        289
       ]
     },
-    "b84d83799e1a": {
-      "first_seen_run": 288,
-      "last_seen_run": 288,
+    "b5b2905540bb": {
+      "first_seen_run": 289,
+      "last_seen_run": 289,
       "runs_seen": [
-        288
-      ]
-    },
-    "4c14a1979e56": {
-      "first_seen_run": 288,
-      "last_seen_run": 288,
-      "runs_seen": [
-        288
+        289
       ]
     }
   },
-  "max_total_tests": 4749
+  "max_total_tests": 4952
 }
