@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
-<title>Mehad QA — Run #297 · 2026-12-12 19:48:44</title>
+<title>Mehad QA — Run #298 · 2026-12-13 19:21:24</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet"/>
@@ -538,7 +538,7 @@ ol.steps li{margin-bottom:5px}
   <div class="crumbs">
     <a href="index.html">Mehad QA</a>
     <span class="sep">/</span>
-    <span class="current">Run #297</span>
+    <span class="current">Run #298</span>
   </div>
   <button class="btn primary" onclick="window.print()">Export PDF</button>
 </nav>
@@ -553,38 +553,38 @@ ol.steps li{margin-bottom:5px}
 <!-- ── Run header ── -->
 <section class="commit">
   <div class="badge-row">
-    <span class="pill run">Run #297</span>
+    <span class="pill run">Run #298</span>
     <span class="pill">dev.mehadedu.com/en</span>
-    <span class="pill ok">Ready for production</span>
+    <span class="pill fail">Needs review</span>
   </div>
-  <h1>all 4 tests passed</h1>
+  <h1>50.0% — 2 test(s) need attention</h1>
   <div class="commit-meta">
-    <span><b>Date:</b> 2026-12-12 19:48:44</span>
+    <span><b>Date:</b> 2026-12-13 19:21:24</span>
     <span><b>Model:</b> unknown</span>
     <span><b>Specs:</b> 1</span>
     <span><b>Tests:</b> 4</span>
   </div>
-  <p style="font-size:13px;color:var(--ink-2);margin-bottom:16px">AI-driven spec validation completed successfully on https://dev.mehadedu.com/en. All 4 tests passed across 1 spec(s).</p>
-  <span class="stamp pass-stamp">Ready</span>
+  <p style="font-size:13px;color:var(--ink-2);margin-bottom:16px">AI-driven spec validation completed on https://dev.mehadedu.com/en. 0 critical, 0 high, 2 medium, 0 low priority bugs found across 1 spec(s).</p>
+  <span class="stamp ">Review</span>
 </section>
 
 <!-- ── Quality overview ── -->
 <section class="card">
   <div class="card-head">
     <h4>Quality Overview</h4>
-    <span style="font-size:12px;color:var(--ink-3)">4/4 passing</span>
+    <span style="font-size:12px;color:var(--ink-3)">2/4 passing</span>
   </div>
   <div class="card-body">
     <div class="diff-rows">
-      <div class="diff-row up">
-        <span class="sym">+</span>
+      <div class="diff-row add">
+        <span class="sym">−</span>
         <span class="lbl">Pass rate</span>
-        <span class="val">100.0%</span>
+        <span class="val">50.0%</span>
       </div>
-      <div class="diff-row neutral">
-        <span class="sym">·</span>
+      <div class="diff-row add">
+        <span class="sym">+</span>
         <span class="lbl">Failing tests</span>
-        <span class="val">0</span>
+        <span class="val">2</span>
       </div>
       <div class="diff-row neutral">
         <span class="sym">·</span>
@@ -614,7 +614,7 @@ ol.steps li{margin-bottom:5px}
   </div>
   <div class="pstrip-item p2">
     <div class="pstrip-label">P2 Medium</div>
-    <div class="pstrip-val">0</div>
+    <div class="pstrip-val">2</div>
     <div class="pstrip-sla">Current sprint</div>
   </div>
   <div class="pstrip-item p3">
@@ -631,9 +631,9 @@ ol.steps li{margin-bottom:5px}
 
 <!-- ── Spec trace waterfall ── -->
 <section class="card">
-  <div class="card-head"><h4>Spec Trace</h4><span style="font-size:12px;color:var(--ink-3)">1/1 specs clean</span></div>
+  <div class="card-head"><h4>Spec Trace</h4><span style="font-size:12px;color:var(--ink-3)">0/1 specs clean</span></div>
   <div class="trace-axis"><span>Spec</span><span>Tests run</span></div>
-  <div class="trace-row"><span class="nm" title="qa18_network">qa18_network</span><div class="lane"><div class="trace-bar pass" style="width:100%">4</div></div></div>
+  <div class="trace-row"><span class="nm" title="qa18_network">qa18_network</span><div class="lane"><div class="trace-bar fail" style="width:100%">4</div></div></div>
 </section>
 
 <!-- ── All tests ── -->
@@ -641,23 +641,405 @@ ol.steps li{margin-bottom:5px}
   <div class="card-head"><h4>All Tests</h4><span style="font-size:12px;color:var(--ink-3)">4 total</span></div>
   <div class="tests-tools">
     <span class="chip active" data-tf="all">All (4)</span>
-    <span class="chip fail" data-tf="failed">Failed (0)</span>
-    <span class="chip pass" data-tf="passed">Passed (4)</span>
+    <span class="chip fail" data-tf="failed">Failed (2)</span>
+    <span class="chip pass" data-tf="passed">Passed (2)</span>
     <span class="chip" data-tf="p0">P0</span>
     <span class="chip" data-tf="p1">P1</span>
     <input id="testSearch" type="text" placeholder="Search tests…"/>
   </div>
   <div id="tests-body">
-    <div class="group" data-spec="qa18_network"><div class="group-head"><span class="chev">▶</span><span class="gtag">qa18_network</span><span class="count">4 pass · 0 fail</span></div><div class="group-body"><div class="test" data-outcome="pass"><div class="test-row"><span class="chev">▶</span><div class="statdot pass">✓</div><div class="name-cell"><div class="tname">test_qa18_offline_does_not_crash_page</div></div></div><div class="pass-body"><dl class="pass-fields"><dt>Test function</dt><dd>test_qa18_offline_does_not_crash_page</dd><dt>What it checks</dt><dd>Going offline mid-session must not produce uncaught JS errors.</dd><dt>Test data</dt><dd>BASE_URL</dd><dt>Duration</dt><dd>7.73s</dd></dl></div></div><div class="test" data-outcome="pass"><div class="test-row"><span class="chev">▶</span><div class="statdot pass">✓</div><div class="name-cell"><div class="tname">test_qa18_blocked_api_shows_no_white_screen</div></div></div><div class="pass-body"><dl class="pass-fields"><dt>Test function</dt><dd>test_qa18_blocked_api_shows_no_white_screen</dd><dt>What it checks</dt><dd>If the main API is unreachable, the page must still render
+    <div class="group" data-spec="qa18_network"><div class="group-head"><span class="chev">▶</span><span class="gtag">qa18_network</span><span class="count">2 pass · 2 fail</span></div><div class="group-body"><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa18_blocked_api_shows_no_white_screen</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2026-12-13 19:21:22</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-18 -001">QA-18 -001</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">If the main API is unreachable, the page must still render
 SOMETHING (loader, error message, fallback content) — never a
-completely blank white page.</dd><dt>Test data</dt><dd>BASE_URL</dd><dt>Duration</dt><dd>7.22s</dd></dl></div></div><div class="test" data-outcome="pass"><div class="test-row"><span class="chev">▶</span><div class="statdot pass">✓</div><div class="name-cell"><div class="tname">test_qa18_slow_network_does_not_show_partial_data</div></div></div><div class="pass-body"><dl class="pass-fields"><dt>Test function</dt><dd>test_qa18_slow_network_does_not_show_partial_data</dd><dt>What it checks</dt><dd>3G-throttled load must not display half-rendered components
-(e.g., 'undefined' user names from partial data).</dd><dt>Test data</dt><dd>BASE_URL</dd><dt>Duration</dt><dd>10.26s</dd></dl></div></div><div class="test" data-outcome="pass"><div class="test-row"><span class="chev">▶</span><div class="statdot pass">✓</div><div class="name-cell"><div class="tname">test_qa18_5xx_response_shown_friendly</div></div></div><div class="pass-body"><dl class="pass-fields"><dt>Test function</dt><dd>test_qa18_5xx_response_shown_friendly</dd><dt>What it checks</dt><dd>If a backend route returns 500, the user-facing page should
-not display a raw stacktrace or framework debug page.</dd><dt>Test data</dt><dd>BASE_URL</dd><dt>Duration</dt><dd>5.48s</dd></dl></div></div></div></div>
+completely blank white page — verified against https://dev.mehadedu.com/en.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">If the main API is unreachable, the page must still render</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">The test could not load the page within 15000ms — the server is too slow or unreachable.</div></div></div><button class="trace-toggle" onclick="var w=this.nextElementSibling;w.style.display=w.style.display==='block'?'none':'block';this.querySelector('.arr').textContent=w.style.display==='block'?'▼':'▶';"><span>Traceback / Error</span><span class="arr">▶</span></button><div style="display:none"><div class="codebox">           ^^^^^^^^^^^^
+E   playwright._impl._errors.TimeoutError: Page.goto: Timeout 15000ms exceeded.
+E   Call log:
+E     - navigating to &quot;https://dev.mehadedu.com/en&quot;, waiting until &quot;domcontentloaded&quot;
+
+tests/test_qa_comprehensive.py:3602: in test_qa18_blocked_api_shows_no_white_screen
+    page.goto(BASE_URL, wait_until=&quot;domcontentloaded&quot;, timeout=15000)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/sync_api/_generated.py:18793: in goto
+    self._sync(
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/page.py:600: in goto
+    return await self._main_frame.goto(
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/frame.py:217: in goto
+    await self._channel.goto(
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/channel_owner.py:410: in _mapped
+    return mapper(await awaitable)
+                  ^^^^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/channel_owner.py:394: in finish
+    raise e from None
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/channel_owner.py:353: in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/utils/zones.py:58: in run_async
+    return await func()
+           ^^^^^^^^^^^^
+E   playwright._impl._errors.TimeoutError: Page.goto: Timeout 15000ms exceeded.
+E   Call log:
+E     - navigating to &quot;https://dev.mehadedu.com/en&quot;, waiting until &quot;domcontentloaded&quot;</div></div></div></div><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa18_5xx_response_shown_friendly</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2026-12-13 19:21:22</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-18 -002">QA-18 -002</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">If a backend route returns 500, the user-facing page should
+not display a raw stacktrace or framework debug page — verified against https://dev.mehadedu.com/en.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">If a backend route returns 500, the user-facing page should</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">Browser automation error (TargetClosedError): &quot;Page.wait_for_timeout: Target page, context or browser has been closed&quot; while running route callback.
+Consider awaiting `page.unroute_all(behavior='ignoreErrors')`
+before the end of the test to ignore remaining routes in flight.
+tests/test_qa_comprehensive.py:3616: in slow
+    page.wait_for_timeout(200)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/sync_api/_generated.py:21670: in wait_for_timeout
+    self._sync(self._impl_obj.wait_for_timeout(timeout=to_milliseconds(timeout)))
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/page.py:1602: in wait_for_timeout
+    return await self._main_frame.wait_for_timeout(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/frame.py:1184: in wait_for_timeout
+    await self._channel.waitForTimeout(waitTimeout=timeout, timeout=NO_TIMEOUT)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/channel_owner.py:394: in finish
+    raise e from None
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/channel_owner.py:353: in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/utils/zones.py:58: in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.TargetClosedError: Page.wait_for_timeout: Target page, context or browser has been closed
+
+During handling of the above exception, another exception occurred:
+tests/test_qa_comprehensive.py:3616: in slow
+    page.wait_for_timeout(200)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/sync_api/_generated.py:21670: in wait_for_timeout
+    self._sync(self._impl_obj.wait_for_timeout(timeout=to_milliseconds(timeout)))
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/page.py:1602: in wait_for_timeout
+    return await self._main_frame.wait_for_timeout(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/frame.py:1184: in wait_for_timeout
+    await self._channel.waitForTimeout(waitTimeout=timeout, timeout=NO_TIMEOUT)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/channel_owner.py:394: in finish
+    raise e from None
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/channel_owner.py:353: in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/utils/zones.py:58: in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.TargetClosedError: &quot;Page.wait_for_timeout: Target page, context or browser has been closed&quot; while running route callback.
+Consider awaiting `page.unroute_all(behavior='ignoreErrors')`
+before the end of the test to ignore remaining routes in flight.</div></div></div><button class="trace-toggle" onclick="var w=this.nextElementSibling;w.style.display=w.style.display==='block'?'none':'block';this.querySelector('.arr').textContent=w.style.display==='block'?'▼':'▶';"><span>Traceback / Error</span><span class="arr">▶</span></button><div style="display:none"><div class="codebox">           ^^^^^^^^^^^^
+E   playwright._impl._errors.TargetClosedError: &quot;Page.wait_for_timeout: Target page, context or browser has been closed&quot; while running route callback.
+E   Consider awaiting `page.unroute_all(behavior='ignoreErrors')`
+E   before the end of the test to ignore remaining routes in flight.
+
+tests/test_qa_comprehensive.py:3616: in slow
+    page.wait_for_timeout(200)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/sync_api/_generated.py:21670: in wait_for_timeout
+    self._sync(self._impl_obj.wait_for_timeout(timeout=to_milliseconds(timeout)))
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/page.py:1602: in wait_for_timeout
+    return await self._main_frame.wait_for_timeout(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/frame.py:1184: in wait_for_timeout
+    await self._channel.waitForTimeout(waitTimeout=timeout, timeout=NO_TIMEOUT)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/channel_owner.py:394: in finish
+    raise e from None
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/channel_owner.py:353: in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/utils/zones.py:58: in run_async
+    return await func()
+           ^^^^^^^^^^^^
+E   playwright._impl._errors.TargetClosedError: Page.wait_for_timeout: Target page, context or browser has been closed
+
+During handling of the above exception, another exception occurred:
+tests/test_qa_comprehensive.py:3616: in slow
+    page.wait_for_timeout(200)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/sync_api/_generated.py:21670: in wait_for_timeout
+    self._sync(self._impl_obj.wait_for_timeout(timeout=to_milliseconds(timeout)))
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/page.py:1602: in wait_for_timeout
+    return await self._main_frame.wait_for_timeout(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</div></div></div></div><div class="test" data-outcome="pass"><div class="test-row"><span class="chev">▶</span><div class="statdot pass">✓</div><div class="name-cell"><div class="tname">test_qa18_offline_does_not_crash_page</div></div></div><div class="pass-body"><dl class="pass-fields"><dt>Test function</dt><dd>test_qa18_offline_does_not_crash_page</dd><dt>What it checks</dt><dd>Going offline mid-session must not produce uncaught JS errors.</dd><dt>Test data</dt><dd>BASE_URL</dd><dt>Duration</dt><dd>8.98s</dd></dl></div></div><div class="test" data-outcome="pass"><div class="test-row"><span class="chev">▶</span><div class="statdot pass">✓</div><div class="name-cell"><div class="tname">test_qa18_slow_network_does_not_show_partial_data</div></div></div><div class="pass-body"><dl class="pass-fields"><dt>Test function</dt><dd>test_qa18_slow_network_does_not_show_partial_data</dd><dt>What it checks</dt><dd>3G-throttled load must not display half-rendered components
+(e.g., 'undefined' user names from partial data).</dd><dt>Test data</dt><dd>BASE_URL</dd><dt>Duration</dt><dd>20.01s</dd></dl></div></div></div></div>
   </div>
 </section>
 
 <!-- ── Bug tickets ── -->
-<section class="card" id="bugs"><div class="card-head"><h4>Bug Tickets</h4><span style="font-size:12px;color:var(--ok)">0 bugs found</span></div><div class="card-body" style="text-align:center;color:var(--ok);padding:32px">No bugs detected — all tests passed.</div></section>
+<section class="card" id="bugs"><div class="card-head"><h4>Bug Tickets</h4><span style="font-size:12px;color:var(--ink-3)">2 total</span></div><div class="card-body" style="padding:0">
+<section class="card">
+  <div class="card-head"><h4>Root-Cause Summary</h4><span style="font-size:12px;color:var(--ink-3)">2 clusters</span></div>
+  <div class="card-body">
+    <div class="cluster-headline">2 bug ticket(s) → <strong>2 unique root cause(s)</strong></div>
+    <div class="cluster-list">
+<div class="cluster-row">
+  <div class="cluster-meta">
+    <span class="badge MEDIUM">MEDIUM</span>
+    <span class="badge P2">P2</span>
+    <span class="cluster-count">1x affected</span>
+    
+  </div>
+  <div class="cluster-title">Uncategorized failure</div>
+  <div class="cluster-tickets"><a href="#QA-18 -001" class="cluster-bug-link">QA-18 -001</a></div>
+</div>
+<div class="cluster-row">
+  <div class="cluster-meta">
+    <span class="badge MEDIUM">MEDIUM</span>
+    <span class="badge P2">P2</span>
+    <span class="cluster-count">1x affected</span>
+    
+  </div>
+  <div class="cluster-title">Uncategorized failure</div>
+  <div class="cluster-tickets"><a href="#QA-18 -002" class="cluster-bug-link">QA-18 -002</a></div>
+</div></div>
+    <div class="cluster-help">
+      Bugs sharing a root cause are grouped here. Click any ticket ID to jump to its full bug card.
+    </div>
+  </div>
+</section><div id="bug-list" style="padding:20px">
+<div class="bug-card" id="QA-18 -001" data-priority="P2">
+  <div class="bug-card-hdr">
+    <div>
+      <div class="left">
+        <span class="bug-id">QA-18 -001</span>
+        <span class="badge MEDIUM">MEDIUM</span>
+        <span class="badge P2">P2</span>
+        
+      </div>
+      <div class="bug-title">Failed: Test qa18 blocked api shows no white screen</div>
+      <div class="bug-meta">
+        <span><a href="https://dev.mehadedu.com/en" target="_blank">https://dev.mehadedu.com/en</a></span>
+        <span><code>test_qa18_blocked_api_shows_no_white_screen</code></span>
+        <span>2026-12-13 19:21:22</span>
+        <span>15.01s</span>
+        
+        
+      </div>
+    </div>
+  </div>
+  <div class="bug-body">
+    
+    
+<div class="info-block analysis" style="margin-bottom:16px">
+  <div class="ib-label">What this test was checking</div>
+  <div>If the main API is unreachable, the page must still render
+SOMETHING (loader, error message, fallback content) — never a
+completely blank white page — verified against https://dev.mehadedu.com/en.</div>
+</div>
+    
+<div class="info-block analysis" style="margin-bottom:16px">
+  <div class="ib-label">Test data used</div>
+  <div style="font-family:var(--mono);color:var(--accent);font-size:12px">BASE_URL</div>
+</div>
+    
+<div style="margin-bottom:16px">
+  <div style="font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.6px;
+              color:var(--ink-3);margin-bottom:8px">Steps to Reproduce</div>
+  <ol class="steps"><li>Open a browser and go to https://dev.mehadedu.com/en</li><li>Observe the result: it does NOT match what the test expected (see Actual Behavior)</li></ol>
+</div>
+    
+<div class="two-col">
+  <div class="info-block expected">
+    <div class="ib-label">What should happen</div>
+    <div>If the main API is unreachable, the page must still render</div>
+  </div>
+  <div class="info-block actual">
+    <div class="ib-label">What actually happened</div>
+    <div>The test could not load the page within 15000ms — the server is too slow or unreachable.</div>
+  </div>
+</div>
+    
+<div class="shot-wrap">
+  <div class="shot-label">Proof of Concept — Screenshot</div>
+  <img class="screenshot" src="data:image/png;base64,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rXr2s695+csPWzPm4s9/fp97BlatGli1avnFF5/yqld96yd+YuLee+/76EdP/4VfqFPu+le8oj8Ar3nhC3tD2R/427+tP+iM3nTTovPOq68p/R+Puutfu3bkrLPGbrstIlY85Sm9BbbtN1C/XLLkor/5m8UXXDCjd8HLLz//t387TR8DSy+88JEXXrjkcY87/N5btOjxH//48ic/uXsQDQysetazVjztad/6D/9h1/XXH/8Xd++dMHLOOef86q8uvuCCyQce2PD61/cWW3rhhY/63/+7uXTpvX/xF0f2CJnnV36P+eM/Hpz+WioiGsuWLb/44uUXX7z+Fa/4zs/+7OT99x/2Kc9wgWUXXfToP/7jgbVr+z8CLnnsY5c89rGn/OzP3vDmN/cft4de2+ILLrjwk5+sPxx03wXWrx9cv37ZE5942s///Ldf+tJZVSg8vsfArF6Cue3DfFwv/oc+Wg7227k901ldkeboQG+sM7lKz/lKOLeTdJ6X3zmfrUd1VQv5XD4GJ/JxP5fnZtn0e3dE9I9Km7jnntxu1/F1yeMfXzSbVas1q4Vnu/Ij8kLP/91nJofK+J133vQrv/Ko3//9urnoEb/5m999wxsiYsPrXtdNvxF3fuAD/el38QUXPPqP/qgOC90PS6tWLVu1atkTnjB82mk3/8ZvzOFAndXC61760vPf/e7eFbLedUsPcpE5ems+6jlmgZxXxcDA2he9qB72GRHtXbsevOKK+axwad83oDu/9a15bt5ea9uvzvPBrHnBC8pFi+rbD/7DP0TOGz/96d63O2te+MKZXnSe+MTe7WpiYvyuu47vi5WKYtHZZ3cv4p3OjulGyCNu57XX9l+89v28cjyseOpTI+ern/Wsfz///O+/4x31Z6bm8uWP+oM/6H15eTC7v/e9m3/917/xwhd+6aKLrjznnK885Sm3v+c99RoG16+vewdM3Hffln/7t+63xc98Zv81Ze30AVNNTvZK0PWi7ND69XVn+8aSJYv6PjX2wnDvxuTGjfvX7l7xlKc0li79zk//9L8/8pGf37Ch13RzgK/ezzrrvHe+s/741dq+/Zqf/Mkrzz332le+ct3ll9ftD4fae097WmPJkq+/4AVXXXhh702oGBjovUt952d/9vMbNuy67rren9TbU/872t95r3jKU6YefPArT33qV5761PHbb+9+3Lzssg2vf/1df/RHVz3+8de87GW9bTjjrW894AE5nyNk7l8dnnTS4/7sz+qjpbVly3d+7uf+/ZGPvPaVr2xt2VK/mz72Qx86YNXfw77u+y8wuG7dYz/ykfoDX2vbtmtf9aorzz33mz/6o3UTd2Px4kd94AO90SKHXdsZb3pT/flj9w03XP3sZ195zjlfeuITv/mjP3rrb/3Wjm98I45o8+9RPQZm9RLMfR8e7kPzUT2DDn20HPC3c36mM78izf3T/IHeWGdylZ7blXDOJ+l8Lr8z3/+HPXLmc+IfnzfrOZ3Lx+hEPty5fFzeClc/73nP+M53Lr3ttmd897tP/Md/PPtXfqX/E0hEjEx/8IuI1tat/c+lVwimaDaHTjtttgvPYfn5X7Tn+e4z80PlwU9/+r6Pf7z7Qe7FL177Iz+y5DGPOePNb67v2fGNb9z+3vfu+cZt9erHfexjvfR75wc+8OWnPOXK88772vOed+tv/dbU5s1zeceZzcIj55zziN/6rXovtbZsueZlL7vy3HOvefnLT77ssv0vMkdvzQ+LAHzx5z73rDvvfObNNz/qD/6gvqyP3377ta961dSWLfNZbf9ETb0jJiJSo/GsO+/c599pr371LNY24zJ0/f2fN/7d30XEg30Fk9ftVx36gN8LrHja086Z7icTEff/9V8f32KVA2vWnP1f/2vvsnjPhz98iL6d9Yvb/++iv/mbmT9W/66uq0MvhLfVG97+9rHbbuuMj9/753++eTqsjpx11mELqn39BS+458Mf3nX99VNbtlSt1sR9993x/vf3JsRa9axn1ZeJe6a7SKWyXPeSl3R3+9q1ve9HN/+//9frO9Dflls3Ai978pPr86iuFVHf2Vi8eM8I9oPUab/+F39xyxe+cNg6k6e95jW9S9Wdv//72666qpqa2vrFL975B39w+H2X83df97rd3/tea+vW2/oKoS85Tt//7bt17fYNb3vbxL33Ttx7b//MKGO33nrru97V2rZt21e+0vv+a2DVqqG+HitH5AiZs9Nf97remJGbf+M3tnz2s53R0a1f/OJt73lP9xvlRz3qpB/90bm97vsssOF1r2ssW1bfvuP979/67/9eTU3tvOaa3ojKYmDgrOmOG4dd28i553a/8r/99rFbbqkLNOy85pq7PvjBb1122favfe1EOQZm9RLMfR8ehVajWV2lD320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AAABGAAAAARgAAAAEIABAABAAAYAAAABGAAAAARgAAAAEIABAABAAAYAAEAABgAAAAEYAAAABGAAAAAQgAEAAEAABgAAAAEYAAAABGAAAAAQgAEAAEAABgAAQAAGAAAAARgAAAAEYAAAABCAAQAAQAAGAAAAARgAAAAEYAAAABCAAQAAQAAGAABAAAYAAAABGAAAAARgAAAAEIABAABAAAYAAAABGAAAAARgAAAAEIABAABAAAYAAEAABgAAAAEYAAAABGAAAAAQgAEAAEAABgAAAAEYAAAABGAAAAAQgAEAAEAABgAAQAAGAAAAARgAAAAEYAAAABCAAQAAQAAGAAAAARgAAAAEYAAAABCAAQAAEIDtAgAAAARgAAAAEIABAABAAAYAAAABGAAAAARgAAAAEIABAABAAAYAAAABGAAAAAEYAAAABGAAAAAQgAEAAEAABgAAAAEYAAAABGAAAAAQgAEAAEAABgAAAAEYAAAAARgAAAAEYAAAABCAAQAAQAAGAAAAARgAAAAEYAAAABCAAQAAQAAGAAAAARgAAAABGAAAAARgAAAAEIABAABAAAYAAAABGAAAAARgAAAAEIABAABAAAYAAAABGAAAAAEYAAAABGAAAAAQgAEAAEAABgAAAAEYAAAABGAAAAAQgAEAAEAABgAAAAEYAAAAARgAAAAEYAAAABCAAQAAQAAGAAAAARgAAAAEYAAAABCAAQAAQAAGAAAAARgAAAABGAAAAARgAAAAEIABAABAAAYAAAABGAAAAARgAAAAEIABAABAAAYAAAABGAAAAAEYAAAABGAAAAAQgAEAAEAABgAAAAEYAAAABGAAAAAQgAEAAEAABgAAAAEYAAAAARgAAAAEYAAAABCAAQAAQAAGAAAAARgAAAAEYAAAABCAAQAAQAAGAAAAARgAAAABGAAAAARgAAAAEIABAABAAAYAAAABGAAAAARgAAAAEIABAABAAAYAAEAABgAAAAEYAAAABGAAAAAQgAEAAEAABgAAAAEYAAAABGAAAAAQgAEAAEAABgAAQAAGAAAAARgAAAAEYAAAABCAAQAAQAAGAAAAARgAAAAEYAAAABCAAQAAQAAGAABAAAYAAAABGAAAAARgAAAAEIABAABAAAYAAAABGAAAAARgAAAAEIABAABAAAYAAEAABgAAAAEYAAAABGAAAAAQgAEAAEAABgAAAAEYAAAABGAAAAAQgAEAAEAABgAAQAAGAAAAARgAAAAEYAAAABCAAQAAQAAGAAAAARgAAAAEYAAAABCAAQAAQAAGAABAAAYAAAABGAAAAARgAAAAEIABAABAAAYAAAABGAAAAARgAAAAEIABAABAAAYAAEAABgAAAAEYAAAABGAAAAAQgAEAAEAABgAAAAEYAAAABGAAAAAQgAEAAEAABgAAQAAGAAAAARgAAAAEYAAAABCAAQAAQAAGAAAAARgAAAAEYAAAABCAAQAAQAAGAABAAAYAAAABGAAAAARgAAAAEIABAABAAAYAAAABGAAAAARgAAAAEIABAABAAAYAAEAABgAAAAEYAAAABGAAAAAQgAEAAEAABgAAAAEYAAAABGAAAAAQgAEAABCAAQAAQAAGAAAAARgAAAAEYAAAABCAAQAAQAAGAAAAARgAAAAEYAAAABCAAQAAEIABAABAAAYAAAABGAAAAARgAAAAEIABAABAAAYAAAABGAAAAARgAAAAEIABAAAQgAEAAEAABgAAAAEYAAAABGAAAAAQgAEAAEAABgAAAAEYAAAABGAAAAAQgAEAABCAAQAAQAAGAAAAARgAAAAEYAAAABCAAQAAQAAGAAAAARgAAAAEYAAAABCAAQAAEIABAABAAAYAAAABGAAAAARgAAAAEIABAABAAAYAAAABGAAAAARgAAAAEIABAAAQgAEAAEAABgAAAAEYAAAABGAAAAAQgAEAAEAABgAAAAEYAAAABGAAAAAQgAEAABCAAQAAQAAGAAAAARgAAAAEYAAAABCAAQAAQAAGAAAAARgAAAAEYAAAABCAAQAAEIABAABAAAYAAAABGAAAAARgAAAAEIABAABAAAYAAAABGAAAAARgAAAAEIABAAAQgAEAAEAABgAAAAEYAAAABGAAAAAQgAEAAEAABgAAAAEYAAAABGAAAAAEYLsAAAAAARgAAAAEYAAAABCAAQAAQAAGAAAAARgAAAAEYAAAABCAAQAAQAAGAABAAAYAAAABGAAAAARgAAAAEIABAABAAAYAAAABGAAAAARgAAAAEIABAABAAAYAAEAABgAAAAEYAAAABGAAAAAQgAEAAEAABgAAAAEYAAAABGAAAAAQgAEAAEAABgAAQAAGAAAAARgAAAAEYAAAABCAAQAAQAAGAAAAARgAAAAEYAAAABCAAQAAQAAGAABAAAYAAAABGAAAAARgAAAAEIABAABAAAYAAAABGAAAAARgAAAAEIABAABAAAYAAEAABgAAAAEYAAAABGAAAAAQgAEAAEAABgAAAAEYAAAABGAAAAAQgAEAAEAABgAAQAAGAAAAARgAAAAEYAAAABCAAQAAQAAGAAAAARgAAAAEYAAAABCAAQAAQAAGAABAAAYAAAABGAAAAARgAAAAEIABAABAAAYAAAABGAAAAARgAAAAEIABAABAAAYAAEAABgAAAAEYAAAABGAAAAAQgAEAAEAABgAAAAEYAAAABGAAAAAQgAEAAEAABgAAQAAGAAAAARgAAAAEYAAAABCAAQAAQAAGAAAAARgAAAAEYAAAABCAAQAAEIABAABAAAYAAAABGAAAAARgAAAAEIABAABAAAYAAAABGAAAAARgAAAAEIABAAAQgAEAAEAABgAAAAEYAAAABGAAAAAQgAEAAEAABgAAAAEYAAAABGAAAAAQgAEAABCAAQAAQAAGAAAAARgAAAAEYAAAABCAAQAAQAAGAAAAARgAAAAEYAAAABCAAQAAEIABAABAAAYAAAABGAAAAARgAAAAEIABAABAAAYAAAABGAAAAARgAAAAEIABAAAQgAEAAEAABgAAAAEYAAAABGAAAAAQgAEAAEAABgAAAAEYAAAABGAAAAAQgAEAABCAAQAAQAAGAAAAARgAAAAEYAAAABCAAQAAQAAGAAAAARgAAAAEYAAAABCAAQAAEIABAABAAAYAAAABGAAAAARgAAAAEIABAABAAAYAAAABGAAAAARgAAAAEIABAAAQgAEAAEAABgAAAAEYAAAABGAAAAAQgAEAAEAABgAAAAEYAAAABGAAAAAQgAEAABCAAQAAQAAGAAAAARgAAAAEYAAAABCAAQAAQAAGAAAAARgAAAAEYAAAABCAAQAAEIABAABAAAYAAAABGAAAAARgAAAAEIABAABAAAYAAAABGAAAAARgAAAABGAAAAAQgAEAAEAABgAAAAEYAAAAFpDGcXzsHLnKuYoqR1S5msqddqomq1YVuco5Uq5yzpHqxVKKlFLKKUVOESmKFFFEOViUA6lsprLo3lMUKaVIXloAAACOZwDOkTu56uSqijyV25PRbuWqHe1Ozvsv2vu/lCIics45eot16v9OVN1fNVLRSI1mKgajMZAaRaQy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" alt="Test failure screenshot" title="Click to enlarge"/>
+</div>
+    
+<div class="video-wrap">
+  <div class="video-label">Proof of Concept — Screen Recording</div>
+  <video class="poc-video" controls preload="metadata" src="videos-embed/test_qa18_blocked_api_shows_no_white_screen.webm" type="video/webm">
+    Your browser does not support embedded video.
+  </video>
+  <div><a href="videos-embed/test_qa18_blocked_api_shows_no_white_screen.webm" download style="font-size:11px;color:var(--accent)">Download .webm</a></div>
+</div>
+    
+<button class="err-toggle" onclick="toggleErr('err-1')">
+  <span>▶ Show error details</span>
+  <span style="font-size:11px;color:var(--ink-3)">AssertionError / Traceback</span>
+</button>
+<div class="err-body" id="err-1">
+  <pre style="margin-top:8px"><strong style="color:var(--bad)">           ^^^^^^^^^^^^
+E   playwright._impl._errors.TimeoutError: Page.goto: Timeout 15000ms exceeded.
+E   Call log:
+E     - navigating to &quot;https://dev.mehadedu.com/en&quot;, waiting until &quot;domcontentloaded&quot;</strong>
+
+tests/test_qa_comprehensive.py:3602: in test_qa18_blocked_api_shows_no_white_screen
+    page.goto(BASE_URL, wait_until=&quot;domcontentloaded&quot;, timeout=15000)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/sync_api/_generated.py:18793: in goto
+    self._sync(
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/page.py:600: in goto
+    return await self._main_frame.goto(
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/frame.py:217: in goto
+    await self._channel.goto(
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/channel_owner.py:410: in _mapped
+    return mapper(await awaitable)
+                  ^^^^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/channel_owner.py:394: in finish
+    raise e from None
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/channel_owner.py:353: in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/utils/zones.py:58: in run_async
+    return await func()
+           ^^^^^^^^^^^^
+E   playwright._impl._errors.TimeoutError: Page.goto: Timeout 15000ms exceeded.
+E   Call log:
+E     - navigating to &quot;https://dev.mehadedu.com/en&quot;, waiting until &quot;domcontentloaded&quot;</pre>
+</div>
+    
+    <div style="margin-top:16px"></div>
+    <div class="env-strip">
+      <span><b>Browser:</b> Chromium</span>
+      <span><b>Viewport:</b> 1280x720</span>
+      <span><b>Env:</b> Staging</span>
+    </div>
+  </div>
+</div>
+<div class="bug-card" id="QA-18 -002" data-priority="P2">
+  <div class="bug-card-hdr">
+    <div>
+      <div class="left">
+        <span class="bug-id">QA-18 -002</span>
+        <span class="badge MEDIUM">MEDIUM</span>
+        <span class="badge P2">P2</span>
+        
+      </div>
+      <div class="bug-title">Failed: Test qa18 5xx response shown friendly</div>
+      <div class="bug-meta">
+        <span><a href="https://dev.mehadedu.com/en" target="_blank">https://dev.mehadedu.com/en</a></span>
+        <span><code>test_qa18_5xx_response_shown_friendly</code></span>
+        <span>2026-12-13 19:21:22</span>
+        <span>0.00s</span>
+        
+        
+      </div>
+    </div>
+  </div>
+  <div class="bug-body">
+    
+    
+<div class="info-block analysis" style="margin-bottom:16px">
+  <div class="ib-label">What this test was checking</div>
+  <div>If a backend route returns 500, the user-facing page should
+not display a raw stacktrace or framework debug page — verified against https://dev.mehadedu.com/en.</div>
+</div>
+    
+<div class="info-block analysis" style="margin-bottom:16px">
+  <div class="ib-label">Test data used</div>
+  <div style="font-family:var(--mono);color:var(--accent);font-size:12px">BASE_URL</div>
+</div>
+    
+<div style="margin-bottom:16px">
+  <div style="font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.6px;
+              color:var(--ink-3);margin-bottom:8px">Steps to Reproduce</div>
+  <ol class="steps"><li>Open a browser and go to https://dev.mehadedu.com/en</li><li>Observe the result: it does NOT match what the test expected (see Actual Behavior)</li></ol>
+</div>
+    
+<div class="two-col">
+  <div class="info-block expected">
+    <div class="ib-label">What should happen</div>
+    <div>If a backend route returns 500, the user-facing page should</div>
+  </div>
+  <div class="info-block actual">
+    <div class="ib-label">What actually happened</div>
+    <div>Browser automation error (TargetClosedError): &quot;Page.wait_for_timeout: Target page, context or browser has been closed&quot; while running route callback.
+Consider awaiting `page.unroute_all(behavior='ignoreErrors')`
+before the end of the test to ignore remaining routes in flight.
+tests/test_qa_comprehensive.py:3616: in slow
+    page.wait_for_timeout(200)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/sync_api/_generated.py:21670: in wait_for_timeout
+    self._sync(self._impl_obj.wait_for_timeout(timeout=to_milliseconds(timeout)))
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/page.py:1602: in wait_for_timeout
+    return await self._main_frame.wait_for_timeout(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/frame.py:1184: in wait_for_timeout
+    await self._channel.waitForTimeout(waitTimeout=timeout, timeout=NO_TIMEOUT)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/channel_owner.py:394: in finish
+    raise e from None
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/channel_owner.py:353: in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/utils/zones.py:58: in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.TargetClosedError: Page.wait_for_timeout: Target page, context or browser has been closed
+
+During handling of the above exception, another exception occurred:
+tests/test_qa_comprehensive.py:3616: in slow
+    page.wait_for_timeout(200)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/sync_api/_generated.py:21670: in wait_for_timeout
+    self._sync(self._impl_obj.wait_for_timeout(timeout=to_milliseconds(timeout)))
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/page.py:1602: in wait_for_timeout
+    return await self._main_frame.wait_for_timeout(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/frame.py:1184: in wait_for_timeout
+    await self._channel.waitForTimeout(waitTimeout=timeout, timeout=NO_TIMEOUT)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/channel_owner.py:394: in finish
+    raise e from None
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/channel_owner.py:353: in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/utils/zones.py:58: in run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.TargetClosedError: &quot;Page.wait_for_timeout: Target page, context or browser has been closed&quot; while running route callback.
+Consider awaiting `page.unroute_all(behavior='ignoreErrors')`
+before the end of the test to ignore remaining routes in flight.</div>
+  </div>
+</div>
+    
+<div class="shot-wrap">
+  <div class="shot-label">Proof of Concept — Screenshot</div>
+  <div class="no-shot">No screenshot captured (test may have failed before page loaded)</div>
+</div>
+    
+    
+<button class="err-toggle" onclick="toggleErr('err-2')">
+  <span>▶ Show error details</span>
+  <span style="font-size:11px;color:var(--ink-3)">AssertionError / Traceback</span>
+</button>
+<div class="err-body" id="err-2">
+  <pre style="margin-top:8px"><strong style="color:var(--bad)">           ^^^^^^^^^^^^
+E   playwright._impl._errors.TargetClosedError: &quot;Page.wait_for_timeout: Target page, context or browser has been closed&quot; while running route callback.
+E   Consider awaiting `page.unroute_all(behavior='ignoreErrors')`
+E   before the end of the test to ignore remaining routes in flight.</strong>
+
+tests/test_qa_comprehensive.py:3616: in slow
+    page.wait_for_timeout(200)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/sync_api/_generated.py:21670: in wait_for_timeout
+    self._sync(self._impl_obj.wait_for_timeout(timeout=to_milliseconds(timeout)))
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/page.py:1602: in wait_for_timeout
+    return await self._main_frame.wait_for_timeout(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/frame.py:1184: in wait_for_timeout
+    await self._channel.waitForTimeout(waitTimeout=timeout, timeout=NO_TIMEOUT)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/channel_owner.py:394: in finish
+    raise e from None
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/channel_owner.py:353: in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/utils/zones.py:58: in run_async
+    return await func()
+           ^^^^^^^^^^^^
+E   playwright._impl._errors.TargetClosedError: Page.wait_for_timeout: Target page, context or browser has been closed
+
+During handling of the above exception, another exception occurred:
+tests/test_qa_comprehensive.py:3616: in slow
+    page.wait_for_timeout(200)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/sync_api/_generated.py:21670: in wait_for_timeout
+    self._sync(self._impl_obj.wait_for_timeout(timeout=to_milliseconds(timeout)))
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/page.py:1602: in wait_for_timeout
+    return await self._main_frame.wait_for_timeout(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</pre>
+</div>
+    
+    <div style="margin-top:16px"></div>
+    <div class="env-strip">
+      <span><b>Browser:</b> Chromium</span>
+      <span><b>Viewport:</b> 1280x720</span>
+      <span><b>Env:</b> Staging</span>
+    </div>
+  </div>
+</div></div></div></section>
 
 <!-- ── Coverage gaps ── -->
 
@@ -675,11 +1057,11 @@ not display a raw stacktrace or framework debug page.</dd><dt>Test data</dt><dd>
     <div class="ringwrap">
       <svg class="ring" viewBox="0 0 44 44">
         <circle cx="22" cy="22" r="18" fill="none" stroke="var(--bg-3)" stroke-width="5"/>
-        <circle cx="22" cy="22" r="18" fill="none" stroke="oklch(0.85 0.14 155)" stroke-width="5"
-          stroke-dasharray="113.1" stroke-dashoffset="0.0"
+        <circle cx="22" cy="22" r="18" fill="none" stroke="oklch(0.92 0.14 85)" stroke-width="5"
+          stroke-dasharray="113.1" stroke-dashoffset="56.55"
           stroke-linecap="round" transform="rotate(-90 22 22)"/>
         <text x="22" y="25" text-anchor="middle" font-size="8" font-weight="700"
-          fill="oklch(0.85 0.14 155)" font-family="'JetBrains Mono',monospace">100.0%</text>
+          fill="oklch(0.92 0.14 85)" font-family="'JetBrains Mono',monospace">50.0%</text>
       </svg>
     </div>
     <div class="mini-stats">
@@ -691,8 +1073,8 @@ not display a raw stacktrace or framework debug page.</dd><dt>Test data</dt><dd>
         <div class="ms-v">0</div>
         <div class="ms-l">P1 bugs</div>
       </div>
-      <div class="ms ">
-        <div class="ms-v">0</div>
+      <div class="ms ok">
+        <div class="ms-v">2</div>
         <div class="ms-l">P2 bugs</div>
       </div>
       <div class="ms">
@@ -705,8 +1087,8 @@ not display a raw stacktrace or framework debug page.</dd><dt>Test data</dt><dd>
   <div class="card" style="margin-bottom:16px">
     <div class="card-head"><h4>Run Info</h4></div>
     <dl class="run-dl">
-      <dt>Run #</dt><dd>297</dd>
-      <dt>Date</dt><dd>2026-12-12 19:48:44</dd>
+      <dt>Run #</dt><dd>298</dd>
+      <dt>Date</dt><dd>2026-12-13 19:21:24</dd>
       <dt>Target URL</dt><dd style="word-break:break-all">https://dev.mehadedu.com/en</dd>
       <dt>AI Model</dt><dd>unknown</dd>
       <dt>Browser</dt><dd>Chromium (headless)</dd>
@@ -718,11 +1100,11 @@ not display a raw stacktrace or framework debug page.</dd><dt>Test data</dt><dd>
     <dl class="run-dl">
       <dt>Critical (P0)</dt><dd style="color:var(--bad)">0 · 24h SLA</dd>
       <dt>High (P1)</dt><dd style="color:var(--warn)">0 · 2–3 days</dd>
-      <dt>Medium (P2)</dt><dd style="color:var(--ok)">0 · current sprint</dd>
+      <dt>Medium (P2)</dt><dd style="color:var(--ok)">2 · current sprint</dd>
       <dt>Low (P3)</dt><dd style="color:var(--accent)">0 · backlog</dd>
       <dt>Severity: Critical</dt><dd style="color:var(--bad)">0</dd>
       <dt>Severity: High</dt><dd style="color:var(--warn)">0</dd>
-      <dt>Severity: Medium</dt><dd style="color:var(--accent)">0</dd>
+      <dt>Severity: Medium</dt><dd style="color:var(--accent)">2</dd>
       <dt>Severity: Low</dt><dd style="color:var(--ok)">0</dd>
     </dl>
   </div>
@@ -755,12 +1137,12 @@ not display a raw stacktrace or framework debug page.</dd><dt>Test data</dt><dd>
     </div>
   </div>
   <div>
-    <div class="col-head">Run #297</div>
+    <div class="col-head">Run #298</div>
     <div style="font-size:12px;color:var(--ink-3);line-height:1.8">
-      2026-12-12 19:48:44<br/>
+      2026-12-13 19:21:24<br/>
       4 tests<br/>
       1 specs<br/>
-      100.0% pass rate
+      50.0% pass rate
     </div>
   </div>
 </footer>

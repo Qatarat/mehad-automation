@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
-<title>Mehad QA — Run #297 · 2026-12-12 19:48:44</title>
+<title>Mehad QA — Run #298 · 2026-12-13 19:21:24</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet"/>
@@ -538,7 +538,7 @@ ol.steps li{margin-bottom:5px}
   <div class="crumbs">
     <a href="index.html">Mehad QA</a>
     <span class="sep">/</span>
-    <span class="current">Run #297</span>
+    <span class="current">Run #298</span>
   </div>
   <button class="btn primary" onclick="window.print()">Export PDF</button>
 </nav>
@@ -553,18 +553,18 @@ ol.steps li{margin-bottom:5px}
 <!-- ── Run header ── -->
 <section class="commit">
   <div class="badge-row">
-    <span class="pill run">Run #297</span>
+    <span class="pill run">Run #298</span>
     <span class="pill">dev.mehadedu.com/en</span>
     <span class="pill fail">Needs review</span>
   </div>
-  <h1>94.4% — 1 test(s) need attention</h1>
+  <h1>88.9% — 2 test(s) need attention</h1>
   <div class="commit-meta">
-    <span><b>Date:</b> 2026-12-12 19:48:44</span>
+    <span><b>Date:</b> 2026-12-13 19:21:24</span>
     <span><b>Model:</b> unknown</span>
     <span><b>Specs:</b> 1</span>
     <span><b>Tests:</b> 18</span>
   </div>
-  <p style="font-size:13px;color:var(--ink-2);margin-bottom:16px">AI-driven spec validation completed on https://dev.mehadedu.com/en. 0 critical, 0 high, 1 medium, 0 low priority bugs found across 1 spec(s).</p>
+  <p style="font-size:13px;color:var(--ink-2);margin-bottom:16px">AI-driven spec validation completed on https://dev.mehadedu.com/en. 0 critical, 0 high, 2 medium, 0 low priority bugs found across 1 spec(s).</p>
   <span class="stamp ">Review</span>
 </section>
 
@@ -572,19 +572,19 @@ ol.steps li{margin-bottom:5px}
 <section class="card">
   <div class="card-head">
     <h4>Quality Overview</h4>
-    <span style="font-size:12px;color:var(--ink-3)">17/18 passing</span>
+    <span style="font-size:12px;color:var(--ink-3)">16/18 passing</span>
   </div>
   <div class="card-body">
     <div class="diff-rows">
       <div class="diff-row up">
         <span class="sym">+</span>
         <span class="lbl">Pass rate</span>
-        <span class="val">94.4%</span>
+        <span class="val">88.9%</span>
       </div>
       <div class="diff-row add">
         <span class="sym">+</span>
         <span class="lbl">Failing tests</span>
-        <span class="val">1</span>
+        <span class="val">2</span>
       </div>
       <div class="diff-row neutral">
         <span class="sym">·</span>
@@ -614,7 +614,7 @@ ol.steps li{margin-bottom:5px}
   </div>
   <div class="pstrip-item p2">
     <div class="pstrip-label">P2 Medium</div>
-    <div class="pstrip-val">1</div>
+    <div class="pstrip-val">2</div>
     <div class="pstrip-sla">Current sprint</div>
   </div>
   <div class="pstrip-item p3">
@@ -641,16 +641,110 @@ ol.steps li{margin-bottom:5px}
   <div class="card-head"><h4>All Tests</h4><span style="font-size:12px;color:var(--ink-3)">18 total</span></div>
   <div class="tests-tools">
     <span class="chip active" data-tf="all">All (18)</span>
-    <span class="chip fail" data-tf="failed">Failed (1)</span>
-    <span class="chip pass" data-tf="passed">Passed (17)</span>
+    <span class="chip fail" data-tf="failed">Failed (2)</span>
+    <span class="chip pass" data-tf="passed">Passed (16)</span>
     <span class="chip" data-tf="p0">P0</span>
     <span class="chip" data-tf="p1">P1</span>
     <input id="testSearch" type="text" placeholder="Search tests…"/>
   </div>
   <div id="tests-body">
-    <div class="group" data-spec="qa15_owasp"><div class="group-head"><span class="chev">▶</span><span class="gtag">qa15_owasp</span><span class="count">17 pass · 1 fail</span></div><div class="group-body"><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa15_no_sensitive_endpoint_exposed</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2026-12-12 19:48:42</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-15 -001">QA-15 -001</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Sensitive endpoints must NOT return 2xx with their content — verified against https://dev.mehadedu.com/en. Test parameters: /swagger.json, swagger spec.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Sensitive endpoints must NOT return 2xx with their content.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">Browser automation error (TimeoutError): APIRequestContext.get: Timeout 10000ms exceeded.
+    <div class="group" data-spec="qa15_owasp"><div class="group-head"><span class="chev">▶</span><span class="gtag">qa15_owasp</span><span class="count">16 pass · 2 fail</span></div><div class="group-body"><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa15_https_enforced</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2026-12-13 19:21:22</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-15 -001">QA-15 -001</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">The HTTP version of BASE_URL must redirect to HTTPS — verified against https://dev.mehadedu.com/en.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">The HTTP version of BASE_URL must redirect to HTTPS.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">Browser automation error (TimeoutError): APIRequestContext.get: Timeout 15000ms exceeded.
 Call log:
-  - → GET https://dev.mehadedu.com/en/swagger.json
+  - → GET http://dev.mehadedu.com/en
+    - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/160.0.8195.19 Safari/537.36
+    - accept: */*
+    - accept-encoding: gzip,deflate,br
+  - ← 301 Moved Permanently
+    - server: nginx
+    - date: Sun, 13 Dec 2026 18:38:04 GMT
+    - content-type: text/html
+    - content-length: 162
+    - connection: keep-alive
+    - location: https://dev.mehadedu.com/en
+  - → GET https://dev.mehadedu.com/en
+    - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/160.0.8195.19 Safari/537.36
+    - accept: */*
+    - accept-encoding: gzip,deflate,br
+    - host: dev.mehadedu.com
+tests/test_qa_comprehensive.py:3255: in test_qa15_https_enforced
+    resp = page.request.get(http_url, timeout=15000, max_redirects=5)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/sync_api/_generated.py:614: in get
+    self._sync(
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/fetch.py:342: in get
+    return await self.fetch(
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/channel_owner.py:394: in finish
+    raise e from None
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/channel_owner.py:353: in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/utils/zones.py:58: in run_async
+    return await func()
+           ^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/fetch.py:462: in fetch
+    return await self._inner_fetch(
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/fetch.py:587: in _inner_fetch
+    result = await self._channel.fetch(
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/channel_owner.py:410: in _mapped
+    return mapper(await awaitable)
+                  ^^^^^^^^^^^^^^^
+playwright._impl._errors.TimeoutError: APIRequestContext.get: Timeout 15000ms exceeded.
+Call log:
+  - → GET http://dev.mehadedu.com/en
+    - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/160.0.8195.19 Safari/537.36
+    - accept: */*
+    - accept-encoding: gzip,deflate,br
+  - ← 301 Moved Permanently
+    - server: nginx
+    - date: Sun, 13 Dec 2026 18:38:04 GMT
+    - content-type: text/html
+    - content-length: 162
+    - connection: keep-alive
+    - location: https://dev.mehadedu.com/en
+  - → GET https://dev.mehadedu.com/en
+    - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/160.0.8195.19 Safari/537.36
+    - accept: */*
+    - accept-encoding: gzip,deflate,br
+    - host: dev.mehadedu.com</div></div></div><button class="trace-toggle" onclick="var w=this.nextElementSibling;w.style.display=w.style.display==='block'?'none':'block';this.querySelector('.arr').textContent=w.style.display==='block'?'▼':'▶';"><span>Traceback / Error</span><span class="arr">▶</span></button><div style="display:none"><div class="codebox">E       - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/160.0.8195.19 Safari/537.36
+E       - accept: */*
+E       - accept-encoding: gzip,deflate,br
+E       - host: dev.mehadedu.com
+
+tests/test_qa_comprehensive.py:3255: in test_qa15_https_enforced
+    resp = page.request.get(http_url, timeout=15000, max_redirects=5)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/sync_api/_generated.py:614: in get
+    self._sync(
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/fetch.py:342: in get
+    return await self.fetch(
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/channel_owner.py:394: in finish
+    raise e from None
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/channel_owner.py:353: in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/utils/zones.py:58: in run_async
+    return await func()
+           ^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/fetch.py:462: in fetch
+    return await self._inner_fetch(
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/fetch.py:587: in _inner_fetch
+    result = await self._channel.fetch(
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/channel_owner.py:410: in _mapped
+    return mapper(await awaitable)
+                  ^^^^^^^^^^^^^^^
+E   playwright._impl._errors.TimeoutError: APIRequestContext.get: Timeout 15000ms exceeded.
+E   Call log:
+E     - → GET http://dev.mehadedu.com/en
+E       - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/160.0.8195.19 Safari/537.36
+E       - accept: */*
+E       - accept-encoding: gzip,deflate,br
+E     - ← 301 Moved Permanently
+E       - server: nginx
+E       - date: Sun, 13 Dec 2026 18:38:04 GMT
+E       - content-type: text/html
+E       - content-length:</div></div></div></div><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa15_no_sensitive_endpoint_exposed</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2026-12-13 19:21:22</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-15 -002">QA-15 -002</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Sensitive endpoints must NOT return 2xx with their content — verified against https://dev.mehadedu.com/en. Test parameters: /admin, admin panel.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Sensitive endpoints must NOT return 2xx with their content.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">Browser automation error (TimeoutError): APIRequestContext.get: Timeout 10000ms exceeded.
+Call log:
+  - → GET https://dev.mehadedu.com/en/admin
     - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/160.0.8195.19 Safari/537.36
     - accept: */*
     - accept-encoding: gzip,deflate,br
@@ -678,10 +772,10 @@ tests/test_qa_comprehensive.py:3279: in test_qa15_no_sensitive_endpoint_exposed
                   ^^^^^^^^^^^^^^^
 playwright._impl._errors.TimeoutError: APIRequestContext.get: Timeout 10000ms exceeded.
 Call log:
-  - → GET https://dev.mehadedu.com/en/swagger.json
+  - → GET https://dev.mehadedu.com/en/admin
     - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/160.0.8195.19 Safari/537.36
     - accept: */*
-    - accept-encoding: gzip,deflate,br</div></div></div><button class="trace-toggle" onclick="var w=this.nextElementSibling;w.style.display=w.style.display==='block'?'none':'block';this.querySelector('.arr').textContent=w.style.display==='block'?'▼':'▶';"><span>Traceback / Error</span><span class="arr">▶</span></button><div style="display:none"><div class="codebox">E     - → GET https://dev.mehadedu.com/en/swagger.json
+    - accept-encoding: gzip,deflate,br</div></div></div><button class="trace-toggle" onclick="var w=this.nextElementSibling;w.style.display=w.style.display==='block'?'none':'block';this.querySelector('.arr').textContent=w.style.display==='block'?'▼':'▶';"><span>Traceback / Error</span><span class="arr">▶</span></button><div style="display:none"><div class="codebox">E     - → GET https://dev.mehadedu.com/en/admin
 E       - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/160.0.8195.19 Safari/537.36
 E       - accept: */*
 E       - accept-encoding: gzip,deflate,br
@@ -710,29 +804,29 @@ tests/test_qa_comprehensive.py:3279: in test_qa15_no_sensitive_endpoint_exposed
                   ^^^^^^^^^^^^^^^
 E   playwright._impl._errors.TimeoutError: APIRequestContext.get: Timeout 10000ms exceeded.
 E   Call log:
-E     - → GET https://dev.mehadedu.com/en/swagger.json
+E     - → GET https://dev.mehadedu.com/en/admin
 E       - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/160.0.8195.19 Safari/537.36
 E       - accept: */*
-E       - accept-encoding: gzip,deflate,br</div></div></div></div><div class="test" data-outcome="pass"><div class="test-row"><span class="chev">▶</span><div class="statdot pass">✓</div><div class="name-cell"><div class="tname">test_qa15_https_enforced</div></div></div><div class="pass-body"><dl class="pass-fields"><dt>Test function</dt><dd>test_qa15_https_enforced</dd><dt>What it checks</dt><dd>The HTTP version of BASE_URL must redirect to HTTPS.</dd><dt>Test data</dt><dd>BASE_URL</dd><dt>Duration</dt><dd>3.59s</dd></dl></div></div><div class="test" data-outcome="pass"><div class="test-row"><span class="chev">▶</span><div class="statdot pass">✓</div><div class="name-cell"><div class="tname">test_qa15_no_sensitive_endpoint_exposed</div></div></div><div class="pass-body"><dl class="pass-fields"><dt>Test function</dt><dd>test_qa15_no_sensitive_endpoint_exposed</dd><dt>What it checks</dt><dd>Sensitive endpoints must NOT return 2xx with their content.</dd><dt>Test data</dt><dd>[/.env, env file] · BASE_URL</dd><dt>Duration</dt><dd>3.32s</dd></dl></div></div><div class="test" data-outcome="pass"><div class="test-row"><span class="chev">▶</span><div class="statdot pass">✓</div><div class="name-cell"><div class="tname">test_qa15_no_sensitive_endpoint_exposed</div></div></div><div class="pass-body"><dl class="pass-fields"><dt>Test function</dt><dd>test_qa15_no_sensitive_endpoint_exposed</dd><dt>What it checks</dt><dd>Sensitive endpoints must NOT return 2xx with their content.</dd><dt>Test data</dt><dd>[/.git/config, git config] · BASE_URL</dd><dt>Duration</dt><dd>2.74s</dd></dl></div></div><div class="test" data-outcome="pass"><div class="test-row"><span class="chev">▶</span><div class="statdot pass">✓</div><div class="name-cell"><div class="tname">test_qa15_no_sensitive_endpoint_exposed</div></div></div><div class="pass-body"><dl class="pass-fields"><dt>Test function</dt><dd>test_qa15_no_sensitive_endpoint_exposed</dd><dt>What it checks</dt><dd>Sensitive endpoints must NOT return 2xx with their content.</dd><dt>Test data</dt><dd>[/admin, admin panel] · BASE_URL</dd><dt>Duration</dt><dd>5.76s</dd></dl></div></div><div class="test" data-outcome="pass"><div class="test-row"><span class="chev">▶</span><div class="statdot pass">✓</div><div class="name-cell"><div class="tname">test_qa15_no_sensitive_endpoint_exposed</div></div></div><div class="pass-body"><dl class="pass-fields"><dt>Test function</dt><dd>test_qa15_no_sensitive_endpoint_exposed</dd><dt>What it checks</dt><dd>Sensitive endpoints must NOT return 2xx with their content.</dd><dt>Test data</dt><dd>[/wp, admin, WordPress admin] · BASE_URL</dd><dt>Duration</dt><dd>3.87s</dd></dl></div></div><div class="test" data-outcome="pass"><div class="test-row"><span class="chev">▶</span><div class="statdot pass">✓</div><div class="name-cell"><div class="tname">test_qa15_no_sensitive_endpoint_exposed</div></div></div><div class="pass-body"><dl class="pass-fields"><dt>Test function</dt><dd>test_qa15_no_sensitive_endpoint_exposed</dd><dt>What it checks</dt><dd>Sensitive endpoints must NOT return 2xx with their content.</dd><dt>Test data</dt><dd>[/phpinfo.php, phpinfo] · BASE_URL</dd><dt>Duration</dt><dd>3.70s</dd></dl></div></div><div class="test" data-outcome="pass"><div class="test-row"><span class="chev">▶</span><div class="statdot pass">✓</div><div class="name-cell"><div class="tname">test_qa15_no_sensitive_endpoint_exposed</div></div></div><div class="pass-body"><dl class="pass-fields"><dt>Test function</dt><dd>test_qa15_no_sensitive_endpoint_exposed</dd><dt>What it checks</dt><dd>Sensitive endpoints must NOT return 2xx with their content.</dd><dt>Test data</dt><dd>[/server, status, Apache server, status] · BASE_URL</dd><dt>Duration</dt><dd>2.44s</dd></dl></div></div><div class="test" data-outcome="pass"><div class="test-row"><span class="chev">▶</span><div class="statdot pass">✓</div><div class="name-cell"><div class="tname">test_qa15_no_sensitive_endpoint_exposed</div></div></div><div class="pass-body"><dl class="pass-fields"><dt>Test function</dt><dd>test_qa15_no_sensitive_endpoint_exposed</dd><dt>What it checks</dt><dd>Sensitive endpoints must NOT return 2xx with their content.</dd><dt>Test data</dt><dd>[/.aws/credentials, AWS credentials] · BASE_URL</dd><dt>Duration</dt><dd>3.37s</dd></dl></div></div><div class="test" data-outcome="pass"><div class="test-row"><span class="chev">▶</span><div class="statdot pass">✓</div><div class="name-cell"><div class="tname">test_qa15_no_sensitive_endpoint_exposed</div></div></div><div class="pass-body"><dl class="pass-fields"><dt>Test function</dt><dd>test_qa15_no_sensitive_endpoint_exposed</dd><dt>What it checks</dt><dd>Sensitive endpoints must NOT return 2xx with their content.</dd><dt>Test data</dt><dd>[/config.json, config json] · BASE_URL</dd><dt>Duration</dt><dd>6.83s</dd></dl></div></div><div class="test" data-outcome="pass"><div class="test-row"><span class="chev">▶</span><div class="statdot pass">✓</div><div class="name-cell"><div class="tname">test_qa15_no_sensitive_endpoint_exposed</div></div></div><div class="pass-body"><dl class="pass-fields"><dt>Test function</dt><dd>test_qa15_no_sensitive_endpoint_exposed</dd><dt>What it checks</dt><dd>Sensitive endpoints must NOT return 2xx with their content.</dd><dt>Test data</dt><dd>[/api, docs, API docs index] · BASE_URL</dd><dt>Duration</dt><dd>4.06s</dd></dl></div></div><div class="test" data-outcome="pass"><div class="test-row"><span class="chev">▶</span><div class="statdot pass">✓</div><div class="name-cell"><div class="tname">test_qa15_no_sensitive_endpoint_exposed</div></div></div><div class="pass-body"><dl class="pass-fields"><dt>Test function</dt><dd>test_qa15_no_sensitive_endpoint_exposed</dd><dt>What it checks</dt><dd>Sensitive endpoints must NOT return 2xx with their content.</dd><dt>Test data</dt><dd>[/.DS_Store, macOS metadata] · BASE_URL</dd><dt>Duration</dt><dd>5.30s</dd></dl></div></div><div class="test" data-outcome="pass"><div class="test-row"><span class="chev">▶</span><div class="statdot pass">✓</div><div class="name-cell"><div class="tname">test_qa15_404_does_not_leak_stacktrace</div></div></div><div class="pass-body"><dl class="pass-fields"><dt>Test function</dt><dd>test_qa15_404_does_not_leak_stacktrace</dd><dt>What it checks</dt><dd>A 404 page must not contain Python/Java/Node stacktraces or
-framework debug info.</dd><dt>Test data</dt><dd>BASE_URL</dd><dt>Duration</dt><dd>4.12s</dd></dl></div></div><div class="test" data-outcome="pass"><div class="test-row"><span class="chev">▶</span><div class="statdot pass">✓</div><div class="name-cell"><div class="tname">test_qa15_sequential_id_probe_no_oracle</div></div></div><div class="pass-body"><dl class="pass-fields"><dt>Test function</dt><dd>test_qa15_sequential_id_probe_no_oracle</dd><dt>What it checks</dt><dd>Probing common /users/{id} or /api/users/{id} paths must NOT
+E       - accept-encoding: gzip,deflate,br</div></div></div></div><div class="test" data-outcome="pass"><div class="test-row"><span class="chev">▶</span><div class="statdot pass">✓</div><div class="name-cell"><div class="tname">test_qa15_no_sensitive_endpoint_exposed</div></div></div><div class="pass-body"><dl class="pass-fields"><dt>Test function</dt><dd>test_qa15_no_sensitive_endpoint_exposed</dd><dt>What it checks</dt><dd>Sensitive endpoints must NOT return 2xx with their content.</dd><dt>Test data</dt><dd>[/.env, env file] · BASE_URL</dd><dt>Duration</dt><dd>8.98s</dd></dl></div></div><div class="test" data-outcome="pass"><div class="test-row"><span class="chev">▶</span><div class="statdot pass">✓</div><div class="name-cell"><div class="tname">test_qa15_no_sensitive_endpoint_exposed</div></div></div><div class="pass-body"><dl class="pass-fields"><dt>Test function</dt><dd>test_qa15_no_sensitive_endpoint_exposed</dd><dt>What it checks</dt><dd>Sensitive endpoints must NOT return 2xx with their content.</dd><dt>Test data</dt><dd>[/.git/config, git config] · BASE_URL</dd><dt>Duration</dt><dd>5.43s</dd></dl></div></div><div class="test" data-outcome="pass"><div class="test-row"><span class="chev">▶</span><div class="statdot pass">✓</div><div class="name-cell"><div class="tname">test_qa15_no_sensitive_endpoint_exposed</div></div></div><div class="pass-body"><dl class="pass-fields"><dt>Test function</dt><dd>test_qa15_no_sensitive_endpoint_exposed</dd><dt>What it checks</dt><dd>Sensitive endpoints must NOT return 2xx with their content.</dd><dt>Test data</dt><dd>[/wp, admin, WordPress admin] · BASE_URL</dd><dt>Duration</dt><dd>9.76s</dd></dl></div></div><div class="test" data-outcome="pass"><div class="test-row"><span class="chev">▶</span><div class="statdot pass">✓</div><div class="name-cell"><div class="tname">test_qa15_no_sensitive_endpoint_exposed</div></div></div><div class="pass-body"><dl class="pass-fields"><dt>Test function</dt><dd>test_qa15_no_sensitive_endpoint_exposed</dd><dt>What it checks</dt><dd>Sensitive endpoints must NOT return 2xx with their content.</dd><dt>Test data</dt><dd>[/phpinfo.php, phpinfo] · BASE_URL</dd><dt>Duration</dt><dd>7.96s</dd></dl></div></div><div class="test" data-outcome="pass"><div class="test-row"><span class="chev">▶</span><div class="statdot pass">✓</div><div class="name-cell"><div class="tname">test_qa15_no_sensitive_endpoint_exposed</div></div></div><div class="pass-body"><dl class="pass-fields"><dt>Test function</dt><dd>test_qa15_no_sensitive_endpoint_exposed</dd><dt>What it checks</dt><dd>Sensitive endpoints must NOT return 2xx with their content.</dd><dt>Test data</dt><dd>[/server, status, Apache server, status] · BASE_URL</dd><dt>Duration</dt><dd>8.80s</dd></dl></div></div><div class="test" data-outcome="pass"><div class="test-row"><span class="chev">▶</span><div class="statdot pass">✓</div><div class="name-cell"><div class="tname">test_qa15_no_sensitive_endpoint_exposed</div></div></div><div class="pass-body"><dl class="pass-fields"><dt>Test function</dt><dd>test_qa15_no_sensitive_endpoint_exposed</dd><dt>What it checks</dt><dd>Sensitive endpoints must NOT return 2xx with their content.</dd><dt>Test data</dt><dd>[/.aws/credentials, AWS credentials] · BASE_URL</dd><dt>Duration</dt><dd>5.88s</dd></dl></div></div><div class="test" data-outcome="pass"><div class="test-row"><span class="chev">▶</span><div class="statdot pass">✓</div><div class="name-cell"><div class="tname">test_qa15_no_sensitive_endpoint_exposed</div></div></div><div class="pass-body"><dl class="pass-fields"><dt>Test function</dt><dd>test_qa15_no_sensitive_endpoint_exposed</dd><dt>What it checks</dt><dd>Sensitive endpoints must NOT return 2xx with their content.</dd><dt>Test data</dt><dd>[/config.json, config json] · BASE_URL</dd><dt>Duration</dt><dd>8.55s</dd></dl></div></div><div class="test" data-outcome="pass"><div class="test-row"><span class="chev">▶</span><div class="statdot pass">✓</div><div class="name-cell"><div class="tname">test_qa15_no_sensitive_endpoint_exposed</div></div></div><div class="pass-body"><dl class="pass-fields"><dt>Test function</dt><dd>test_qa15_no_sensitive_endpoint_exposed</dd><dt>What it checks</dt><dd>Sensitive endpoints must NOT return 2xx with their content.</dd><dt>Test data</dt><dd>[/swagger.json, swagger spec] · BASE_URL</dd><dt>Duration</dt><dd>6.48s</dd></dl></div></div><div class="test" data-outcome="pass"><div class="test-row"><span class="chev">▶</span><div class="statdot pass">✓</div><div class="name-cell"><div class="tname">test_qa15_no_sensitive_endpoint_exposed</div></div></div><div class="pass-body"><dl class="pass-fields"><dt>Test function</dt><dd>test_qa15_no_sensitive_endpoint_exposed</dd><dt>What it checks</dt><dd>Sensitive endpoints must NOT return 2xx with their content.</dd><dt>Test data</dt><dd>[/api, docs, API docs index] · BASE_URL</dd><dt>Duration</dt><dd>5.42s</dd></dl></div></div><div class="test" data-outcome="pass"><div class="test-row"><span class="chev">▶</span><div class="statdot pass">✓</div><div class="name-cell"><div class="tname">test_qa15_no_sensitive_endpoint_exposed</div></div></div><div class="pass-body"><dl class="pass-fields"><dt>Test function</dt><dd>test_qa15_no_sensitive_endpoint_exposed</dd><dt>What it checks</dt><dd>Sensitive endpoints must NOT return 2xx with their content.</dd><dt>Test data</dt><dd>[/.DS_Store, macOS metadata] · BASE_URL</dd><dt>Duration</dt><dd>4.10s</dd></dl></div></div><div class="test" data-outcome="pass"><div class="test-row"><span class="chev">▶</span><div class="statdot pass">✓</div><div class="name-cell"><div class="tname">test_qa15_404_does_not_leak_stacktrace</div></div></div><div class="pass-body"><dl class="pass-fields"><dt>Test function</dt><dd>test_qa15_404_does_not_leak_stacktrace</dd><dt>What it checks</dt><dd>A 404 page must not contain Python/Java/Node stacktraces or
+framework debug info.</dd><dt>Test data</dt><dd>BASE_URL</dd><dt>Duration</dt><dd>3.91s</dd></dl></div></div><div class="test" data-outcome="pass"><div class="test-row"><span class="chev">▶</span><div class="statdot pass">✓</div><div class="name-cell"><div class="tname">test_qa15_sequential_id_probe_no_oracle</div></div></div><div class="pass-body"><dl class="pass-fields"><dt>Test function</dt><dd>test_qa15_sequential_id_probe_no_oracle</dd><dt>What it checks</dt><dd>Probing common /users/{id} or /api/users/{id} paths must NOT
 return a different response shape for valid vs invalid IDs (which
-would be a username-enumeration oracle).</dd><dt>Test data</dt><dd>[1] · BASE_URL</dd><dt>Duration</dt><dd>9.66s</dd></dl></div></div><div class="test" data-outcome="pass"><div class="test-row"><span class="chev">▶</span><div class="statdot pass">✓</div><div class="name-cell"><div class="tname">test_qa15_sequential_id_probe_no_oracle</div></div></div><div class="pass-body"><dl class="pass-fields"><dt>Test function</dt><dd>test_qa15_sequential_id_probe_no_oracle</dd><dt>What it checks</dt><dd>Probing common /users/{id} or /api/users/{id} paths must NOT
+would be a username-enumeration oracle).</dd><dt>Test data</dt><dd>[1] · BASE_URL</dd><dt>Duration</dt><dd>17.82s</dd></dl></div></div><div class="test" data-outcome="pass"><div class="test-row"><span class="chev">▶</span><div class="statdot pass">✓</div><div class="name-cell"><div class="tname">test_qa15_sequential_id_probe_no_oracle</div></div></div><div class="pass-body"><dl class="pass-fields"><dt>Test function</dt><dd>test_qa15_sequential_id_probe_no_oracle</dd><dt>What it checks</dt><dd>Probing common /users/{id} or /api/users/{id} paths must NOT
 return a different response shape for valid vs invalid IDs (which
-would be a username-enumeration oracle).</dd><dt>Test data</dt><dd>[2] · BASE_URL</dd><dt>Duration</dt><dd>5.59s</dd></dl></div></div><div class="test" data-outcome="pass"><div class="test-row"><span class="chev">▶</span><div class="statdot pass">✓</div><div class="name-cell"><div class="tname">test_qa15_sequential_id_probe_no_oracle</div></div></div><div class="pass-body"><dl class="pass-fields"><dt>Test function</dt><dd>test_qa15_sequential_id_probe_no_oracle</dd><dt>What it checks</dt><dd>Probing common /users/{id} or /api/users/{id} paths must NOT
+would be a username-enumeration oracle).</dd><dt>Test data</dt><dd>[2] · BASE_URL</dd><dt>Duration</dt><dd>9.03s</dd></dl></div></div><div class="test" data-outcome="pass"><div class="test-row"><span class="chev">▶</span><div class="statdot pass">✓</div><div class="name-cell"><div class="tname">test_qa15_sequential_id_probe_no_oracle</div></div></div><div class="pass-body"><dl class="pass-fields"><dt>Test function</dt><dd>test_qa15_sequential_id_probe_no_oracle</dd><dt>What it checks</dt><dd>Probing common /users/{id} or /api/users/{id} paths must NOT
 return a different response shape for valid vs invalid IDs (which
-would be a username-enumeration oracle).</dd><dt>Test data</dt><dd>[999999] · BASE_URL</dd><dt>Duration</dt><dd>4.33s</dd></dl></div></div><div class="test" data-outcome="pass"><div class="test-row"><span class="chev">▶</span><div class="statdot pass">✓</div><div class="name-cell"><div class="tname">test_qa15_sequential_id_probe_no_oracle</div></div></div><div class="pass-body"><dl class="pass-fields"><dt>Test function</dt><dd>test_qa15_sequential_id_probe_no_oracle</dd><dt>What it checks</dt><dd>Probing common /users/{id} or /api/users/{id} paths must NOT
+would be a username-enumeration oracle).</dd><dt>Test data</dt><dd>[999999] · BASE_URL</dd><dt>Duration</dt><dd>6.34s</dd></dl></div></div><div class="test" data-outcome="pass"><div class="test-row"><span class="chev">▶</span><div class="statdot pass">✓</div><div class="name-cell"><div class="tname">test_qa15_sequential_id_probe_no_oracle</div></div></div><div class="pass-body"><dl class="pass-fields"><dt>Test function</dt><dd>test_qa15_sequential_id_probe_no_oracle</dd><dt>What it checks</dt><dd>Probing common /users/{id} or /api/users/{id} paths must NOT
 return a different response shape for valid vs invalid IDs (which
-would be a username-enumeration oracle).</dd><dt>Test data</dt><dd>[00000000, 0000, 0000, 0000, 000000000001] · BASE_URL</dd><dt>Duration</dt><dd>8.26s</dd></dl></div></div><div class="test" data-outcome="pass"><div class="test-row"><span class="chev">▶</span><div class="statdot pass">✓</div><div class="name-cell"><div class="tname">test_qa15_options_method_does_not_leak_methods</div></div></div><div class="pass-body"><dl class="pass-fields"><dt>Test function</dt><dd>test_qa15_options_method_does_not_leak_methods</dd><dt>What it checks</dt><dd>An OPTIONS preflight must not return wildcard methods like
-TRACE, DELETE on the root that could enable cross-site tracing.</dd><dt>Test data</dt><dd>BASE_URL</dd><dt>Duration</dt><dd>3.61s</dd></dl></div></div></div></div>
+would be a username-enumeration oracle).</dd><dt>Test data</dt><dd>[00000000, 0000, 0000, 0000, 000000000001] · BASE_URL</dd><dt>Duration</dt><dd>5.09s</dd></dl></div></div><div class="test" data-outcome="pass"><div class="test-row"><span class="chev">▶</span><div class="statdot pass">✓</div><div class="name-cell"><div class="tname">test_qa15_options_method_does_not_leak_methods</div></div></div><div class="pass-body"><dl class="pass-fields"><dt>Test function</dt><dd>test_qa15_options_method_does_not_leak_methods</dd><dt>What it checks</dt><dd>An OPTIONS preflight must not return wildcard methods like
+TRACE, DELETE on the root that could enable cross-site tracing.</dd><dt>Test data</dt><dd>BASE_URL</dd><dt>Duration</dt><dd>2.26s</dd></dl></div></div></div></div>
   </div>
 </section>
 
 <!-- ── Bug tickets ── -->
-<section class="card" id="bugs"><div class="card-head"><h4>Bug Tickets</h4><span style="font-size:12px;color:var(--ink-3)">1 total</span></div><div class="card-body" style="padding:0">
+<section class="card" id="bugs"><div class="card-head"><h4>Bug Tickets</h4><span style="font-size:12px;color:var(--ink-3)">2 total</span></div><div class="card-body" style="padding:0">
 <section class="card">
-  <div class="card-head"><h4>Root-Cause Summary</h4><span style="font-size:12px;color:var(--ink-3)">1 clusters</span></div>
+  <div class="card-head"><h4>Root-Cause Summary</h4><span style="font-size:12px;color:var(--ink-3)">2 clusters</span></div>
   <div class="card-body">
-    <div class="cluster-headline">1 bug ticket(s) → <strong>1 unique root cause(s)</strong></div>
+    <div class="cluster-headline">2 bug ticket(s) → <strong>2 unique root cause(s)</strong></div>
     <div class="cluster-list">
 <div class="cluster-row">
   <div class="cluster-meta">
@@ -743,6 +837,16 @@ TRACE, DELETE on the root that could enable cross-site tracing.</dd><dt>Test dat
   </div>
   <div class="cluster-title">Uncategorized failure</div>
   <div class="cluster-tickets"><a href="#QA-15 -001" class="cluster-bug-link">QA-15 -001</a></div>
+</div>
+<div class="cluster-row">
+  <div class="cluster-meta">
+    <span class="badge MEDIUM">MEDIUM</span>
+    <span class="badge P2">P2</span>
+    <span class="cluster-count">1x affected</span>
+    
+  </div>
+  <div class="cluster-title">Uncategorized failure</div>
+  <div class="cluster-tickets"><a href="#QA-15 -002" class="cluster-bug-link">QA-15 -002</a></div>
 </div></div>
     <div class="cluster-help">
       Bugs sharing a root cause are grouped here. Click any ticket ID to jump to its full bug card.
@@ -758,12 +862,12 @@ TRACE, DELETE on the root that could enable cross-site tracing.</dd><dt>Test dat
         <span class="badge P2">P2</span>
         
       </div>
-      <div class="bug-title">Failed: Test qa15 no sensitive endpoint exposed</div>
+      <div class="bug-title">Failed: Test qa15 https enforced</div>
       <div class="bug-meta">
         <span><a href="https://dev.mehadedu.com/en" target="_blank">https://dev.mehadedu.com/en</a></span>
-        <span><code>test_qa15_no_sensitive_endpoint_exposed</code></span>
-        <span>2026-12-12 19:48:42</span>
-        <span>10.01s</span>
+        <span><code>test_qa15_https_enforced</code></span>
+        <span>2026-12-13 19:21:22</span>
+        <span>15.02s</span>
         
         
       </div>
@@ -774,18 +878,191 @@ TRACE, DELETE on the root that could enable cross-site tracing.</dd><dt>Test dat
     
 <div class="info-block analysis" style="margin-bottom:16px">
   <div class="ib-label">What this test was checking</div>
-  <div>Sensitive endpoints must NOT return 2xx with their content — verified against https://dev.mehadedu.com/en. Test parameters: /swagger.json, swagger spec.</div>
+  <div>The HTTP version of BASE_URL must redirect to HTTPS — verified against https://dev.mehadedu.com/en.</div>
 </div>
     
 <div class="info-block analysis" style="margin-bottom:16px">
   <div class="ib-label">Test data used</div>
-  <div style="font-family:var(--mono);color:var(--accent);font-size:12px">params: [/swagger.json, swagger spec] · src: BASE_URL</div>
+  <div style="font-family:var(--mono);color:var(--accent);font-size:12px">BASE_URL</div>
 </div>
     
 <div style="margin-bottom:16px">
   <div style="font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.6px;
               color:var(--ink-3);margin-bottom:8px">Steps to Reproduce</div>
-  <ol class="steps"><li>Open a browser and go to https://dev.mehadedu.com/en</li><li>Use these parameters: /swagger.json, swagger spec</li><li>Observe the result: it does NOT match what the test expected (see Actual Behavior)</li></ol>
+  <ol class="steps"><li>Open a browser and go to https://dev.mehadedu.com/en</li><li>Observe the result: it does NOT match what the test expected (see Actual Behavior)</li></ol>
+</div>
+    
+<div class="two-col">
+  <div class="info-block expected">
+    <div class="ib-label">What should happen</div>
+    <div>The HTTP version of BASE_URL must redirect to HTTPS.</div>
+  </div>
+  <div class="info-block actual">
+    <div class="ib-label">What actually happened</div>
+    <div>Browser automation error (TimeoutError): APIRequestContext.get: Timeout 15000ms exceeded.
+Call log:
+  - → GET http://dev.mehadedu.com/en
+    - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/160.0.8195.19 Safari/537.36
+    - accept: */*
+    - accept-encoding: gzip,deflate,br
+  - ← 301 Moved Permanently
+    - server: nginx
+    - date: Sun, 13 Dec 2026 18:38:04 GMT
+    - content-type: text/html
+    - content-length: 162
+    - connection: keep-alive
+    - location: https://dev.mehadedu.com/en
+  - → GET https://dev.mehadedu.com/en
+    - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/160.0.8195.19 Safari/537.36
+    - accept: */*
+    - accept-encoding: gzip,deflate,br
+    - host: dev.mehadedu.com
+tests/test_qa_comprehensive.py:3255: in test_qa15_https_enforced
+    resp = page.request.get(http_url, timeout=15000, max_redirects=5)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/sync_api/_generated.py:614: in get
+    self._sync(
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/fetch.py:342: in get
+    return await self.fetch(
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/channel_owner.py:394: in finish
+    raise e from None
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/channel_owner.py:353: in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/utils/zones.py:58: in run_async
+    return await func()
+           ^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/fetch.py:462: in fetch
+    return await self._inner_fetch(
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/fetch.py:587: in _inner_fetch
+    result = await self._channel.fetch(
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/channel_owner.py:410: in _mapped
+    return mapper(await awaitable)
+                  ^^^^^^^^^^^^^^^
+playwright._impl._errors.TimeoutError: APIRequestContext.get: Timeout 15000ms exceeded.
+Call log:
+  - → GET http://dev.mehadedu.com/en
+    - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/160.0.8195.19 Safari/537.36
+    - accept: */*
+    - accept-encoding: gzip,deflate,br
+  - ← 301 Moved Permanently
+    - server: nginx
+    - date: Sun, 13 Dec 2026 18:38:04 GMT
+    - content-type: text/html
+    - content-length: 162
+    - connection: keep-alive
+    - location: https://dev.mehadedu.com/en
+  - → GET https://dev.mehadedu.com/en
+    - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/160.0.8195.19 Safari/537.36
+    - accept: */*
+    - accept-encoding: gzip,deflate,br
+    - host: dev.mehadedu.com</div>
+  </div>
+</div>
+    
+<div class="shot-wrap">
+  <div class="shot-label">Proof of Concept — Screenshot</div>
+  <img class="screenshot" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABQAAAAMqCAIAAABSYXvKAAAzmklEQVR42u3deXhU9aH44ZOVANkgEAhbkEXBBYEioLiAWK1V620pLlRtrfa2ivpza29vq7ftbavVVu3lqt0eq9X21qqtVrmt9lYFRRFxYVNAdtmXLAQSQtbfH5McxmzMZIGg7/v4+IRkMpk58z3L58w5ZxJeGjQoAAAAgI+7RJMAAAAAAQwAAAACGAAAAAQwAAAACGAAAAAQwAAAACCAAQAAQAADAACAAAYAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAQwAAAACGAAAABob8kmAbSvbkOHTnjppcjXu/7xj6Vf+9on+Yl0nqnhkWDKA1hoQ2sCeNLbb6f26tXCDV4bN65i584WbjB57dqEpKTo79RWV1eXle3fvLlk0aItjz9e8u67LfzKgjPPLFuzJvxRztSpo37728jXZWvXLpgypcHvpg0Y0PeLX8weP77b0KEp2dlBQkLV7t2Vu3eXb9xY8u67xW++WfzGG3HMjUOG9J0+PXvChK75+clZWTX791cWFu7fsqX4zTcLXnqp8SPvOnjwxLlzo7/z5qc/XfrBB7FMliAIasrLKwoK9ixduv3pp3c+/3z4/VMWLOjSt28sD3j/tm2vT5jQumnYxCtVU1NdWlq+aVPxm29ueeyx0lWrYnkW0Raee+7e999v4sa1tTVVVTX79lUWF5dv3Lhn6dLtzzyzd/lycynQpFYsBol3Kf2x0UHr4hbWra1YgdK6DS0stD+BEtPSsk86qcdpp/U87bT0kSODhITI998444x969c3uPHxv/xl73PPbe6utv7pTyu+9a3G3+95+un9Lr00c+zYlJyc6r17S1et2jl79uY//KG2qupQ3rizBHAQBMuuuWbn3/7W+PtpAwac/NprrbjDhKSk5IyM5BEjuo8YkXfJJevuuWf9rFltf3pJXbsO/e53+82Y0WAllJqbm5qb23348Jwzz2yymZu+t27dhv/gB3nTp4eDLAiCxJSU5PT0roMGZU+cmPWpTy2aMaPBb/X94hcbfmfatDV33hn7+E7r3z+tf//en/lMwZw5y77+9Zry8sM4vyUkJiZnZKSPHJk+cmT/L31p+c03b//rX9vprhMSU1ISU1KSMzO7DhrUY9KkQd/4RuHcuctvvbVixw5Luk+OcbNnZ5xwQuTrV449trq01DQBc1AbdYZ1cQeuQD8uI7N1G1ofm/moc868FimdcwoPvu66/Ouv77it/WPuvDPvkksOzIY9emSPH589fnzepZcuvvzy6Hc6O+7GnS6A21Fkd2liamqvz3zm2P/6r4TExCAIjrr55p0vvFC6cmWb6rd79zGPP54xalTkn2Vr1qyfNavo9derioqSs7Mzx47tc8EFvT/72djvbeyTT6Yfd1zkn3uWLFl377273367trKy61FH5V5wwYCvfKXJqOv7hS80+F6fz39+7d1311ZXxzJZsk46aeQ993TJywuCIGfy5GHf/e4Ht98eBEGDHWPDv/e9AV/9auTrzY8+GrlNR7xSqb17D7z66kHf+EYQBAnJycfceWfBnDlVu3e38Ctx3P/atSlZWRmjRw+86qqep58eBEHPM8446e9/f2fatMZ7s4BPuEO/GPz4iWspfQTrsHVxx61AP4FauaGFhfYnUnV5edG8eYXz5hXNmzf8Bz/I+tSnYvmtbU89tfyWWw5e1zfdFDbqB7fdtvXJJ9NHjjzh179Ozc1NHznyhIceeufznw8Xnh13447TWS6CVVNRsePZZ4teeSVcV+VMntzG+xxx111h/e5euPCt88/f/swzFTt21FRWVuzcueuFF9677ro3P/3p3QsXxnRvd98dLpSL5s9/Z9q0gpdfriopqd63b+/776+96643p04tWbSowW/1mDgxrX//8DlGvujSp0+PU0+NcbIUvfba6h//OPxO3kUXJaalHcZXqmLnzrV33VW+ZUu4uupxyintdu+1tZXFxYVz5iy+/PJN9Ydkp/bqNeq3v01MSbGwO8TK1qx5OT8/8t/H4MSbj9nTwRggdp1kXdyxK9AjX+s2tLDQ/mTacP/9i770pQ9/8Ys9S5cGtbXteM9d+vbNv/bayNeFc+ZsfuyxmvLyknffXffzn0e+mXniiX2nTevoG3eoznURrPLNm8OvU3r2bMtdZYwalXvBBXVVVVX1/k03VZeVNTlrNXnUexP3dv754b2tuOWWcA164MFv2bL27rsbfDP6mKu1d901rH7nVt9p0wo/ejJSC3a/9daBPRZpaV3z89v43nhbK7WmpmzVqrR+/cJtiI74K6t//OOcqVO75ucHQdBt6NC8Sy7Z/Nhjh+X5NrgGw3vXXTfommv6XHhh2oABVSUlhXPnrrv33vJNmw5+P0OG5Eyd2vP007sffXRKTk4QBFUlJWWrVxfOmbP50Uer9u4NgmDIv/1buGhYevXVu/7v/8JfT83JOWXhwsjB/MVvvPHuxRen9uo16e23Iz/d9pe/LL/ppsjX4S7Vih07XjvppMg3o0/zXvW972165JEGz+v9G2/Mnzkz97zzuvTvv3fZsrf/5V9auPhE9oQJ+dddlzl2bEJiYunKlZsefnj7X/96xqpViampQRBU7Nr1WjN7IhOSkwdedVXf6dO75ufX7Nu3+5131v/85+EGzaiHH84588zo258edSLinKFD23JySJNPp/sxx4z/xz+iJ8JRN9+ce955KT17lm/cuOXxxzc99FBtTU3vc84ZcPXVGccdFyQmlq5YsfG3v93x7LPtPkLaujRPT8+79NJeZ53V/eijkzMzq0tL965YsWP27K1/+lPN/v3NPdqDvu6NbxAEQXJmZr8ZM3KmTu0+fHhyRkZ1Wdm+9esL587d/Nhj+7dvb2GyN763roMGDbj66h4nn5zWv39ily4VO3aUb9lS8u67u/75z91vvllbU9Nx83I7joG4XoK6G8c2DXtOnnzi734X+XrLH/6w8jvfqVsXdOlyRv35q3uXL1/4mc90xBzU8su3/JZbDjpUYn+msQy8YbfdNrB+QfTe9dc3fgma03nWxQddgcY1inqcfPKgmTMzx4w56KI4roEU7yM56Fwcy8hs3YZW60bXsmuuafuaKJbp0zU/f9zf/pacnh4Ewf7t2xeefXZlcXEQBAlJSWOeeipr7NggCILa2sVXXDHgyivbOPPGu16O5fHHMilaPVdaaHf0Zk+r9f3CFxKS6wqx8NVXw+8Xhu9TBkHeRRdtfeKJDr1xO77WjZdRnSuAu9TvoA2CYH/9LtLW6fO5zx2YrPPmlW/c2J73FhXqLUjq1i0847x8y5aNDz3U//LLuw4eHARB73POSc7IqNqzJ6Y/H3UmTGRZefhfqsQDxw5UFhV1SGZXVW178smjbr018s/cz33ucAXwR17T9PQxTzyROXp0XZT26tV32rScqVMXXXrpQa8ZM+Hllxt8JzUnJzUnJ3vChP6XX/7OF79YvnnzlsceG/T1r0cqt9+MGdEB3Pu888JT2bf95S+R9VnpypXdjzkmCILsiROj14J195+b223IkLK1ayPbSeENihqdqJ+UkTH2z39OHzkypiXj9Okj7r47oX4MZI4Zc+yYMRknnnjwqde9++g//jF7/Pi6QZSamjNlSo9Jk975/Of3LFt2+F/cj06EbsOGDbvttvSRI/dv25Y/c2Z4s8wxY4777/9Oyczc/Pvft+8IaeMuvxN+9asu9VvVQRAkZ2VlT5iQPWFCvxkzllx55f6tWw/6lGO8QdbYscf/6lepubnRmwUZo0ZljBrV/8orl994Y/S4bfne0keOHPPUU5Gtw7q1QL9+Xfr1yxo3buDXvvbuxRfHdYXCwzsG4noJWjcNaw/rwr/l0dLcT1v3TONaIh156+LmV6BxjaJ+M2Ycc8cd4aOKfVEcy0CK/ZG011zcig2tVo6u9lgTxTh99m3YsPLb3z7u/vsjOzuO/tGP3rvuuiAI8q+9tq5+g2DDgw8WvvLKgCuvbFOxxLlebt0qoxOy0O4IWfVzRxAE0Wcglm/aVFtVFSnYjNGjE1NSaiorO+7G7fVaN7mM6iyHQCempuaef37ktM8gCKr27Nkxe3Zb7jAzakdXyTvvtPHhfeTeYr78YO9zz03q3j3y9Y5nnw1qa7c/91y487j3eefFOhDHjQu/rikv3/fhh4f3xUpITOw+dGjdvF1dvbv+Tch2V7J4cfSAbrjxcTj0OOWUoLZ2wZQpr4wY8cHtt0c2gFKys4974IFwn1Zz9r7//qrvf/+t8857bezYucOGzT/55HX33BO5hy79+kXekSjfsqXgn/+s24l4xhnRy+Xc+gFTs39/eAm6MGXT+vWLHOCXnJHRPWqrMYzh8Iv927c3vvRoj5NPTs7MXPLlL79y7LEv5+eHb900sTt2yJBj7rgjspatLC5e9KUvzR0+fPFll+VNnx7ZzdzS1Js0KTkjY+G5584bMyZcMCWmpoZLriVXXvlyfv6epUvDX4k8nsh/Hb0ftMfJJ1fs2DH/lFPmn3LKvnXr6rYqpk3Lnznzw1/+ct7o0YsuuSR8DINvvrnJAdmWEdL6XYd9+pz4u99FRktlQcGSr371lWOPXXzZZZUFBZFF/6iHHmryqr8Hfd0b36BLXt6oRx6JbARUFhUtvvzyucOHv33hhZG3uJPT04978MHwIMaD3tvgG26IrJP2Ll++YOrUucOGvTZu3NsXXrjmxz/e/dZbQbu+/duhYyCul6D10/Bg21IdOge1PFqa/Gmrn2nsS6Qjbl3cwgo0rlHU/eijj/7hDyMjsLKgYNEll8wdPnzRpZf2/cIXDrooPuhAiuuRxDIXxzIy493Qav3oCtdEo0dvfvTRVqyJ4po+O557bssf/1i3Hr/ggtzPfS7jhBMG33hj5Du733pr3b33tnHmjXe9HPvjP7wrZQvtjpjCvc4557QlSyavXXvae++N+9//Hfrtb0dvataNqPplVBAElYWF0U8nvGZBYkpK2sCBHXrj9nqtm1xGHf4AnvDSS1M2bDhj1arjHnggMvfuW7du8eWXVxQUtOVuoz+oqWLXrgPrnuTkKRs2NPhv4FVXxXFvMV+dLPqYq+3PPBMEwY6o6z3mNboiZZP7BXpMmjSs/vCJIAi2PvHE4b0KdGrv3kO/851wbtn08MMtHNsZeXGj/xv75z/H/reiJ3Xk6tCdYWfN8ltvLVu7tnrfvs2PPrqrPla7DRly0AuqLTz33E0PP7xn2bKKgoKaysryLVvWz5oVfghHzpQpkUXtpvojZxKSkvIuuqhusufmhrvNdv3f/4XvV0S/lxt5Ezhr/PjIfBS5hEDkm8np6QdOrGrmOu3LvvGNgjlzDnrtwYFXXx2uUDfcf3/RvHk1FRWFr7664YEHDj7tamvfu/bave+/X1lYuDbq4quxvGVxCNRWVS2/5ZbyzZvLN2+O/piTsjVr1tx5Z2VRUdH8+eFmWWpOTlrUESvtMkJabdC114bnjKz6wQ8KXnyxurS08NVX195zT93uz+OO63Phha173RvcIP/aa5OzsiJfr581q/CVV2oqKkoWLQpPj0xMTR1Sf+DGQe+t2/DhdXuC160rW706coGGkkWLPvz1r9+ZNq34zTePlDEQ10vQ+mnYAW8mxLWUbnm0NP5pW0ZLjEukI2td3PIKNK5RNPCqq8J9autnzSqaP7+moqLo9dc33H9/LIvidlyktNdcHO+GVlvmo7o1UVHRmp/8pBVrongXuau+//3SFSsiXx/zox8dO2tW5LWrLCp67/rr2x458a6X27LK6Gw+gQvtNkrOyEjOykpISkpOT884/vhB11wz4Z//7HX22R+5TdT2doMzEaKPDI9Mk467cXu91k0uo5I74WjuMmBA3kUX7V22rPHb33HsZI1+c6bN4y8h/vceu/TrFx6VWrZ6deTzbEtXrdq7fHnk7fusk07qmp+/b8OG5jZKGn+zcM6cNXfccRh3VTSo0w9/8YuNDz3UgX8yMY4dNCc9/3zrjpdrcNZTy8rWrClbvTr8587nn+/16U9Hvu556qktn/qSmps74Iorepx6atfBg5MzMhq8H5iYlpaSnV1RUFD02mtlq1d3GzYsCIJ+F1+8Ydas2pqa3M9+Njy0KXL8c13Nzp8fHjSSPWHCtj//OTLqqsvKCl99tfc550Te+M066aRwR2aTAVy2evWeJUti2tt62mkHnv7f/37g67/9bei//3vLv1v6wQeR47GDIKjau7e6rCypW7fI4rgzLHn2rlgRbnVF74ArmDOnyb1pTT7stoyQ1u/Qrf8TtVVVu+rPlgmCoHjBggO3Ofvs6JET4+ve+AY5Z53V5ADY9Y9/hEOxx6mnJnbp0vgEqsb3Fu7K6f3Zz578+ut7li0rW726dOXK4jffPCwH4LV6DMT1ErR6GtYe8rfEYx8tTf601c+0ub+1+kc/Wv2jHx2J6+JYVqBxjaLoy3dF33jn3/8+7GCX0j3oQIrrkbTXXBzvhlarR1f0mqi6tLS6tDRygEDsa6J4F7k15eXLZs4cN3t2UteuyVlZdRv3tbXLb7mljaf7tW693OpVRpNaMVdaaB96FTt3bvzNbwrnzi1bu7aioKDbUUcNvuGGyH75pO7dj3vggTfPOqvpxWCDGbPlLfOOu3EbXusml1Gd5WOQEpKSuubnD//e93pOnpyYktJvxowgIWHlt7/d6rvdv3Nn+AZ69G7F2qqql/PzgyAYfP31RzX/NkVL99a7d0y7nKdNC4slsss5Ysezz4ad1nfatMihLy2oqaio2LVrz9Kl259+OnquO+wSU1OTMzODhIQW9i+08QM2ol+4msrKqpKSw/6s92/b1tw/Gx9DEi39uOPG/PGPTe7TOrAoqN+Du/nRR4f/539G7rPn5MkFL70UXtGtsqAg+pIt1aWlJUuWRE4lirRu5P+73367aN683uec0yUvr+ugQdnRJwDPm9f4T8d+iabw2i1BbW3009+/dWtQW9vyYeoNNoZqKioiAdwZDm5vsNysjdoxGf0x1AnRC+imHnarR0jrd88lJYUvSkJy8un17zM0ELmeXLyve4MbJCQlpeXlhev16ClTW1VVUVAQuaJPYmpqam5u4ysvNP5zO557LjwRLvIhq8E550RGV8FLLy2/9daPHCLVWcdAXC9Bm6ZhB2xLxb6Ubnm0NP5pW55pO140rnOuixuvQOOdkbv07XtgURw1bfdv337QRXHLAyneR9Jec3FcG1ptGV0N10SVlUnNL9Lba5Fbtnr1qu9/f8Rdd4Xf2fTIIwUvvtgugzyu9XJbVhmd0Cdwod06DT5iau/y5e/NnDnmiSeyTjop8uD7zZgRfi56VUlJSnZ2uLBqsOw6sAt79+4OvXF7baQ1uYzqLOcA11ZXl61du/zmm8Pv5E2fHp60E3z0nfEGb51F/zM8JKkk6ryazDFj2vjwWnFv0R85eNStt4ZHlw35t3+LXjE3t8BdcOaZkRMA5g4fPv/kk5f967+2fY0b7zRs/JDmDh/+7kUXRT7CITkra/CNNw777nc7blSEVxIKIidyd4YjST76GGLfYz38e98L63fjb37z2rhxkde3yTOdtj71VHjgX79LL+2Slxd+vNv2Z59tcLhU+I5u18GDuw0ZknH88ZFdmOF1R7InTgxPAC5bs6ZBoYXbdodg4jX8K53s0KDaZiZCbfShKAd9xVs7Qjpa3b6GOF/3lm7Q8svX1E8b39umhx9ed999kUugf3QbMyFn6tRjoo6TP5LGQOwvQbzTMOpPH/w8z46ef+MaS3E+03ZcInWSdXF7rUCbnJHj323WDgMpfCTtNRe3frOtjaOrY9ZEjV+pyNr5wD9POKHjLgzRQauMTshCu/WTrqZm5wsvhP9MHzHiwP6a+kMkgo9+KE9CYmK4KVtTWRmp/Y67cXu91k0uozrXvFdRUFC1d2/kTOWE5OSugwZFjlaK9H3kmo1BEKT27Bl9VlD0+4ThftAdzz0XXpa95+mnd8nLa8sBdR+5t1NPTevXr7zFo1ayxo7tNmTIwXfaDRiQPWHCIbvMabzTsMlNnOIFC5Z9/euf+utfI3tZBl599c7nn4/+cIj2kpiSEn3i1o76a5Y0J/bDmNuiS/1ewLrpFvUJFi0cyJSQmBhePaWysHD1j38cLiWbfFewurR025//3P+KK4IgyDnzzAHr14ezdONDkormzRt8/fWRr/Nnzowc6rx7wYLSVasqCwtTevbMmTo1XO82dwJw7Mo3b67bMZyQkJqbGz7rLnl5QaeJvcOodSOkTeuw6uryrVsjO7Or9+179fjjO+7CJNF/KyEpKTU3N1yuJiQnp+bkhAuKWK+VUFu7/uc///DBBzPHjk0fMaLbsGGZo0dnnHBC5Ic5U6a0fIxJZ9mMiOcliHsaRj396O2nA28AHgmTpX1GS/w61bq45RVovDPy/q1b694vTUjokpsbbpN06dOn6UVxzAMp7kVKO83FcW1oHcbR1bpFbu/Pfrb/5Zd/ZHCOG3fUzTc3/vjMjl4vH8pVhoX2EbTQjp5Fdy9YkDN5cuTrMByCIEjLzw/Pp9uzaFHkTNWOu3H7PbcmllGJnWrqp/buHX2V6uhPJiiaPz/8OnvSpOjf6hH1z+LXX6/blbh4cXgd6YTk5BE//Wlbdr00vLef/SwxJaXhGrRfvyH1HykcXW4LpkwJr+cW+W9+1AM+NB/33Lpp2Jw9S5YcOJUxIWHIN7/ZEY922H/8R9dBg+r2Ra1Zs/XxxzvDEO02dGjk7Ny6VVrUZQMKmzq0uH4RmBgelVFbVRUuHLMnTmzuU5QPXAorOXlQ/TZB2Zo1jc+LK3n77ep9+yJf9/mXfwmCoGb//pJFi4La2sjVR3qdffaBT11r4UHGJvpz23rXn0ITWbu325Iqaj3UeEYb86c/he/hNKjNI3iEtO2phZ++kNS1a6+oF6UjhFcpD4Ig/GiZBsOsaN68xicAHyQM3nhj0yOPfHDbbW+df3545bDE1NToi1d35pc+rpcgrmlYHbXTOnr7KfoX45qDDqV2Hy3DbrstHAO5UZ+a05xOuC5uYQUa1yiKXp5E37hX5PDjxvtV4xlIrVikxDIXtzwy493Q6ohlUYzzUbzTJ23gwBH1oVu6alVh/SmL+dde2zPq9N1YZt4mF4PxrpfjffwtP6p450oL7U6y0E5ITOwd9dbR3qgrUW/7y1/ChxQ9RHPOOCP8Ovyo3o67cfvvgoxaRnWWAE5ISuo2ZMjIqJNw9i5fHn0W0Mbf/CbcHzDw6qv7Tp+e0qNHam5u/rXXhkOqsqAgvNZ8EAQrvvWtve+9F07lsU8/3eucc1J69EhMSemanx/unoxR9L31mDRpzFNP5UyenJyenpiWlj5y5JBvfWv8iy9GDtlNTE0Nz9jcv3179Nv9dfvqNm0Kn1rueeclde16aCZyK6Zhc9bPmhWe2Z89cWL0h9C2bRwkJGdl9Zw8+cTf/z7y/mcQBBW7di256qp23hvUBiN++tOuRx2VmJbW/7LLwuvm7Vu/PvxooiYXbeE17lNzcwdefXVS9+7Z48cfe999zf1K2erVReGeiObf/g2CoKaycvfCheFGQxAEJe++GznEK/KGxoH2rq4+6N6Ng9r00EPh8WP5/+//ZU+cmJiS0uPUU6M/hK2Nog/W6H3eeYd3C/7QjJA2+vDBByuLiyNfH/OTn+RddFFq796JaWldBw3KnjBh8A03jH366QabWa224cEHw5NzBt9wQ8/TTktMSckcPTo8mLOmomJd/VU0D+qYO+8cec89vc85p/vw4cmZmYmpqZmjR6cfe2zdWmDFiiPlrYm4XoK4puHeFSvCLfgep53W6+yzkzMycj/3uUHXXNP556D2HS3x6rTr4uZWoHGNok0PPRTOHeGiOHvixPCAoAbiGkhxPZLY5+KDjszYN7QOwehq4dHGNX0SU1KOe+CByPV4aior37/hhuU331x3CZ+EhJE//3n0Cc+tm3njXS/Hu8o40lfKFto9J08e8+STg/71XzPHjEnNzY3MUMfef394cGLV3r3Rn5C8f9u2DQ8+WPe7Z5zR/4orEtPSMseMya9fvJQsXryt/vMCOu7G7aXJZdThPwS6yUssVhYULL/llo/0wJo178+cOfK++5K6d0/q2nXkz37WcPRs377sa1+Lvk5SdWnpO1/84vAf/CBv+vQgISHj+ONP+PWvW/04G9xb5ujRo+rfo2ug19lnh5f5Lo560zVa0euvRz7hJql7916f+cz2p58+BJO6FdOwhbva8dxz4QXij7rppncvvjjGF3fVf/zHpqYmXXMX21z+zW9WNH9U9iFW9PrrSd26TYy64lwQBFUlJe/NnNnylvqaO+448fe/jwTqsNtvj1yls/iNNyp27coYNarJX9n8yCM9TjklKqNrtzdzScaiefPCz9AOoq5h2OCIvj1Ll0YfVdHKUbR27crvfGfE3XcnJCam5uSM+dOf6navPPRQ/8svrzvOom3HrG5/5plwv/Uxd9xxzB13BEGw8+9/X/aNb3T+dWqrR0ibdhls27bkiiuO/+Uvu/Trl5KdPeKnP23iRk19DnDrNgqXfOUrx//616m9e6f06HFi1CozshJdftNNe5Yti/HeUnr06H3uuX2b+hya6n37Vn3/+0fKtlRcL0Fc07C6tPTDX/1q8A03RIruhN/8JvL9dffee1TUVTNaPQfFtZQ+vKMlXp15XdzkCjSuUVS6atUHt99+zB13BAkJzS6KP7oNE/tAiuuRxD4XH3Rkxr6hdQhGVwuPNq7pM+Tf/z2z/gOW1v3sZ3vffz8IghW33DLqkUeCIEjt1evY//qvxZddFtkn0rrVX7zr5XhXGUf0Svnjt9AODfjylyMXTG1gYv2lUvcsXfrW+ecHQZCQlJQ9fnx2/adpNlCxc2dkVH9kP91993Xp0yfv4ouDIDj6hz88+oc/DH9UumLF0quuinzWZkffuF00uYzqROcA11RWVu3eXbZ6deHcuZv/8IfGVwDb+cILJVOm5F1ySY9TT+0+dGhyVlZtTU1VcfHelSsLX3556xNPNN64ry4rW/HNb374i1/0nT49e+LEbvn5yVlZNfv3VxYXVxUX79u0qeStt4oXLoz+BOqWGri5eyssLN+8effChbtefDH46DFXRc2sdIvnzw8/4jVv+vRDs9Jt3TRsYR927gUXRN5djOzDbvsJVLVVVdXl5VVFRfs2bdqzdOn2v/wlPAm8k6jeu3fJV74y6Jpr+lx4YdrAgdUlJYWvvLLu3nv3ffjhQbpo/vx3p08ffOONWePGJSQnl2/cuP2ZZz785S9HN39o965//nP/li3hScLFCxY0d0JUgzN7wwDeu2JFZXFxeMG9ojYf/xyx7cknyz/8MP/66zPHjElITCxduXLTww/vmD07/DztNmb2zhdeWH7rrf0vu6z78OHRV8I7IrR6hLRRyeLFC846K2/69F5nn919xIiUrKzqffsqdu7cv3Vr8RtvFL766p7Fi9vrb+1+550FU6f2mzGj19Sp3YYPT05Pr963b9/69YVz525+9NH927fHflcrvvWtHf/7vzmTJ6cfe2xqnz4p2dk15eXlGzcWvfHGpocf3rd+/RH00sf1EsQ1Ddfdc8/+bdv6X3ZZt6FDa6uqShYt2vDgg7sXLmxuW6pTzUHtOFri1ZnXxc2tQOMaRVv+53/2rV+ff911maNHBwkJkUXx9r/+tcG5pq0bSLE/ktjn4lhGZowbWodgdLX8aGOcPr3OOitcMxa/8cbG+rdhCl5+edPvfjfgy18OgqDHpEn51123ftastsy88a6X4xppR/RK2UI7CILCOXPe+cIXek6enD1+fJe+fVN7905ITa3avbv0gw8KXnxx6+OPN76IXW1NTWTW7jdjRtbYsSk9e1aXlpZ+8MGO2bO3/OEPDY7K7Lgbt4sml1EJL9WfZhm7SW+//cHttzd5OF/agAEnv/baa+PGddw1LeAQ6zZ0aPgmya5//GNp/Rm5h8BRN900+MYb62bgb36zg86LaBfdhw8fX3+STMHLLy/5yleMEIBD74xVqyJv+lXs2vVa/ScI8An0SV4vQ8sSTQLotNL69498UVNe3nFnkLaLvEsvDb+O/kx5AMB6GTqPVh4CffwvfmHaQcdJSE7uccop4QUVt/zxj018yuJhMviGG7rk5e2YPbts7dqKnTu75OX1u/TSgV/9auSnpStXduZ3qgHgY8Z6GTo8gB1RAx1q3OzZ0Vcp37d+fcddKLU1S43MzH4zZvSbMaPxj0oWLVr29a8f+iv3TtmwoeUbvBz5jMQj0Mf4qQHwcV0vw8ctgIFDoLaqav/27QUvvrh+1qy2X725Ha277769K1bknndet6FDu/TtW1tTU7lr156lS3fMnr3z+efb/fJ9AID1MrSX1lwECwAAAI44LoIFAACAAAYAAAABDAAAAAIYAAAABDAAAAAIYAAAABDAAAAAIIABAABAAAMAACCAAQAAQAADAACAAAYAAAABDAAAAAIYAAAABDAAAAAIYAAAABDAAAAAIIABAAAQwAAAACCAAQAAQAADAACAAAYAAAABDAAAAAIYAAAABDAAAAAIYAAAABDAAAAACGAAAAAQwAAAACCAAQAAQAADAACAAAYAAAABDAAAAAIYAAAABDAAAAAIYAAAAAQwAAAACGAAAAAQwAAAACCAAQAAQAADAACAAAYAAAABDAAAAAIYAAAABDAAAAACGAAAAAQwAAAAHLESamtrTQUAAAA+9rwDDAAAgAAGAAAAAQwAAAACGAAAAAQwAAAACGAAAAAQwAAAACCAAQAAQAADAAAggAEAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAQwAAAACGAAAAAQwAAAACCAAQAAEMAAAAAggAEAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAQwAAAACGAAAAAQwAAAAAhgAAAAEMAAAAAggAEAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAQwAAAACGAAAAAEMAAAAAhgAAAAEMAAAAAggAEAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAQwAAAAAhgAAAAEMAAAAAhgAAAAEMAAAAAggAEAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAEMAAAAAhgAAAAEMAAAAAhgAAAAEMAAAAAggAEAAEAAAwAAgAAGAAAAAQwAAIAABgAAAAEMAAAAAhgAAAAEMAAAAAhgAAAAEMAAAAAggAEAAEAAAwAAgAAGAABAAAMAAIAABgAAAAEMAAAAAhgAAAAEMAAAAAhgAAAAEMAAAAAggAEAAEAAAwAAIIABAABAAAMAAIAABgAAAAEMAAAAAhgAAAAEMAAAAAhgAAAAEMAAAAAIYJMAAAAAAQwAAAACGAAAAAQwAAAACGAAAAAQwAAAACCAAQAAQAADAACAAAYAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAQwAAAACGAAAAAQwAAAACCAAQAAQAADAAAggAEAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAQwAAAACGAAAAAQwAAAACCAAQAAEMAAAAAggAEAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAQwAAAACGAAAAAQwAAAAAhgAAAAEMAAAAAggAEAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAQwAAAACGAAAAAEMAAAAAhgAAAAEMAAAAAggAEAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAQwAAAAAhgAAAAEMAAAAAhgAAAAEMAAAAAggAEAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAEMAAAAAhgAAAAEMAAAAAhgAAAAEMAAAAAggAEAAEAAAwAAgAAGAAAAAQwAAIAABgAAAAEMAAAAAhgAAAAEMAAAAAhgAAAAEMAAAAAggAEAAEAAAwAAgAAGAABAAAMAAIAABgAAAAEMAAAAAhgAAAAEMAAAAAhgAAAAEMAAAAAggAEAABDAAAAAIIABAABAAAMAAIAABgAAAAEMAAAAAhgAAAAEMAAAAAhgAAAAEMAAAAAIYAAAABDAAAAAIIABAABAAAMAAIAABgAAAAEMAAAAAhgAAAAEMAAAAAhgAAAABDAAAAAIYAAAABDAAAAAIIABAABAAAMAAIAABgAAAAEMAAAAAhgAAAAEMAAAAAIYAAAABDAAAAAIYAAAABDAAAAAIIABAABAAAMAAIAABgAAAAEMAAAAAhgAAAABDAAAAAIYAAAABDAAAAAIYAAAABDAAAAAIIABAABAAAMAAIAABgAAAAEMAACAAAYAAAABDAAAAAIYAAAABDAAAAAIYAAAABDAAAAAIIABAABAAAMAAIAABgAAQAADAACAAAYAAAABDAAAAAIYAAAABDAAAAAIYAAAABDAAAAAIIABAABAAAMAACCAAQAAQAADAACAAAYAAAABDAAAAAIYAAAABDAAAAAIYAAAABDAAAAAIIABAAAQwAAAACCAAQAAQAADAACAAAYAAAABDAAAAAIYAAAABDAAAAAIYAAAABDAAAAACGAAAAAQwAAAACCAAQAAQAADAACAAAYAAAABDAAAAAIYAAAABDAAAAACGAAAAAQwAAAACGAAAAAQwAAAACCAAQAAQAADAACAAAYAAAABDAAAAAIYAAAAAQwAAAACGAAAAAQwAAAACGAAAAAQwAAAACCAAQAAQAADAACAAAYAAAABDAAAgAAGAAAAAQwAAAACGAAAAAQwAAAACGAAAAAQwAAAACCAAQAAQAADAACAAAYAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAQwAAAACGAAAAAQwAAAACCAAQAAQAADAAAggAEAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAQwAAAACGAAAAAQwAAAACCAAQAAEMAAAAAggAEAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAQwAAAACGAAAAAQwAAAAAhgAAAAEMAAAAAggAEAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAQwAAAACGAAAAAEMAAAAAhgAAAAEMAAAAAggAEAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAQwAAAAAhgAAAAEMAAAAAhgAAAAEMAAAAAggAEAAEAAAwAAgAAGAAAAAQwAAIAANgkAAAAQwAAAACCAAQAAQAADAACAAAYAAAABDAAAAAIYAAAABDAAAAAIYAAAAAQwAAAACGAAAAAQwAAAACCAAQAAQAADAACAAAYAAAABDAAAAAIYAAAABDAAAAACGAAAAAQwAAAACGAAAAAQwAAAACCAAQAAQAADAACAAAYAAAABDAAAAAIYAAAAAQwAAAACGAAAAAQwAAAACGAAAAAQwAAAACCAAQAAQAADAACAAAYAAAABDAAAgAAGAAAAAQwAAAACGAAAAAQwAAAACGAAAAAQwAAAACCAAQAAQAADAACAAAYAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAQwAAAACGAAAAAQwAAAACCAAQAAQAADAAAggAEAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAQwAAAACGAAAAAQwAAAACCAAQAAEMAAAAAggAEAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAQwAAAACGAAAAAQwAAAAAhgAAAAEMAAAAAggAEAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAQwAAAACGAAAAAEMAAAAAhgAAAAEMAAAAAggAEAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAEMAAAAAhgAAAAEMAAAAAhgAAAAEMAAAAAggAEAAEAAAwAAgAAGAAAAAQwAAIAABgAAAAEMAAAAAhgAAAAEMAAAAAhgAAAAEMAAAAAggAEAAEAAAwAAgAAGAABAAAMAAIAABgAAAAEMAAAAAhgAAAAEMAAAAAhgAAAAEMAAAAAggAEAAEAAAwAAIIABAABAAAMAAIAABgAAAAEMAAAAAhgAAAAEMAAAAAhgAAAAEMAAAAAggAEAABDAAAAAIIABAABAAAMAAIAABgAAAAEMAAAAAhgAAAAEMAAAAAhgAAAAEMAAAAAIYAAAABDAAAAAIIABAABAAAMAAIAABgAAAAEMAAAAAhgAAAAEMAAAAAhgAAAABDAAAAAIYAAAABDAAAAAIIABAABAAAMAAIAABgAAAAEMAAAAAhgAAAAEMAAAAAIYAAAABDAAAAAIYAAAABDAAAAAIIABAABAAAMAAIAABgAAAAEMAAAAAhgAAAABDAAAAAIYAAAABDAAAAAIYAAAABDAAAAAIIABAABAAAMAAIAABgAAAAEMAACAAAYAAAABDAAAAAIYAAAABDAAAAAIYAAAABDAAAAAIIABAABAAAMAACCAAQAAQAADAACAAAYAAAABDAAAAAIYAAAABDAAAAAIYAAAABDAAAAAIIABAAAQwAAAACCAAQAAQAADAACAAAYAAAABDAAAAAIYAAAABDAAAAAIYAAAABDAAAAACGAAAAAQwAAAACCAAQAAQAADAACAAAYAAAABDAAAAAIYAAAABDAAAAAIYAAAAAQwAAAACGAAAAAQwAAAACCAAQAAQAADAACAAAYAAAABDAAAAAIYAAAABDAAAAACGAAAAAQwAAAACGAAAAAQwAAAACCAAQAAQAADAACAAAYAAAABDAAAAAIYAAAAAQwAAAACGAAAAAQwAAAACGAAAAAQwAAAACCAAQAAQAADAACAAAYAAAABDAAAgAAGAAAAAQwAAAACGAAAAAQwAAAACGAAAAAQwAAAACCAAQAAQAADAACAAAYAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAQwAAAACGAAAAAQwAAAACCAAQAAQAADAAAggAEAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAQwAAAACGAAAAAQwAAAAAhgkwAAAAABDAAAAAIYAAAABDAAAAAIYAAAABDAAAAAIIABAABAAAMAAIAABgAAQAADAACAAAYAAAABDAAAAAIYAAAABDAAAAAIYAAAABDAAAAAIIABAABAAAMAACCAAQAAQAADAACAAAYAAAABDAAAAAIYAAAABDAAAAAIYAAAABDAAAAAIIABAAAQwAAAACCAAQAAQAADAACAAAYAAAABDAAAAAIYAAAABDAAAAAIYAAAABDAAAAACGAAAAAQwAAAACCAAQAAQAADAACAAAYAAAABDAAAAAIYAAAABDAAAAAIYAAAAAQwAAAACGAAAAAQwAAAACCAAQAAQAADAACAAAYAAAABDAAAAAIYAAAABDAAAAACGAAAAAQwAAAACGAAAAAQwAAAACCAAQAAQAADAACAAAYAAAABDAAAAAIYAAAAAQwAAAACGAAAAAQwAAAACGAAAAAQwAAAACCAAQAAQAADAACAAAYAAAABDAAAgAAGAAAAAQwAAAACGAAAAAQwAAAACGAAAAAQwAAAACCAAQAAQAADAACAAAYAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAQwAAAACGAAAAAQwAAAACCAAQAAEMAAAAAggAEAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAQwAAAACGAAAAAQwAAAAAhgAAAAEMAAAAAggAEAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAQwAAAACGAAAAAEMAAAAAhgAAAAEMAAAAAggAEAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAQwAAAAAhgAAAAEMAAAABzR/j/06wip5IshVAAAAABJRU5ErkJggg==" alt="Test failure screenshot" title="Click to enlarge"/>
+</div>
+    
+<div class="video-wrap">
+  <div class="video-label">Proof of Concept — Screen Recording</div>
+  <video class="poc-video" controls preload="metadata" src="videos-embed/test_qa15_https_enforced.webm" type="video/webm">
+    Your browser does not support embedded video.
+  </video>
+  <div><a href="videos-embed/test_qa15_https_enforced.webm" download style="font-size:11px;color:var(--accent)">Download .webm</a></div>
+</div>
+    
+<button class="err-toggle" onclick="toggleErr('err-1')">
+  <span>▶ Show error details</span>
+  <span style="font-size:11px;color:var(--ink-3)">AssertionError / Traceback</span>
+</button>
+<div class="err-body" id="err-1">
+  <pre style="margin-top:8px"><strong style="color:var(--bad)">E       - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/160.0.8195.19 Safari/537.36
+E       - accept: */*
+E       - accept-encoding: gzip,deflate,br
+E       - host: dev.mehadedu.com</strong>
+
+tests/test_qa_comprehensive.py:3255: in test_qa15_https_enforced
+    resp = page.request.get(http_url, timeout=15000, max_redirects=5)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/sync_api/_generated.py:614: in get
+    self._sync(
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/fetch.py:342: in get
+    return await self.fetch(
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/channel_owner.py:394: in finish
+    raise e from None
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/channel_owner.py:353: in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/utils/zones.py:58: in run_async
+    return await func()
+           ^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/fetch.py:462: in fetch
+    return await self._inner_fetch(
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/fetch.py:587: in _inner_fetch
+    result = await self._channel.fetch(
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/channel_owner.py:410: in _mapped
+    return mapper(await awaitable)
+                  ^^^^^^^^^^^^^^^
+E   playwright._impl._errors.TimeoutError: APIRequestContext.get: Timeout 15000ms exceeded.
+E   Call log:
+E     - → GET http://dev.mehadedu.com/en
+E       - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/160.0.8195.19 Safari/537.36
+E       - accept: */*
+E       - accept-encoding: gzip,deflate,br
+E     - ← 301 Moved Permanently
+E       - server: nginx
+E       - date: Sun, 13 Dec 2026 18:38:04 GMT
+E       - content-type: text/html
+E       - content-length:</pre>
+</div>
+    
+    <div style="margin-top:16px"></div>
+    <div class="env-strip">
+      <span><b>Browser:</b> Chromium</span>
+      <span><b>Viewport:</b> 1280x720</span>
+      <span><b>Env:</b> Staging</span>
+    </div>
+  </div>
+</div>
+<div class="bug-card" id="QA-15 -002" data-priority="P2">
+  <div class="bug-card-hdr">
+    <div>
+      <div class="left">
+        <span class="bug-id">QA-15 -002</span>
+        <span class="badge MEDIUM">MEDIUM</span>
+        <span class="badge P2">P2</span>
+        
+      </div>
+      <div class="bug-title">Failed: Test qa15 no sensitive endpoint exposed</div>
+      <div class="bug-meta">
+        <span><a href="https://dev.mehadedu.com/en" target="_blank">https://dev.mehadedu.com/en</a></span>
+        <span><code>test_qa15_no_sensitive_endpoint_exposed</code></span>
+        <span>2026-12-13 19:21:22</span>
+        <span>10.00s</span>
+        
+        
+      </div>
+    </div>
+  </div>
+  <div class="bug-body">
+    
+    
+<div class="info-block analysis" style="margin-bottom:16px">
+  <div class="ib-label">What this test was checking</div>
+  <div>Sensitive endpoints must NOT return 2xx with their content — verified against https://dev.mehadedu.com/en. Test parameters: /admin, admin panel.</div>
+</div>
+    
+<div class="info-block analysis" style="margin-bottom:16px">
+  <div class="ib-label">Test data used</div>
+  <div style="font-family:var(--mono);color:var(--accent);font-size:12px">params: [/admin, admin panel] · src: BASE_URL</div>
+</div>
+    
+<div style="margin-bottom:16px">
+  <div style="font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.6px;
+              color:var(--ink-3);margin-bottom:8px">Steps to Reproduce</div>
+  <ol class="steps"><li>Open a browser and go to https://dev.mehadedu.com/en</li><li>Use these parameters: /admin, admin panel</li><li>Observe the result: it does NOT match what the test expected (see Actual Behavior)</li></ol>
 </div>
     
 <div class="two-col">
@@ -797,7 +1074,7 @@ TRACE, DELETE on the root that could enable cross-site tracing.</dd><dt>Test dat
     <div class="ib-label">What actually happened</div>
     <div>Browser automation error (TimeoutError): APIRequestContext.get: Timeout 10000ms exceeded.
 Call log:
-  - → GET https://dev.mehadedu.com/en/swagger.json
+  - → GET https://dev.mehadedu.com/en/admin
     - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/160.0.8195.19 Safari/537.36
     - accept: */*
     - accept-encoding: gzip,deflate,br
@@ -825,7 +1102,7 @@ tests/test_qa_comprehensive.py:3279: in test_qa15_no_sensitive_endpoint_exposed
                   ^^^^^^^^^^^^^^^
 playwright._impl._errors.TimeoutError: APIRequestContext.get: Timeout 10000ms exceeded.
 Call log:
-  - → GET https://dev.mehadedu.com/en/swagger.json
+  - → GET https://dev.mehadedu.com/en/admin
     - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/160.0.8195.19 Safari/537.36
     - accept: */*
     - accept-encoding: gzip,deflate,br</div>
@@ -845,12 +1122,12 @@ Call log:
   <div><a href="videos-embed/test_qa15_no_sensitive_endpoint_exposed.webm" download style="font-size:11px;color:var(--accent)">Download .webm</a></div>
 </div>
     
-<button class="err-toggle" onclick="toggleErr('err-1')">
+<button class="err-toggle" onclick="toggleErr('err-2')">
   <span>▶ Show error details</span>
   <span style="font-size:11px;color:var(--ink-3)">AssertionError / Traceback</span>
 </button>
-<div class="err-body" id="err-1">
-  <pre style="margin-top:8px"><strong style="color:var(--bad)">E     - → GET https://dev.mehadedu.com/en/swagger.json
+<div class="err-body" id="err-2">
+  <pre style="margin-top:8px"><strong style="color:var(--bad)">E     - → GET https://dev.mehadedu.com/en/admin
 E       - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/160.0.8195.19 Safari/537.36
 E       - accept: */*
 E       - accept-encoding: gzip,deflate,br</strong>
@@ -879,7 +1156,7 @@ tests/test_qa_comprehensive.py:3279: in test_qa15_no_sensitive_endpoint_exposed
                   ^^^^^^^^^^^^^^^
 E   playwright._impl._errors.TimeoutError: APIRequestContext.get: Timeout 10000ms exceeded.
 E   Call log:
-E     - → GET https://dev.mehadedu.com/en/swagger.json
+E     - → GET https://dev.mehadedu.com/en/admin
 E       - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/160.0.8195.19 Safari/537.36
 E       - accept: */*
 E       - accept-encoding: gzip,deflate,br</pre>
@@ -911,10 +1188,10 @@ E       - accept-encoding: gzip,deflate,br</pre>
       <svg class="ring" viewBox="0 0 44 44">
         <circle cx="22" cy="22" r="18" fill="none" stroke="var(--bg-3)" stroke-width="5"/>
         <circle cx="22" cy="22" r="18" fill="none" stroke="oklch(0.85 0.14 155)" stroke-width="5"
-          stroke-dasharray="113.1" stroke-dashoffset="6.33"
+          stroke-dasharray="113.1" stroke-dashoffset="12.55"
           stroke-linecap="round" transform="rotate(-90 22 22)"/>
         <text x="22" y="25" text-anchor="middle" font-size="8" font-weight="700"
-          fill="oklch(0.85 0.14 155)" font-family="'JetBrains Mono',monospace">94.4%</text>
+          fill="oklch(0.85 0.14 155)" font-family="'JetBrains Mono',monospace">88.9%</text>
       </svg>
     </div>
     <div class="mini-stats">
@@ -927,7 +1204,7 @@ E       - accept-encoding: gzip,deflate,br</pre>
         <div class="ms-l">P1 bugs</div>
       </div>
       <div class="ms ok">
-        <div class="ms-v">1</div>
+        <div class="ms-v">2</div>
         <div class="ms-l">P2 bugs</div>
       </div>
       <div class="ms">
@@ -940,8 +1217,8 @@ E       - accept-encoding: gzip,deflate,br</pre>
   <div class="card" style="margin-bottom:16px">
     <div class="card-head"><h4>Run Info</h4></div>
     <dl class="run-dl">
-      <dt>Run #</dt><dd>297</dd>
-      <dt>Date</dt><dd>2026-12-12 19:48:44</dd>
+      <dt>Run #</dt><dd>298</dd>
+      <dt>Date</dt><dd>2026-12-13 19:21:24</dd>
       <dt>Target URL</dt><dd style="word-break:break-all">https://dev.mehadedu.com/en</dd>
       <dt>AI Model</dt><dd>unknown</dd>
       <dt>Browser</dt><dd>Chromium (headless)</dd>
@@ -953,11 +1230,11 @@ E       - accept-encoding: gzip,deflate,br</pre>
     <dl class="run-dl">
       <dt>Critical (P0)</dt><dd style="color:var(--bad)">0 · 24h SLA</dd>
       <dt>High (P1)</dt><dd style="color:var(--warn)">0 · 2–3 days</dd>
-      <dt>Medium (P2)</dt><dd style="color:var(--ok)">1 · current sprint</dd>
+      <dt>Medium (P2)</dt><dd style="color:var(--ok)">2 · current sprint</dd>
       <dt>Low (P3)</dt><dd style="color:var(--accent)">0 · backlog</dd>
       <dt>Severity: Critical</dt><dd style="color:var(--bad)">0</dd>
       <dt>Severity: High</dt><dd style="color:var(--warn)">0</dd>
-      <dt>Severity: Medium</dt><dd style="color:var(--accent)">1</dd>
+      <dt>Severity: Medium</dt><dd style="color:var(--accent)">2</dd>
       <dt>Severity: Low</dt><dd style="color:var(--ok)">0</dd>
     </dl>
   </div>
@@ -990,12 +1267,12 @@ E       - accept-encoding: gzip,deflate,br</pre>
     </div>
   </div>
   <div>
-    <div class="col-head">Run #297</div>
+    <div class="col-head">Run #298</div>
     <div style="font-size:12px;color:var(--ink-3);line-height:1.8">
-      2026-12-12 19:48:44<br/>
+      2026-12-13 19:21:24<br/>
       18 tests<br/>
       1 specs<br/>
-      94.4% pass rate
+      88.9% pass rate
     </div>
   </div>
 </footer>
