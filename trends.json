@@ -540,15 +540,15 @@
       "pass_rate": "50.4%"
     },
     {
-      "run_number": 307,
-      "run_url": "https://github.com/Qatarat/mehad-automation/actions/runs/50968371824",
-      "timestamp": "2026-12-22T05:06:37.664954Z",
-      "passed": 2173,
-      "failed": 2337,
-      "total": 4510,
-      "actual_tests_run": 4510,
-      "bugs": 2337,
-      "pass_rate": "48.2%"
+      "run_number": 308,
+      "run_url": "https://github.com/Qatarat/mehad-automation/actions/runs/51243170721",
+      "timestamp": "2026-12-23T04:38:37.239850Z",
+      "passed": 1233,
+      "failed": 2239,
+      "total": 3472,
+      "actual_tests_run": 3472,
+      "bugs": 2239,
+      "pass_rate": "35.5%"
     }
   ],
   "fingerprints": {
@@ -623,8 +623,9 @@
     },
     "9252bcf5ad3d": {
       "first_seen_run": 19,
-      "last_seen_run": 307,
+      "last_seen_run": 165,
       "runs_seen": [
+        99,
         108,
         113,
         115,
@@ -653,14 +654,14 @@
         162,
         163,
         164,
-        165,
-        307
+        165
       ]
     },
     "01cd6b2d1b53": {
       "first_seen_run": 19,
-      "last_seen_run": 307,
+      "last_seen_run": 165,
       "runs_seen": [
+        99,
         108,
         113,
         115,
@@ -689,8 +690,7 @@
         162,
         163,
         164,
-        165,
-        307
+        165
       ]
     },
     "3fb581456488": {
@@ -792,8 +792,9 @@
     },
     "d89a19962de5": {
       "first_seen_run": 19,
-      "last_seen_run": 307,
+      "last_seen_run": 165,
       "runs_seen": [
+        99,
         108,
         113,
         115,
@@ -822,14 +823,14 @@
         162,
         163,
         164,
-        165,
-        307
+        165
       ]
     },
     "c0c999130a00": {
       "first_seen_run": 19,
-      "last_seen_run": 307,
+      "last_seen_run": 165,
       "runs_seen": [
+        99,
         108,
         113,
         115,
@@ -858,14 +859,14 @@
         162,
         163,
         164,
-        165,
-        307
+        165
       ]
     },
     "01585086b351": {
       "first_seen_run": 19,
-      "last_seen_run": 307,
+      "last_seen_run": 116,
       "runs_seen": [
+        57,
         58,
         59,
         61,
@@ -894,8 +895,7 @@
         108,
         113,
         115,
-        116,
-        307
+        116
       ]
     },
     "de41860e2619": {
@@ -936,8 +936,9 @@
     },
     "61bdca766f4e": {
       "first_seen_run": 19,
-      "last_seen_run": 307,
+      "last_seen_run": 165,
       "runs_seen": [
+        99,
         108,
         113,
         115,
@@ -966,14 +967,14 @@
         162,
         163,
         164,
-        165,
-        307
+        165
       ]
     },
     "046ef2e7920e": {
       "first_seen_run": 22,
-      "last_seen_run": 307,
+      "last_seen_run": 165,
       "runs_seen": [
+        99,
         108,
         113,
         115,
@@ -1002,8 +1003,7 @@
         162,
         163,
         164,
-        165,
-        307
+        165
       ]
     },
     "236233a5f1e7": {
@@ -1080,17 +1080,19 @@
     },
     "8051c8d53756": {
       "first_seen_run": 25,
-      "last_seen_run": 140,
+      "last_seen_run": 308,
       "runs_seen": [
         25,
         85,
-        140
+        140,
+        308
       ]
     },
     "318b5b7cebe6": {
       "first_seen_run": 26,
-      "last_seen_run": 307,
+      "last_seen_run": 165,
       "runs_seen": [
+        99,
         108,
         113,
         115,
@@ -1119,8 +1121,7 @@
         162,
         163,
         164,
-        165,
-        307
+        165
       ]
     },
     "533ca8e32f99": {
@@ -1190,8 +1191,9 @@
     },
     "52c7810d02ae": {
       "first_seen_run": 43,
-      "last_seen_run": 307,
+      "last_seen_run": 99,
       "runs_seen": [
+        63,
         64,
         65,
         66,
@@ -1220,8 +1222,7 @@
         95,
         96,
         97,
-        99,
-        307
+        99
       ]
     },
     "2d6417a982e3": {
@@ -1851,10 +1852,9 @@
     },
     "745534afd245": {
       "first_seen_run": 75,
-      "last_seen_run": 307,
+      "last_seen_run": 75,
       "runs_seen": [
-        75,
-        307
+        75
       ]
     },
     "25a4abae6b1a": {
@@ -2170,6 +2170,42 @@
     },
     "1ed052ee1522": {
       "first_seen_run": 108,
+      "last_seen_run": 308,
+      "runs_seen": [
+        108,
+        113,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        122,
+        123,
+        125,
+        127,
+        128,
+        129,
+        130,
+        132,
+        135,
+        137,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        308
+      ]
+    },
+    "92b5903f61b4": {
+      "first_seen_run": 108,
       "last_seen_run": 165,
       "runs_seen": [
         108,
@@ -2201,42 +2237,6 @@
         163,
         164,
         165
-      ]
-    },
-    "92b5903f61b4": {
-      "first_seen_run": 108,
-      "last_seen_run": 307,
-      "runs_seen": [
-        108,
-        113,
-        115,
-        116,
-        117,
-        118,
-        119,
-        120,
-        122,
-        123,
-        125,
-        127,
-        128,
-        129,
-        130,
-        132,
-        135,
-        137,
-        155,
-        156,
-        157,
-        158,
-        159,
-        160,
-        161,
-        162,
-        163,
-        164,
-        165,
-        307
       ]
     },
     "1b38ec907c90": {
@@ -2276,7 +2276,7 @@
     },
     "0b2767b326e1": {
       "first_seen_run": 122,
-      "last_seen_run": 140,
+      "last_seen_run": 308,
       "runs_seen": [
         122,
         123,
@@ -2287,7 +2287,8 @@
         130,
         132,
         135,
-        140
+        140,
+        308
       ]
     },
     "7cd3213f6abb": {
@@ -2438,38 +2439,10 @@
       ]
     },
     "e1905d15ea26": {
-      "first_seen_run": 307,
-      "last_seen_run": 307,
+      "first_seen_run": 308,
+      "last_seen_run": 308,
       "runs_seen": [
-        307
-      ]
-    },
-    "160140a0210a": {
-      "first_seen_run": 307,
-      "last_seen_run": 307,
-      "runs_seen": [
-        307
-      ]
-    },
-    "e45bdd5361c1": {
-      "first_seen_run": 307,
-      "last_seen_run": 307,
-      "runs_seen": [
-        307
-      ]
-    },
-    "a5fb68cd9244": {
-      "first_seen_run": 307,
-      "last_seen_run": 307,
-      "runs_seen": [
-        307
-      ]
-    },
-    "4c14a1979e56": {
-      "first_seen_run": 307,
-      "last_seen_run": 307,
-      "runs_seen": [
-        307
+        308
       ]
     }
   },
