@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
-<title>Mehad QA — Run #313 · 2026-12-28 05:15:44</title>
+<title>Mehad QA — Run #315 · 2026-12-30 05:20:04</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet"/>
@@ -538,7 +538,7 @@ ol.steps li{margin-bottom:5px}
   <div class="crumbs">
     <a href="index.html">Mehad QA</a>
     <span class="sep">/</span>
-    <span class="current">Run #313</span>
+    <span class="current">Run #315</span>
   </div>
   <button class="btn primary" onclick="window.print()">Export PDF</button>
 </nav>
@@ -553,18 +553,18 @@ ol.steps li{margin-bottom:5px}
 <!-- ── Run header ── -->
 <section class="commit">
   <div class="badge-row">
-    <span class="pill run">Run #313</span>
+    <span class="pill run">Run #315</span>
     <span class="pill">dev.mehadedu.com/en</span>
     <span class="pill fail">Needs review</span>
   </div>
-  <h1>27.8% — 13 test(s) need attention</h1>
+  <h1>22.2% — 14 test(s) need attention</h1>
   <div class="commit-meta">
-    <span><b>Date:</b> 2026-12-28 05:15:44</span>
+    <span><b>Date:</b> 2026-12-30 05:20:04</span>
     <span><b>Model:</b> qwen2.5-coder:7b</span>
     <span><b>Specs:</b> 1</span>
     <span><b>Tests:</b> 18</span>
   </div>
-  <p style="font-size:13px;color:var(--ink-2);margin-bottom:16px">AI-driven spec validation completed on https://dev.mehadedu.com/en. 0 critical, 0 high, 12 medium, 1 low priority bugs found across 1 spec(s).</p>
+  <p style="font-size:13px;color:var(--ink-2);margin-bottom:16px">AI-driven spec validation completed on https://dev.mehadedu.com/en. 0 critical, 0 high, 13 medium, 1 low priority bugs found across 1 spec(s).</p>
   <span class="stamp ">Review</span>
 </section>
 
@@ -572,19 +572,19 @@ ol.steps li{margin-bottom:5px}
 <section class="card">
   <div class="card-head">
     <h4>Quality Overview</h4>
-    <span style="font-size:12px;color:var(--ink-3)">5/18 passing</span>
+    <span style="font-size:12px;color:var(--ink-3)">4/18 passing</span>
   </div>
   <div class="card-body">
     <div class="diff-rows">
       <div class="diff-row add">
         <span class="sym">−</span>
         <span class="lbl">Pass rate</span>
-        <span class="val">27.8%</span>
+        <span class="val">22.2%</span>
       </div>
       <div class="diff-row add">
         <span class="sym">+</span>
         <span class="lbl">Failing tests</span>
-        <span class="val">13</span>
+        <span class="val">14</span>
       </div>
       <div class="diff-row neutral">
         <span class="sym">·</span>
@@ -614,7 +614,7 @@ ol.steps li{margin-bottom:5px}
   </div>
   <div class="pstrip-item p2">
     <div class="pstrip-label">P2 Medium</div>
-    <div class="pstrip-val">12</div>
+    <div class="pstrip-val">13</div>
     <div class="pstrip-sla">Current sprint</div>
   </div>
   <div class="pstrip-item p3">
@@ -641,14 +641,14 @@ ol.steps li{margin-bottom:5px}
   <div class="card-head"><h4>All Tests</h4><span style="font-size:12px;color:var(--ink-3)">18 total</span></div>
   <div class="tests-tools">
     <span class="chip active" data-tf="all">All (18)</span>
-    <span class="chip fail" data-tf="failed">Failed (13)</span>
-    <span class="chip pass" data-tf="passed">Passed (5)</span>
+    <span class="chip fail" data-tf="failed">Failed (14)</span>
+    <span class="chip pass" data-tf="passed">Passed (4)</span>
     <span class="chip" data-tf="p0">P0</span>
     <span class="chip" data-tf="p1">P1</span>
     <input id="testSearch" type="text" placeholder="Search tests…"/>
   </div>
   <div id="tests-body">
-    <div class="group" data-spec="qa15_owasp"><div class="group-head"><span class="chev">▶</span><span class="gtag">qa15_owasp</span><span class="count">5 pass · 13 fail</span></div><div class="group-body"><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa15_https_enforced</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2026-12-28 05:15:42</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-15 -001">QA-15 -001</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">The HTTP version of BASE_URL must redirect to HTTPS — verified against https://dev.mehadedu.com/en.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">The HTTP version of BASE_URL must redirect to HTTPS.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">Browser automation error (TimeoutError): APIRequestContext.get: Timeout 15000ms exceeded.
+    <div class="group" data-spec="qa15_owasp"><div class="group-head"><span class="chev">▶</span><span class="gtag">qa15_owasp</span><span class="count">4 pass · 14 fail</span></div><div class="group-body"><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa15_https_enforced</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2026-12-30 05:20:02</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-15 -001">QA-15 -001</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">The HTTP version of BASE_URL must redirect to HTTPS — verified against https://dev.mehadedu.com/en.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">The HTTP version of BASE_URL must redirect to HTTPS.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">Browser automation error (TimeoutError): APIRequestContext.get: Timeout 15000ms exceeded.
 Call log:
   - → GET http://dev.mehadedu.com/en
     - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.8219.4 Safari/537.36
@@ -656,7 +656,7 @@ Call log:
     - accept-encoding: gzip,deflate,br
   - ← 301 Moved Permanently
     - server: nginx
-    - date: Mon, 28 Dec 2026 04:03:47 GMT
+    - date: Wed, 30 Dec 2026 04:03:11 GMT
     - content-type: text/html
     - content-length: 162
     - connection: keep-alive
@@ -696,7 +696,7 @@ Call log:
     - accept-encoding: gzip,deflate,br
   - ← 301 Moved Permanently
     - server: nginx
-    - date: Mon, 28 Dec 2026 04:03:47 GMT
+    - date: Wed, 30 Dec 2026 04:03:11 GMT
     - content-type: text/html
     - content-length: 162
     - connection: keep-alive
@@ -740,9 +740,9 @@ E       - accept: */*
 E       - accept-encoding: gzip,deflate,br
 E     - ← 301 Moved Permanently
 E       - server: nginx
-E       - date: Mon, 28 Dec 2026 04:03:47 GMT
+E       - date: Wed, 30 Dec 2026 04:03:11 GMT
 E       - content-type: text/html
-E       - content-length: </div></div></div></div><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa15_no_sensitive_endpoint_exposed</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2026-12-28 05:15:42</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-15 -002">QA-15 -002</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Sensitive endpoints must NOT return 2xx with their content — verified against https://dev.mehadedu.com/en. Test parameters: /.env, env file.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Sensitive endpoints must NOT return 2xx with their content.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">Browser automation error (TimeoutError): APIRequestContext.get: Timeout 10000ms exceeded.
+E       - content-length: </div></div></div></div><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa15_no_sensitive_endpoint_exposed</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2026-12-30 05:20:02</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-15 -002">QA-15 -002</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Sensitive endpoints must NOT return 2xx with their content — verified against https://dev.mehadedu.com/en. Test parameters: /.env, env file.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Sensitive endpoints must NOT return 2xx with their content.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">Browser automation error (TimeoutError): APIRequestContext.get: Timeout 10000ms exceeded.
 Call log:
   - → GET https://dev.mehadedu.com/en/.env
     - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.8219.4 Safari/537.36
@@ -807,7 +807,7 @@ E   Call log:
 E     - → GET https://dev.mehadedu.com/en/.env
 E       - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.8219.4 Safari/537.36
 E       - accept: */*
-E       - accept-encoding: gzip,deflate,br</div></div></div></div><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa15_no_sensitive_endpoint_exposed</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2026-12-28 05:15:42</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-15 -003">QA-15 -003</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Sensitive endpoints must NOT return 2xx with their content — verified against https://dev.mehadedu.com/en. Test parameters: /.git/config, git config.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Sensitive endpoints must NOT return 2xx with their content.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">Browser automation error (TimeoutError): APIRequestContext.get: Timeout 10000ms exceeded.
+E       - accept-encoding: gzip,deflate,br</div></div></div></div><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa15_no_sensitive_endpoint_exposed</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2026-12-30 05:20:02</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-15 -003">QA-15 -003</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Sensitive endpoints must NOT return 2xx with their content — verified against https://dev.mehadedu.com/en. Test parameters: /.git/config, git config.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Sensitive endpoints must NOT return 2xx with their content.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">Browser automation error (TimeoutError): APIRequestContext.get: Timeout 10000ms exceeded.
 Call log:
   - → GET https://dev.mehadedu.com/en/.git/config
     - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.8219.4 Safari/537.36
@@ -872,7 +872,7 @@ E   Call log:
 E     - → GET https://dev.mehadedu.com/en/.git/config
 E       - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.8219.4 Safari/537.36
 E       - accept: */*
-E       - accept-encoding: gzip,deflate,br</div></div></div></div><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa15_no_sensitive_endpoint_exposed</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2026-12-28 05:15:42</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-15 -004">QA-15 -004</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Sensitive endpoints must NOT return 2xx with their content — verified against https://dev.mehadedu.com/en. Test parameters: /admin, admin panel.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Sensitive endpoints must NOT return 2xx with their content.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">Browser automation error (TimeoutError): APIRequestContext.get: Timeout 10000ms exceeded.
+E       - accept-encoding: gzip,deflate,br</div></div></div></div><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa15_no_sensitive_endpoint_exposed</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2026-12-30 05:20:02</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-15 -004">QA-15 -004</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Sensitive endpoints must NOT return 2xx with their content — verified against https://dev.mehadedu.com/en. Test parameters: /admin, admin panel.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Sensitive endpoints must NOT return 2xx with their content.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">Browser automation error (TimeoutError): APIRequestContext.get: Timeout 10000ms exceeded.
 Call log:
   - → GET https://dev.mehadedu.com/en/admin
     - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.8219.4 Safari/537.36
@@ -937,7 +937,7 @@ E   Call log:
 E     - → GET https://dev.mehadedu.com/en/admin
 E       - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.8219.4 Safari/537.36
 E       - accept: */*
-E       - accept-encoding: gzip,deflate,br</div></div></div></div><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa15_no_sensitive_endpoint_exposed</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2026-12-28 05:15:42</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-15 -005">QA-15 -005</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Sensitive endpoints must NOT return 2xx with their content — verified against https://dev.mehadedu.com/en. Test parameters: /wp, admin, WordPress admin.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Sensitive endpoints must NOT return 2xx with their content.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">Browser automation error (TimeoutError): APIRequestContext.get: Timeout 10000ms exceeded.
+E       - accept-encoding: gzip,deflate,br</div></div></div></div><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa15_no_sensitive_endpoint_exposed</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2026-12-30 05:20:02</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-15 -005">QA-15 -005</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Sensitive endpoints must NOT return 2xx with their content — verified against https://dev.mehadedu.com/en. Test parameters: /wp, admin, WordPress admin.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Sensitive endpoints must NOT return 2xx with their content.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">Browser automation error (TimeoutError): APIRequestContext.get: Timeout 10000ms exceeded.
 Call log:
   - → GET https://dev.mehadedu.com/en/wp-admin
     - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.8219.4 Safari/537.36
@@ -1002,7 +1002,7 @@ E   Call log:
 E     - → GET https://dev.mehadedu.com/en/wp-admin
 E       - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.8219.4 Safari/537.36
 E       - accept: */*
-E       - accept-encoding: gzip,deflate,br</div></div></div></div><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa15_no_sensitive_endpoint_exposed</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2026-12-28 05:15:42</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-15 -006">QA-15 -006</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Sensitive endpoints must NOT return 2xx with their content — verified against https://dev.mehadedu.com/en. Test parameters: /phpinfo.php, phpinfo.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Sensitive endpoints must NOT return 2xx with their content.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">Browser automation error (TimeoutError): APIRequestContext.get: Timeout 10000ms exceeded.
+E       - accept-encoding: gzip,deflate,br</div></div></div></div><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa15_no_sensitive_endpoint_exposed</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2026-12-30 05:20:02</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-15 -006">QA-15 -006</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Sensitive endpoints must NOT return 2xx with their content — verified against https://dev.mehadedu.com/en. Test parameters: /phpinfo.php, phpinfo.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Sensitive endpoints must NOT return 2xx with their content.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">Browser automation error (TimeoutError): APIRequestContext.get: Timeout 10000ms exceeded.
 Call log:
   - → GET https://dev.mehadedu.com/en/phpinfo.php
     - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.8219.4 Safari/537.36
@@ -1067,7 +1067,7 @@ E   Call log:
 E     - → GET https://dev.mehadedu.com/en/phpinfo.php
 E       - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.8219.4 Safari/537.36
 E       - accept: */*
-E       - accept-encoding: gzip,deflate,br</div></div></div></div><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa15_no_sensitive_endpoint_exposed</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2026-12-28 05:15:42</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-15 -007">QA-15 -007</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Sensitive endpoints must NOT return 2xx with their content — verified against https://dev.mehadedu.com/en. Test parameters: /server, status, Apache server, status.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Sensitive endpoints must NOT return 2xx with their content.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">Browser automation error (TimeoutError): APIRequestContext.get: Timeout 10000ms exceeded.
+E       - accept-encoding: gzip,deflate,br</div></div></div></div><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa15_no_sensitive_endpoint_exposed</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2026-12-30 05:20:02</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-15 -007">QA-15 -007</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Sensitive endpoints must NOT return 2xx with their content — verified against https://dev.mehadedu.com/en. Test parameters: /server, status, Apache server, status.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Sensitive endpoints must NOT return 2xx with their content.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">Browser automation error (TimeoutError): APIRequestContext.get: Timeout 10000ms exceeded.
 Call log:
   - → GET https://dev.mehadedu.com/en/server-status
     - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.8219.4 Safari/537.36
@@ -1132,7 +1132,7 @@ E   Call log:
 E     - → GET https://dev.mehadedu.com/en/server-status
 E       - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.8219.4 Safari/537.36
 E       - accept: */*
-E       - accept-encoding: gzip,deflate,br</div></div></div></div><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa15_no_sensitive_endpoint_exposed</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2026-12-28 05:15:42</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-15 -008">QA-15 -008</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Sensitive endpoints must NOT return 2xx with their content — verified against https://dev.mehadedu.com/en. Test parameters: /.aws/credentials, AWS credentials.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Sensitive endpoints must NOT return 2xx with their content.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">Browser automation error (TimeoutError): APIRequestContext.get: Timeout 10000ms exceeded.
+E       - accept-encoding: gzip,deflate,br</div></div></div></div><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa15_no_sensitive_endpoint_exposed</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2026-12-30 05:20:02</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-15 -008">QA-15 -008</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Sensitive endpoints must NOT return 2xx with their content — verified against https://dev.mehadedu.com/en. Test parameters: /.aws/credentials, AWS credentials.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Sensitive endpoints must NOT return 2xx with their content.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">Browser automation error (TimeoutError): APIRequestContext.get: Timeout 10000ms exceeded.
 Call log:
   - → GET https://dev.mehadedu.com/en/.aws/credentials
     - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.8219.4 Safari/537.36
@@ -1197,7 +1197,7 @@ E   Call log:
 E     - → GET https://dev.mehadedu.com/en/.aws/credentials
 E       - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.8219.4 Safari/537.36
 E       - accept: */*
-E       - accept-encoding: gzip,deflate,br</div></div></div></div><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa15_no_sensitive_endpoint_exposed</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2026-12-28 05:15:42</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-15 -009">QA-15 -009</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Sensitive endpoints must NOT return 2xx with their content — verified against https://dev.mehadedu.com/en. Test parameters: /config.json, config json.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Sensitive endpoints must NOT return 2xx with their content.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">Browser automation error (TimeoutError): APIRequestContext.get: Timeout 10000ms exceeded.
+E       - accept-encoding: gzip,deflate,br</div></div></div></div><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa15_no_sensitive_endpoint_exposed</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2026-12-30 05:20:02</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-15 -009">QA-15 -009</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Sensitive endpoints must NOT return 2xx with their content — verified against https://dev.mehadedu.com/en. Test parameters: /config.json, config json.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Sensitive endpoints must NOT return 2xx with their content.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">Browser automation error (TimeoutError): APIRequestContext.get: Timeout 10000ms exceeded.
 Call log:
   - → GET https://dev.mehadedu.com/en/config.json
     - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.8219.4 Safari/537.36
@@ -1262,7 +1262,7 @@ E   Call log:
 E     - → GET https://dev.mehadedu.com/en/config.json
 E       - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.8219.4 Safari/537.36
 E       - accept: */*
-E       - accept-encoding: gzip,deflate,br</div></div></div></div><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa15_no_sensitive_endpoint_exposed</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2026-12-28 05:15:42</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-15 -010">QA-15 -010</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Sensitive endpoints must NOT return 2xx with their content — verified against https://dev.mehadedu.com/en. Test parameters: /swagger.json, swagger spec.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Sensitive endpoints must NOT return 2xx with their content.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">Browser automation error (TimeoutError): APIRequestContext.get: Timeout 10000ms exceeded.
+E       - accept-encoding: gzip,deflate,br</div></div></div></div><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa15_no_sensitive_endpoint_exposed</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2026-12-30 05:20:02</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-15 -010">QA-15 -010</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Sensitive endpoints must NOT return 2xx with their content — verified against https://dev.mehadedu.com/en. Test parameters: /swagger.json, swagger spec.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Sensitive endpoints must NOT return 2xx with their content.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">Browser automation error (TimeoutError): APIRequestContext.get: Timeout 10000ms exceeded.
 Call log:
   - → GET https://dev.mehadedu.com/en/swagger.json
     - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.8219.4 Safari/537.36
@@ -1327,7 +1327,7 @@ E   Call log:
 E     - → GET https://dev.mehadedu.com/en/swagger.json
 E       - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.8219.4 Safari/537.36
 E       - accept: */*
-E       - accept-encoding: gzip,deflate,br</div></div></div></div><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa15_no_sensitive_endpoint_exposed</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2026-12-28 05:15:42</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-15 -011">QA-15 -011</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Sensitive endpoints must NOT return 2xx with their content — verified against https://dev.mehadedu.com/en. Test parameters: /api, docs, API docs index.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Sensitive endpoints must NOT return 2xx with their content.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">Browser automation error (TimeoutError): APIRequestContext.get: Timeout 10000ms exceeded.
+E       - accept-encoding: gzip,deflate,br</div></div></div></div><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa15_no_sensitive_endpoint_exposed</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2026-12-30 05:20:02</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-15 -011">QA-15 -011</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Sensitive endpoints must NOT return 2xx with their content — verified against https://dev.mehadedu.com/en. Test parameters: /api, docs, API docs index.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Sensitive endpoints must NOT return 2xx with their content.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">Browser automation error (TimeoutError): APIRequestContext.get: Timeout 10000ms exceeded.
 Call log:
   - → GET https://dev.mehadedu.com/en/api-docs
     - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.8219.4 Safari/537.36
@@ -1392,7 +1392,7 @@ E   Call log:
 E     - → GET https://dev.mehadedu.com/en/api-docs
 E       - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.8219.4 Safari/537.36
 E       - accept: */*
-E       - accept-encoding: gzip,deflate,br</div></div></div></div><div class="test" data-outcome="fail" data-pri="p3"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa15_no_sensitive_endpoint_exposed</div></div><span class="tag p3">P3</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2026-12-28 05:15:42</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-15 -012">QA-15 -012</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P3</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Sensitive endpoints must NOT return 2xx with their content — verified against https://dev.mehadedu.com/en. Test parameters: /.DS_Store, macOS metadata.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Sensitive endpoints must NOT return 2xx with their content.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">Browser automation error (TimeoutError): APIRequestContext.get: Timeout 10000ms exceeded.
+E       - accept-encoding: gzip,deflate,br</div></div></div></div><div class="test" data-outcome="fail" data-pri="p3"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa15_no_sensitive_endpoint_exposed</div></div><span class="tag p3">P3</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2026-12-30 05:20:02</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-15 -012">QA-15 -012</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P3</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Sensitive endpoints must NOT return 2xx with their content — verified against https://dev.mehadedu.com/en. Test parameters: /.DS_Store, macOS metadata.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Sensitive endpoints must NOT return 2xx with their content.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">Browser automation error (TimeoutError): APIRequestContext.get: Timeout 10000ms exceeded.
 Call log:
   - → GET https://dev.mehadedu.com/en/.DS_Store
     - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.8219.4 Safari/537.36
@@ -1457,7 +1457,7 @@ E   Call log:
 E     - → GET https://dev.mehadedu.com/en/.DS_Store
 E       - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.8219.4 Safari/537.36
 E       - accept: */*
-E       - accept-encoding: gzip,deflate,br</div></div></div></div><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa15_404_does_not_leak_stacktrace</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2026-12-28 05:15:42</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-15 -013">QA-15 -013</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">A 404 page must not contain Python/Java/Node stacktraces or
+E       - accept-encoding: gzip,deflate,br</div></div></div></div><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa15_404_does_not_leak_stacktrace</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2026-12-30 05:20:02</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-15 -013">QA-15 -013</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">A 404 page must not contain Python/Java/Node stacktraces or
 framework debug info — verified against https://dev.mehadedu.com/en.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">A 404 page must not contain Python/Java/Node stacktraces or</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">Browser automation error (TimeoutError): APIRequestContext.get: Timeout 10000ms exceeded.
 Call log:
   - → GET https://dev.mehadedu.com/en/this-path-does-not-exist-12345
@@ -1521,6 +1521,68 @@ E   Call log:
 E     - → GET https://dev.mehadedu.com/en/this-path-does-not-exist-12345
 E       - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.8219.4 Safari/537.36
 E       - accept: */*
+E       - accept-encoding: gzip,deflate,br</div></div></div></div><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa15_options_method_does_not_leak_methods</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2026-12-30 05:20:02</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-15 -014">QA-15 -014</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">An OPTIONS preflight must not return wildcard methods like
+TRACE, DELETE on the root that could enable cross-site tracing — verified against https://dev.mehadedu.com/en.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">An OPTIONS preflight must not return wildcard methods like</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">Browser automation error (TimeoutError): APIRequestContext.fetch: Timeout 10000ms exceeded.
+Call log:
+  - → OPTIONS https://dev.mehadedu.com/en
+    - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.8219.4 Safari/537.36
+    - accept: */*
+    - accept-encoding: gzip,deflate,br
+tests/test_qa_comprehensive.py:3345: in test_qa15_options_method_does_not_leak_methods
+    resp = page.request.fetch(BASE_URL, method=&quot;OPTIONS&quot;, timeout=10000)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/sync_api/_generated.py:511: in fetch
+    self._sync(
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/channel_owner.py:394: in finish
+    raise e from None
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/channel_owner.py:353: in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/utils/zones.py:58: in run_async
+    return await func()
+           ^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/fetch.py:462: in fetch
+    return await self._inner_fetch(
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/fetch.py:587: in _inner_fetch
+    result = await self._channel.fetch(
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/channel_owner.py:410: in _mapped
+    return mapper(await awaitable)
+                  ^^^^^^^^^^^^^^^
+playwright._impl._errors.TimeoutError: APIRequestContext.fetch: Timeout 10000ms exceeded.
+Call log:
+  - → OPTIONS https://dev.mehadedu.com/en
+    - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.8219.4 Safari/537.36
+    - accept: */*
+    - accept-encoding: gzip,deflate,br</div></div></div><button class="trace-toggle" onclick="var w=this.nextElementSibling;w.style.display=w.style.display==='block'?'none':'block';this.querySelector('.arr').textContent=w.style.display==='block'?'▼':'▶';"><span>Traceback / Error</span><span class="arr">▶</span></button><div style="display:none"><div class="codebox">E     - → OPTIONS https://dev.mehadedu.com/en
+E       - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.8219.4 Safari/537.36
+E       - accept: */*
+E       - accept-encoding: gzip,deflate,br
+
+tests/test_qa_comprehensive.py:3345: in test_qa15_options_method_does_not_leak_methods
+    resp = page.request.fetch(BASE_URL, method=&quot;OPTIONS&quot;, timeout=10000)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/sync_api/_generated.py:511: in fetch
+    self._sync(
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/channel_owner.py:394: in finish
+    raise e from None
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/channel_owner.py:353: in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/utils/zones.py:58: in run_async
+    return await func()
+           ^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/fetch.py:462: in fetch
+    return await self._inner_fetch(
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/fetch.py:587: in _inner_fetch
+    result = await self._channel.fetch(
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/channel_owner.py:410: in _mapped
+    return mapper(await awaitable)
+                  ^^^^^^^^^^^^^^^
+E   playwright._impl._errors.TimeoutError: APIRequestContext.fetch: Timeout 10000ms exceeded.
+E   Call log:
+E     - → OPTIONS https://dev.mehadedu.com/en
+E       - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.8219.4 Safari/537.36
+E       - accept: */*
 E       - accept-encoding: gzip,deflate,br</div></div></div></div><div class="test" data-outcome="pass"><div class="test-row"><span class="chev">▶</span><div class="statdot pass">✓</div><div class="name-cell"><div class="tname">test_qa15_sequential_id_probe_no_oracle</div></div></div><div class="pass-body"><dl class="pass-fields"><dt>Test function</dt><dd>test_qa15_sequential_id_probe_no_oracle</dd><dt>What it checks</dt><dd>Probing common /users/{id} or /api/users/{id} paths must NOT
 return a different response shape for valid vs invalid IDs (which
 would be a username-enumeration oracle).</dd><dt>Test data</dt><dd>[1] · BASE_URL</dd><dt>Duration</dt><dd>24.01s</dd></dl></div></div><div class="test" data-outcome="pass"><div class="test-row"><span class="chev">▶</span><div class="statdot pass">✓</div><div class="name-cell"><div class="tname">test_qa15_sequential_id_probe_no_oracle</div></div></div><div class="pass-body"><dl class="pass-fields"><dt>Test function</dt><dd>test_qa15_sequential_id_probe_no_oracle</dd><dt>What it checks</dt><dd>Probing common /users/{id} or /api/users/{id} paths must NOT
@@ -1529,17 +1591,16 @@ would be a username-enumeration oracle).</dd><dt>Test data</dt><dd>[2] · BASE_U
 return a different response shape for valid vs invalid IDs (which
 would be a username-enumeration oracle).</dd><dt>Test data</dt><dd>[999999] · BASE_URL</dd><dt>Duration</dt><dd>24.01s</dd></dl></div></div><div class="test" data-outcome="pass"><div class="test-row"><span class="chev">▶</span><div class="statdot pass">✓</div><div class="name-cell"><div class="tname">test_qa15_sequential_id_probe_no_oracle</div></div></div><div class="pass-body"><dl class="pass-fields"><dt>Test function</dt><dd>test_qa15_sequential_id_probe_no_oracle</dd><dt>What it checks</dt><dd>Probing common /users/{id} or /api/users/{id} paths must NOT
 return a different response shape for valid vs invalid IDs (which
-would be a username-enumeration oracle).</dd><dt>Test data</dt><dd>[00000000, 0000, 0000, 0000, 000000000001] · BASE_URL</dd><dt>Duration</dt><dd>24.01s</dd></dl></div></div><div class="test" data-outcome="pass"><div class="test-row"><span class="chev">▶</span><div class="statdot pass">✓</div><div class="name-cell"><div class="tname">test_qa15_options_method_does_not_leak_methods</div></div></div><div class="pass-body"><dl class="pass-fields"><dt>Test function</dt><dd>test_qa15_options_method_does_not_leak_methods</dd><dt>What it checks</dt><dd>An OPTIONS preflight must not return wildcard methods like
-TRACE, DELETE on the root that could enable cross-site tracing.</dd><dt>Test data</dt><dd>BASE_URL</dd><dt>Duration</dt><dd>6.27s</dd></dl></div></div></div></div>
+would be a username-enumeration oracle).</dd><dt>Test data</dt><dd>[00000000, 0000, 0000, 0000, 000000000001] · BASE_URL</dd><dt>Duration</dt><dd>24.01s</dd></dl></div></div></div></div>
   </div>
 </section>
 
 <!-- ── Bug tickets ── -->
-<section class="card" id="bugs"><div class="card-head"><h4>Bug Tickets</h4><span style="font-size:12px;color:var(--ink-3)">13 total</span></div><div class="card-body" style="padding:0">
+<section class="card" id="bugs"><div class="card-head"><h4>Bug Tickets</h4><span style="font-size:12px;color:var(--ink-3)">14 total</span></div><div class="card-body" style="padding:0">
 <section class="card">
-  <div class="card-head"><h4>Root-Cause Summary</h4><span style="font-size:12px;color:var(--ink-3)">2 clusters</span></div>
+  <div class="card-head"><h4>Root-Cause Summary</h4><span style="font-size:12px;color:var(--ink-3)">3 clusters</span></div>
   <div class="card-body">
-    <div class="cluster-headline">13 bug ticket(s) → <strong>2 unique root cause(s)</strong></div>
+    <div class="cluster-headline">14 bug ticket(s) → <strong>3 unique root cause(s)</strong></div>
     <div class="cluster-list">
 <div class="cluster-row">
   <div class="cluster-meta">
@@ -1560,6 +1621,16 @@ TRACE, DELETE on the root that could enable cross-site tracing.</dd><dt>Test dat
   </div>
   <div class="cluster-title">Uncategorized failure</div>
   <div class="cluster-tickets"><a href="#QA-15 -001" class="cluster-bug-link">QA-15 -001</a></div>
+</div>
+<div class="cluster-row">
+  <div class="cluster-meta">
+    <span class="badge MEDIUM">MEDIUM</span>
+    <span class="badge P2">P2</span>
+    <span class="cluster-count">1x affected</span>
+    <span class="recurrence-badge">4x consecutive</span>
+  </div>
+  <div class="cluster-title">Uncategorized failure</div>
+  <div class="cluster-tickets"><a href="#QA-15 -014" class="cluster-bug-link">QA-15 -014</a></div>
 </div></div>
     <div class="cluster-help">
       Bugs sharing a root cause are grouped here. Click any ticket ID to jump to its full bug card.
@@ -1579,8 +1650,8 @@ TRACE, DELETE on the root that could enable cross-site tracing.</dd><dt>Test dat
       <div class="bug-meta">
         <span><a href="https://dev.mehadedu.com/en" target="_blank">https://dev.mehadedu.com/en</a></span>
         <span><code>test_qa15_https_enforced</code></span>
-        <span>2026-12-28 05:15:42</span>
-        <span>15.02s</span>
+        <span>2026-12-30 05:20:02</span>
+        <span>15.01s</span>
         
         
       </div>
@@ -1620,7 +1691,7 @@ Call log:
     - accept-encoding: gzip,deflate,br
   - ← 301 Moved Permanently
     - server: nginx
-    - date: Mon, 28 Dec 2026 04:03:47 GMT
+    - date: Wed, 30 Dec 2026 04:03:11 GMT
     - content-type: text/html
     - content-length: 162
     - connection: keep-alive
@@ -1660,7 +1731,7 @@ Call log:
     - accept-encoding: gzip,deflate,br
   - ← 301 Moved Permanently
     - server: nginx
-    - date: Mon, 28 Dec 2026 04:03:47 GMT
+    - date: Wed, 30 Dec 2026 04:03:11 GMT
     - content-type: text/html
     - content-length: 162
     - connection: keep-alive
@@ -1726,7 +1797,7 @@ E       - accept: */*
 E       - accept-encoding: gzip,deflate,br
 E     - ← 301 Moved Permanently
 E       - server: nginx
-E       - date: Mon, 28 Dec 2026 04:03:47 GMT
+E       - date: Wed, 30 Dec 2026 04:03:11 GMT
 E       - content-type: text/html
 E       - content-length: </pre>
 </div>
@@ -1752,7 +1823,7 @@ E       - content-length: </pre>
       <div class="bug-meta">
         <span><a href="https://dev.mehadedu.com/en" target="_blank">https://dev.mehadedu.com/en</a></span>
         <span><code>test_qa15_no_sensitive_endpoint_exposed</code></span>
-        <span>2026-12-28 05:15:42</span>
+        <span>2026-12-30 05:20:02</span>
         <span>10.00s</span>
         
         
@@ -1896,7 +1967,7 @@ E       - accept-encoding: gzip,deflate,br</pre>
       <div class="bug-meta">
         <span><a href="https://dev.mehadedu.com/en" target="_blank">https://dev.mehadedu.com/en</a></span>
         <span><code>test_qa15_no_sensitive_endpoint_exposed</code></span>
-        <span>2026-12-28 05:15:42</span>
+        <span>2026-12-30 05:20:02</span>
         <span>10.01s</span>
         
         
@@ -2040,7 +2111,7 @@ E       - accept-encoding: gzip,deflate,br</pre>
       <div class="bug-meta">
         <span><a href="https://dev.mehadedu.com/en" target="_blank">https://dev.mehadedu.com/en</a></span>
         <span><code>test_qa15_no_sensitive_endpoint_exposed</code></span>
-        <span>2026-12-28 05:15:42</span>
+        <span>2026-12-30 05:20:02</span>
         <span>10.01s</span>
         
         
@@ -2184,7 +2255,7 @@ E       - accept-encoding: gzip,deflate,br</pre>
       <div class="bug-meta">
         <span><a href="https://dev.mehadedu.com/en" target="_blank">https://dev.mehadedu.com/en</a></span>
         <span><code>test_qa15_no_sensitive_endpoint_exposed</code></span>
-        <span>2026-12-28 05:15:42</span>
+        <span>2026-12-30 05:20:02</span>
         <span>10.01s</span>
         
         
@@ -2328,7 +2399,7 @@ E       - accept-encoding: gzip,deflate,br</pre>
       <div class="bug-meta">
         <span><a href="https://dev.mehadedu.com/en" target="_blank">https://dev.mehadedu.com/en</a></span>
         <span><code>test_qa15_no_sensitive_endpoint_exposed</code></span>
-        <span>2026-12-28 05:15:42</span>
+        <span>2026-12-30 05:20:02</span>
         <span>10.01s</span>
         
         
@@ -2472,7 +2543,7 @@ E       - accept-encoding: gzip,deflate,br</pre>
       <div class="bug-meta">
         <span><a href="https://dev.mehadedu.com/en" target="_blank">https://dev.mehadedu.com/en</a></span>
         <span><code>test_qa15_no_sensitive_endpoint_exposed</code></span>
-        <span>2026-12-28 05:15:42</span>
+        <span>2026-12-30 05:20:02</span>
         <span>10.00s</span>
         
         
@@ -2616,7 +2687,7 @@ E       - accept-encoding: gzip,deflate,br</pre>
       <div class="bug-meta">
         <span><a href="https://dev.mehadedu.com/en" target="_blank">https://dev.mehadedu.com/en</a></span>
         <span><code>test_qa15_no_sensitive_endpoint_exposed</code></span>
-        <span>2026-12-28 05:15:42</span>
+        <span>2026-12-30 05:20:02</span>
         <span>10.00s</span>
         
         
@@ -2760,8 +2831,8 @@ E       - accept-encoding: gzip,deflate,br</pre>
       <div class="bug-meta">
         <span><a href="https://dev.mehadedu.com/en" target="_blank">https://dev.mehadedu.com/en</a></span>
         <span><code>test_qa15_no_sensitive_endpoint_exposed</code></span>
-        <span>2026-12-28 05:15:42</span>
-        <span>10.01s</span>
+        <span>2026-12-30 05:20:02</span>
+        <span>10.00s</span>
         
         
       </div>
@@ -2904,8 +2975,8 @@ E       - accept-encoding: gzip,deflate,br</pre>
       <div class="bug-meta">
         <span><a href="https://dev.mehadedu.com/en" target="_blank">https://dev.mehadedu.com/en</a></span>
         <span><code>test_qa15_no_sensitive_endpoint_exposed</code></span>
-        <span>2026-12-28 05:15:42</span>
-        <span>10.00s</span>
+        <span>2026-12-30 05:20:02</span>
+        <span>10.01s</span>
         
         
       </div>
@@ -3048,7 +3119,7 @@ E       - accept-encoding: gzip,deflate,br</pre>
       <div class="bug-meta">
         <span><a href="https://dev.mehadedu.com/en" target="_blank">https://dev.mehadedu.com/en</a></span>
         <span><code>test_qa15_no_sensitive_endpoint_exposed</code></span>
-        <span>2026-12-28 05:15:42</span>
+        <span>2026-12-30 05:20:02</span>
         <span>10.00s</span>
         
         
@@ -3192,8 +3263,8 @@ E       - accept-encoding: gzip,deflate,br</pre>
       <div class="bug-meta">
         <span><a href="https://dev.mehadedu.com/en" target="_blank">https://dev.mehadedu.com/en</a></span>
         <span><code>test_qa15_no_sensitive_endpoint_exposed</code></span>
-        <span>2026-12-28 05:15:42</span>
-        <span>10.00s</span>
+        <span>2026-12-30 05:20:02</span>
+        <span>10.01s</span>
         
         
       </div>
@@ -3336,8 +3407,8 @@ E       - accept-encoding: gzip,deflate,br</pre>
       <div class="bug-meta">
         <span><a href="https://dev.mehadedu.com/en" target="_blank">https://dev.mehadedu.com/en</a></span>
         <span><code>test_qa15_404_does_not_leak_stacktrace</code></span>
-        <span>2026-12-28 05:15:42</span>
-        <span>10.01s</span>
+        <span>2026-12-30 05:20:02</span>
+        <span>10.00s</span>
         
         
       </div>
@@ -3465,6 +3536,147 @@ E       - accept-encoding: gzip,deflate,br</pre>
       <span><b>Env:</b> Staging</span>
     </div>
   </div>
+</div>
+<div class="bug-card" id="QA-15 -014" data-priority="P2">
+  <div class="bug-card-hdr">
+    <div>
+      <div class="left">
+        <span class="bug-id">QA-15 -014</span>
+        <span class="badge MEDIUM">MEDIUM</span>
+        <span class="badge P2">P2</span>
+        
+      </div>
+      <div class="bug-title">Failed: Test qa15 options method does not leak methods</div>
+      <div class="bug-meta">
+        <span><a href="https://dev.mehadedu.com/en" target="_blank">https://dev.mehadedu.com/en</a></span>
+        <span><code>test_qa15_options_method_does_not_leak_methods</code></span>
+        <span>2026-12-30 05:20:02</span>
+        <span>10.00s</span>
+        
+        
+      </div>
+    </div>
+  </div>
+  <div class="bug-body">
+    
+    
+<div class="info-block analysis" style="margin-bottom:16px">
+  <div class="ib-label">What this test was checking</div>
+  <div>An OPTIONS preflight must not return wildcard methods like
+TRACE, DELETE on the root that could enable cross-site tracing — verified against https://dev.mehadedu.com/en.</div>
+</div>
+    
+<div class="info-block analysis" style="margin-bottom:16px">
+  <div class="ib-label">Test data used</div>
+  <div style="font-family:var(--mono);color:var(--accent);font-size:12px">BASE_URL</div>
+</div>
+    
+<div style="margin-bottom:16px">
+  <div style="font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.6px;
+              color:var(--ink-3);margin-bottom:8px">Steps to Reproduce</div>
+  <ol class="steps"><li>Open a browser and go to https://dev.mehadedu.com/en</li><li>Observe the result: it does NOT match what the test expected (see Actual Behavior)</li></ol>
+</div>
+    
+<div class="two-col">
+  <div class="info-block expected">
+    <div class="ib-label">What should happen</div>
+    <div>An OPTIONS preflight must not return wildcard methods like</div>
+  </div>
+  <div class="info-block actual">
+    <div class="ib-label">What actually happened</div>
+    <div>Browser automation error (TimeoutError): APIRequestContext.fetch: Timeout 10000ms exceeded.
+Call log:
+  - → OPTIONS https://dev.mehadedu.com/en
+    - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.8219.4 Safari/537.36
+    - accept: */*
+    - accept-encoding: gzip,deflate,br
+tests/test_qa_comprehensive.py:3345: in test_qa15_options_method_does_not_leak_methods
+    resp = page.request.fetch(BASE_URL, method=&quot;OPTIONS&quot;, timeout=10000)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/sync_api/_generated.py:511: in fetch
+    self._sync(
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/channel_owner.py:394: in finish
+    raise e from None
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/channel_owner.py:353: in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/utils/zones.py:58: in run_async
+    return await func()
+           ^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/fetch.py:462: in fetch
+    return await self._inner_fetch(
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/fetch.py:587: in _inner_fetch
+    result = await self._channel.fetch(
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/channel_owner.py:410: in _mapped
+    return mapper(await awaitable)
+                  ^^^^^^^^^^^^^^^
+playwright._impl._errors.TimeoutError: APIRequestContext.fetch: Timeout 10000ms exceeded.
+Call log:
+  - → OPTIONS https://dev.mehadedu.com/en
+    - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.8219.4 Safari/537.36
+    - accept: */*
+    - accept-encoding: gzip,deflate,br</div>
+  </div>
+</div>
+    
+<div class="shot-wrap">
+  <div class="shot-label">Proof of Concept — Screenshot</div>
+  <img class="screenshot" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABQAAAAMqCAIAAABSYXvKAAAz4ElEQVR42u3deXiUhYH48TchCeHKQSAQrnDKoSJQFLxBWqlV67YUD6q2VvtrFXW92t1tdVu3VVdbtcu22Nq1Wq3bQ1ut0la7VUFRBDy4FJBb7iMHgYSQ8/fHkNch50wOCPr5PD4+QxjezLz39533fSfh5QEDAgAAAPi4SzQKAAAAEMAAAAAggAEAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAQwAAAACGAAAAAEMAAAAAhgAAAAEMAAAAAggAEAAEAAAwAAgAAGAACA1pZkFEDr6jxkyISXX4483vP3vy//+tc/yW+k/YwNrwRjHvi46jRo0KB//ueMiRNTevZMSEoKgmDvW2+9M23aJ3xNa7VPqwXw6W+/ndKjRyNPeH38+LLduxt5wqT16xM6dIj+SXVlZWVJycGtW4uWLNn2u98VvftuI/9k4TnnlKxbF/5V1pQpo3/1q8jjkvXrF06eXOvfpvbr1/tLX8o45ZTOQ4YkZ2QECQkVe/eW791bunlz0bvvFi5aVPjmm3EsS4MH954+PWPChE65uUnp6VUHD5bn5x/ctq1w0aK8l1+u+8o7DRw4cd686J8s+sxnij/4IJbREgRBVWlpWV7evuXLdz7zzO4XXgh/ftrChR17947lBR/cseONCROaNw7rmVJVVZXFxaVbthQuWrTtiSeK16yJ5V1EW3zeefvff7+eJ1dXV1VUVB04UF5YWLp5877ly3c+++z+lSstpUC9mrEaJN619McnD9pmW9zItrUZG1Cat6NFx169PvXMM8mZmVb7VvtxSUxNzTj55Mwzz+x+5pldR44MEhIiP3/z7LMPbNxY7z/pftZZfS67LG3cuOSsrMr9+4vXrNk9Z87WJ5+srqho4ZPbeuAtDeAgCFZce+3uv/617s9T+/U79fXXmzHAhA4dkrp1SxoxosuIETmXXrrh/vs3zprV8unaoVOnId/9bp8ZM2pthFKys1Oys7sMG5Z1zjn1NnP9Q+vcedidd+ZMnx7OH0EQJCYnJ3Xt2mnAgIyJE9M/9aklM2bU+le9v/Sl2j+ZNm3dPffEPmum9u2b2rdvz89+Nm/u3BXf+EZVaelRXFQSEhOTunXrOnJk15Ej+375yytvuWXnn//cSoNOSExOTkxOTkpL6zRgQObppw/45jfz581bedttZbt2WUl9coyfM6fbiSdGHr86alRlcbFxApagFmoP2+I23IB+XObM5u1ofWyWo2b/0pxLLw3r98OHHtrwwANVZWVWINb8TRp4/fW5N9wQ+xps+D335Fx66UfLZmZmximnZJxySs5lly294orojz/jenJbD7zVArgVRQ6XJqak9PjsZ0f9138lJCYGQTDollt2v/hi8erVLarfLl3G/u533UaPjvyxZN26jbNmFbzxRkVBQVJGRtq4cb0uvLDn5z4X+9DGPfVU1+OPj/xx37JlGx54YO/bb1eXl3caNCj7wgv7ffWr9UZd7y9+sdbPen3hC+vvu6+6sjKW0ZJ+8skj77+/Y05OEARZkyYN/e53P7jjjiAIah3WGva97/X72tcij7c+/njkOW0xpVJ69ux/zTUDvvnNIAgSkpKG33NP3ty5FXv3NvJP4hj++vXJ6endxozpf/XV3c86KwiC7mefffLf/vbOtGkNHYgCPrGO/Grw4yeutfQxrM22xW23Af0EauaOFkHQeciQ8PGuv/yl2fVrtf9JU1laWjB/fv78+QXz5w+78870T32qsVq++eawOT+4/fbtTz3VdeTIEx9+OCU7u+vIkSc+8sg7X/hCuEaN68ltPfC62stNsKrKynY991zBq6+G26qsSZNaOMwR994b1u/exYvfuuCCnc8+W7ZrV1V5ednu3XtefPG9669f9JnP7F28OKah3XdfuFIuWLDgnWnT8l55paKoqPLAgf3vv7/+3nsXTZlStGRJrX+VOXFiat++4XuMPOjYq1fmGWfEOFoKXn997V13hT/JufjixNTUozilynbvXn/vvaXbtoWbq8zTTmu1oVdXlxcW5s+du/SKK7bUnJKd0qPH6F/9KjE52XrqCCtZt+6V3NzIfx+Dy2Y+Zm8H8wCxayfb4rbdgB77mrejRRAEiSkp0bOrEWK1H6NNP/3pki9/+cOHHtq3fHlQXd3IMzv27p173XWRx/lz52594omq0tKid9/d8JOfRH6YdtJJvWuuOY/ryW098Hq1r5tglW7dGj5O7t69JYPqNnp09oUXHqqqior3b765sqSk3gVj1be/HdPQLrggHNqqW2+tu34p3bZt/X331fph9DlX6++9d2jNoane06blH34xUiP2vvXWR+u41NROubkt/Gy8pZVaVVWyZk1qnz7hPkRb/Ja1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MAAAAAhgAAAAEMAAAAAggAEAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAQwAAAAAhgAAAAEMAAAAAhgAAAAEMAAAAAggAEAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAEMAAAAAhgAAAAEMAAAAAhgAAAAEMAAAAAggAEAAEAAAwAAgAAGAAAAAQwAAIAABgAAAAEMAAAAAhgAAAAEMAAAAAhgAAAAEMAAAAAggAEAAEAAAwAAIICNAgAAAAQwAAAACGAAAAAQwAAAACCAAQAAQAADAACAAAYAAAABDAAAAAIYAAAAAQwAAAACGAAAAAQwAAAACGAAAAAQwAAAACCAAQAAQAADAACAAAYAAAABDAAAgAAGAAAAAQwAAAACGAAAAAQwAAAACGAAAAAQwAAAACCAAQAAQAADAACAAAYAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAQwAAAACGAAAAAQwAAAACCAAQAAQAADAAAggAEAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAQwAAAACGAAAAAQwAAAACCAAQAAEMAAAAAggAEAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAQwAAAACGAAAAAQwAAAAAhgAAAAEMAAAAAggAEAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAQwAAAACGAAAAAEMAAAAAhgAAAAEMAAAAAggAEAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAQwAAAAAhgAAAAEMAAAAAhgAAAAEMAAAAAggAEAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAEMAAAAAhgAAAAEMAAAAAhgAAAAEMAAAAAggAEAAEAAAwAAgAAGAABAAAMAAIAABgAAAAEMAAAAAhgAAAAEMAAAAAhgAAAAEMAAAAAggAEAAEAAAwAAIIABAABAAAMAAIAABgAAAAEMAAAAAhgAAAAEMAAAAAhgAAAAEMAAAAAggAEAABDAAAAAIIABAABAAAMAAIAABgAAAAEMAAAAAhgAAAAEMAAAAAhgAAAAEMAAAAAIYAAAABDAAAAAIIABAABAAAMAAIAABgAAAAEMAAAAAhgAAAAEMAAAAAhgAAAABDAAAAAIYAAAABDAAAAAIIABAABAAAMAAIAABgAAAAEMAAAAAhgAAAAEMAAAAAIYAAAABDAAAAAIYAAAABDAAAAAIIABAABAAAMAAIAABgAAAAEMAAAAAhgAAAABDAAAAAIYAAAABDAAAAAIYAAAABDAAAAAIIABAABAAAMAAIAABgAAAAEMAACAAAYAAAABDAAAAAIYAAAABDAAAAAIYAAAABDAAAAAIIABAABAAAMAAIAABgAAQAADAACAAAYAAAABDAAAAAIYAAAABDAAAAAIYAAAABDAAAAAIIABAABAAAMAACCAAQAAQAADAACAAAYAAAABDAAAAAIYAAAABDAAAAAIYAAAABDAAAAACGAAAAAQwAAAACCAAQAAQAADAACAAAYAAAABDAAAAAIYAAAABDAAAAAIYAAAAAQwAAAACGAAAAAQwAAAACCAAQAAQAADAACAAAYAAAABDAAAAAIYAAAABDAAAAACGAAAAAQwAAAACGAAAAAQwAAAACCAAQAAQAADAACAAAYAAAABDAAAAAIYAAAAAQwAAAACGAAAAAQwAAAACGAAAAAQwAAAACCAAQAAQAADAACAAAYAAAABDAAAgAAGAAAAAQwAAAACGAAAAAQwAAAACGAAAAAQwAAAACCAAQAAQAADAACAAAYAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAQwAAAACGAAAAAQwAAAACCAAQAAQAADAAAggAEAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAQwAAAACGAAAAAQwAAAACCAAQAAEMAAAAAggAEAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAQwAAAACGAAAAAQwAAAAAhgAAAAEMAAAAAggAEAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAQwAAAAAtgoAAAAQAADAACAAAYAAAABDAAAAAIYAAAABDAAAAAIYAAAABDAAAAAIIABAAAQwAAAACCAAQAAQAADAACAAAYAAAABDAAAAAIYAAAABDAAAAAIYAAAABDAAAAACGAAAAAQwAAAACCAAQAAQAADAACAAAYAAAABDAAAAAIYAAAABDAAAAAIYAAAAAQwAAAACGAAAAAQwAAAACCAAQAAQAADAACAAAYAAAABDAAAAAIYAAAABDAAAAACGAAAAAQwAAAACGAAAAAQwAAAACCAAQAAQAADAACAAAYAAAABDAAAAAIYAAAAAQwAAAACGAAAAAQwAAAACGAAAAAQwAAAACCAAQAAQAADAACAAAYAAAABDAAAgAAGAAAAAQwAAAACGAAAAAQwAAAACGAAAAAQwAAAACCAAQAAQAADAACAAAYAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAQwAAAACGAAAAAQwAAAACCAAQAAQAADAAAggAEAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAQwAAAACGAAAAAQwAAAACCAAQAAEMAAAAAggAEAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAQwAAAACGAAAAAEMAAAAAhgAAAAEMAAAAAggAEAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAQwAAAAAhgAAAAEMAAAAAhgAAAAEMAAAAAggAEAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAEMAAAAAhgAAAAEMAAAAAhgAAAAEMAAAAAggAEAAEAAAwAAgAAGAAAAAQwAAIAABgAAAAEMAAAAAhgAAAAEMAAAAAhgAAAAEMAAAAAggAEAAEAAAwAAgAAGAABAAAMAAIAABgAAAAEMAAAAAhgAAAAEMAAAAAhgAAAAEMAAAAAggAEAAEAAAwAAIIABAABAAAMAAIAABgAAAAEMAAAAAhgAAAAEMAAAAAhgAAAAEMAAAAAggAEAABDAAAAAIIABAABAAAMAAIAABgAAAAEMAAAAAhgAAAAEMAAAAAhgAAAAEMAAAAAIYAAAABDAAAAAIIABAABAAAMAAIAABgAAAAEMAAAAAhgAAAAEMAAAAAhgAAAABDAAAAAIYAAAABDAAAAAIIABAABAAAMAAIAABgAAAAEMAAAAAhgAAAAEMAAAAAIYAAAABDAAAAAIYAAAABDAAAAAIIABAABAAAMAAIAABgAAAAEMAACAAAYAAAABDAAAAAIYAAAABDAAAAAIYAAAABDAAAAAIIABAABAAAMAAIAABgAAQAADAACAAAYAAAABDAAAAAIYAAAABDAAAAAIYAAAABDAAAAAIIABAABAAAMAACCAAQAAQAADAACAAAYAAAABDAAAAAIYAAAABDAAAAAIYAAAABDAAAAAIIABAAAQwAAAACCAAQAAQAADAACAAAYAAAABDAAAAAIYAAAABDAAAAAIYAAAABDAAAAACGAAAAAQwAAAACCAAQAAQAADAACAAAYAAAABDAAAAAIYAAAABDAAAAAIYAAAAAQwAAAACGAAAAAQwAAAACCAAQAAQAADAACAAAYAAAABDAAAAAIYAAAABDAAAAACGAAAAAQwAAAACGAAAAAQwAAAACCAAQAAQAADAACAAAYAAAABDAAAAAIYAAAAAQwAAAACGAAAAAQwAAAACGAAAAAQwAAAACCAAQAAQAADAACAAAYAAAABDAAAgAAGAAAAAQwAAAACGAAAAAQwAAAACGAAAAAQwAAAACCAAQAAQAADAAAggI0CAAAABDAAAAAIYAAAABDAAAAAIIABAABAAAMAAIAABgAAAAEMAAAAAhgAAAABDAAAAAIYAAAABDAAAAAIYAAAABDAAAAAIIABAABAAAMAAIAABgAAAAEMAACAAAYAAAABDAAAAAIYAAAABDAAAAAIYAAAABDAAAAAIIABAABAAAMAAIAABgAAQAADAACAAAYAAAABDAAAAAIYAAAABDAAAAAIYAAAABDAAAAAIIABAABAAAMAACCAAQAAQAADAACAAAYAAAABDAAAAAIYAAAABDAAAAAIYAAAABDAAAAAIIABAAAQwAAAACCAAQAAQAADAACAAAYAAAABDAAAAAIYAAAABDAAAAAIYAAAABDAAAAACGAAAAAQwAAAACCAAQAAQAADAACAAAYAAAABDAAAAAIYAAAABDAAAAAIYAAAAAQwAAAACGAAAAAQwAAAACCAAQAAQAADAACAAAYAAAABDAAAAAIYAAAABDAAAAACGAAAAAQwAAAACGAAAAAQwAAAACCAAQAAQAADAACAAAYAAAABDAAAAAIYAAAAAQwAAAACGAAAAAQwAAAACGAAAAAQwAAAACCAAQAAQAADAACAAAYAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAQwAAAACGAAAAAQwAAAACCAAQAAQAADAAAggAEAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAQwAAAACGAAAAAQwAAAACCAAQAAEMAAAAAggAEAAEAAAwAAgAAGAAAAAQwAAAACGAAAAAQwAAAACGAAAAAQwAAAAAhgAAAAEMAAAABwTPv/w6Xk/WC3/GcAAAAASUVORK5CYII=" alt="Test failure screenshot" title="Click to enlarge"/>
+</div>
+    
+<div class="video-wrap">
+  <div class="video-label">Proof of Concept — Screen Recording</div>
+  <video class="poc-video" controls preload="metadata" src="videos-embed/test_qa15_options_method_does_not_leak_methods.webm" type="video/webm">
+    Your browser does not support embedded video.
+  </video>
+  <div><a href="videos-embed/test_qa15_options_method_does_not_leak_methods.webm" download style="font-size:11px;color:var(--accent)">Download .webm</a></div>
+</div>
+    
+<button class="err-toggle" onclick="toggleErr('err-14')">
+  <span>▶ Show error details</span>
+  <span style="font-size:11px;color:var(--ink-3)">AssertionError / Traceback</span>
+</button>
+<div class="err-body" id="err-14">
+  <pre style="margin-top:8px"><strong style="color:var(--bad)">E     - → OPTIONS https://dev.mehadedu.com/en
+E       - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.8219.4 Safari/537.36
+E       - accept: */*
+E       - accept-encoding: gzip,deflate,br</strong>
+
+tests/test_qa_comprehensive.py:3345: in test_qa15_options_method_does_not_leak_methods
+    resp = page.request.fetch(BASE_URL, method=&quot;OPTIONS&quot;, timeout=10000)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/sync_api/_generated.py:511: in fetch
+    self._sync(
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/channel_owner.py:394: in finish
+    raise e from None
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/channel_owner.py:353: in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/utils/zones.py:58: in run_async
+    return await func()
+           ^^^^^^^^^^^^
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/fetch.py:462: in fetch
+    return await self._inner_fetch(
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/fetch.py:587: in _inner_fetch
+    result = await self._channel.fetch(
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/playwright/_impl/channel_owner.py:410: in _mapped
+    return mapper(await awaitable)
+                  ^^^^^^^^^^^^^^^
+E   playwright._impl._errors.TimeoutError: APIRequestContext.fetch: Timeout 10000ms exceeded.
+E   Call log:
+E     - → OPTIONS https://dev.mehadedu.com/en
+E       - user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.8219.4 Safari/537.36
+E       - accept: */*
+E       - accept-encoding: gzip,deflate,br</pre>
+</div>
+    
+    <div style="margin-top:16px"></div>
+    <div class="env-strip">
+      <span><b>Browser:</b> Chromium</span>
+      <span><b>Viewport:</b> 1280x720</span>
+      <span><b>Env:</b> Staging</span>
+    </div>
+  </div>
 </div></div></div></section>
 
 <!-- ── Coverage gaps ── -->
@@ -3484,10 +3696,10 @@ E       - accept-encoding: gzip,deflate,br</pre>
       <svg class="ring" viewBox="0 0 44 44">
         <circle cx="22" cy="22" r="18" fill="none" stroke="var(--bg-3)" stroke-width="5"/>
         <circle cx="22" cy="22" r="18" fill="none" stroke="oklch(0.85 0.18 25)" stroke-width="5"
-          stroke-dasharray="113.1" stroke-dashoffset="81.66"
+          stroke-dasharray="113.1" stroke-dashoffset="87.99"
           stroke-linecap="round" transform="rotate(-90 22 22)"/>
         <text x="22" y="25" text-anchor="middle" font-size="8" font-weight="700"
-          fill="oklch(0.85 0.18 25)" font-family="'JetBrains Mono',monospace">27.8%</text>
+          fill="oklch(0.85 0.18 25)" font-family="'JetBrains Mono',monospace">22.2%</text>
       </svg>
     </div>
     <div class="mini-stats">
@@ -3500,7 +3712,7 @@ E       - accept-encoding: gzip,deflate,br</pre>
         <div class="ms-l">P1 bugs</div>
       </div>
       <div class="ms ok">
-        <div class="ms-v">12</div>
+        <div class="ms-v">13</div>
         <div class="ms-l">P2 bugs</div>
       </div>
       <div class="ms">
@@ -3513,8 +3725,8 @@ E       - accept-encoding: gzip,deflate,br</pre>
   <div class="card" style="margin-bottom:16px">
     <div class="card-head"><h4>Run Info</h4></div>
     <dl class="run-dl">
-      <dt>Run #</dt><dd>313</dd>
-      <dt>Date</dt><dd>2026-12-28 05:15:44</dd>
+      <dt>Run #</dt><dd>315</dd>
+      <dt>Date</dt><dd>2026-12-30 05:20:04</dd>
       <dt>Target URL</dt><dd style="word-break:break-all">https://dev.mehadedu.com/en</dd>
       <dt>AI Model</dt><dd>qwen2.5-coder:7b</dd>
       <dt>Browser</dt><dd>Chromium (headless)</dd>
@@ -3526,11 +3738,11 @@ E       - accept-encoding: gzip,deflate,br</pre>
     <dl class="run-dl">
       <dt>Critical (P0)</dt><dd style="color:var(--bad)">0 · 24h SLA</dd>
       <dt>High (P1)</dt><dd style="color:var(--warn)">0 · 2–3 days</dd>
-      <dt>Medium (P2)</dt><dd style="color:var(--ok)">12 · current sprint</dd>
+      <dt>Medium (P2)</dt><dd style="color:var(--ok)">13 · current sprint</dd>
       <dt>Low (P3)</dt><dd style="color:var(--accent)">1 · backlog</dd>
       <dt>Severity: Critical</dt><dd style="color:var(--bad)">0</dd>
       <dt>Severity: High</dt><dd style="color:var(--warn)">0</dd>
-      <dt>Severity: Medium</dt><dd style="color:var(--accent)">12</dd>
+      <dt>Severity: Medium</dt><dd style="color:var(--accent)">13</dd>
       <dt>Severity: Low</dt><dd style="color:var(--ok)">1</dd>
     </dl>
   </div>
@@ -3563,12 +3775,12 @@ E       - accept-encoding: gzip,deflate,br</pre>
     </div>
   </div>
   <div>
-    <div class="col-head">Run #313</div>
+    <div class="col-head">Run #315</div>
     <div style="font-size:12px;color:var(--ink-3);line-height:1.8">
-      2026-12-28 05:15:44<br/>
+      2026-12-30 05:20:04<br/>
       18 tests<br/>
       1 specs<br/>
-      27.8% pass rate
+      22.2% pass rate
     </div>
   </div>
 </footer>
