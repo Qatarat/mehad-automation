@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
-<title>Mehad QA — Run #316 · 2026-12-31 05:14:25</title>
+<title>Mehad QA — Run #317 · 2027-01-01 05:14:45</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet"/>
@@ -538,7 +538,7 @@ ol.steps li{margin-bottom:5px}
   <div class="crumbs">
     <a href="index.html">Mehad QA</a>
     <span class="sep">/</span>
-    <span class="current">Run #316</span>
+    <span class="current">Run #317</span>
   </div>
   <button class="btn primary" onclick="window.print()">Export PDF</button>
 </nav>
@@ -553,13 +553,13 @@ ol.steps li{margin-bottom:5px}
 <!-- ── Run header ── -->
 <section class="commit">
   <div class="badge-row">
-    <span class="pill run">Run #316</span>
+    <span class="pill run">Run #317</span>
     <span class="pill">dev.mehadedu.com/en</span>
     <span class="pill fail">Needs review</span>
   </div>
   <h1>0.0% — 16 test(s) need attention</h1>
   <div class="commit-meta">
-    <span><b>Date:</b> 2026-12-31 05:14:25</span>
+    <span><b>Date:</b> 2027-01-01 05:14:45</span>
     <span><b>Model:</b> qwen2.5-coder:7b</span>
     <span><b>Specs:</b> 1</span>
     <span><b>Tests:</b> 16</span>
@@ -648,7 +648,7 @@ ol.steps li{margin-bottom:5px}
     <input id="testSearch" type="text" placeholder="Search tests…"/>
   </div>
   <div id="tests-body">
-    <div class="group" data-spec="qa06_api"><div class="group-head"><span class="chev">▶</span><span class="gtag">qa06_api</span><span class="count">0 pass · 16 fail</span></div><div class="group-body"><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa06_all_requests_use_https</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2026-12-31 05:14:22</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-06 -001">QA-06 -001</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Every outbound request on the homepage must use HTTPS — verified against https://dev.mehadedu.com/en.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Every outbound request on the homepage must use HTTPS.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">The test could not load the page within 15000ms — the server is too slow or unreachable.</div></div></div><button class="trace-toggle" onclick="var w=this.nextElementSibling;w.style.display=w.style.display==='block'?'none':'block';this.querySelector('.arr').textContent=w.style.display==='block'?'▼':'▶';"><span>Traceback / Error</span><span class="arr">▶</span></button><div style="display:none"><div class="codebox">           ^^^^^^^^^^^^
+    <div class="group" data-spec="qa06_api"><div class="group-head"><span class="chev">▶</span><span class="gtag">qa06_api</span><span class="count">0 pass · 16 fail</span></div><div class="group-body"><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa06_all_requests_use_https</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2027-01-01 05:14:43</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-06 -001">QA-06 -001</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Every outbound request on the homepage must use HTTPS — verified against https://dev.mehadedu.com/en.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Every outbound request on the homepage must use HTTPS.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">The test could not load the page within 15000ms — the server is too slow or unreachable.</div></div></div><button class="trace-toggle" onclick="var w=this.nextElementSibling;w.style.display=w.style.display==='block'?'none':'block';this.querySelector('.arr').textContent=w.style.display==='block'?'▼':'▶';"><span>Traceback / Error</span><span class="arr">▶</span></button><div style="display:none"><div class="codebox">           ^^^^^^^^^^^^
 E   playwright._impl._errors.TimeoutError: Page.goto: Timeout 15000ms exceeded.
 E   Call log:
 E     - navigating to &quot;https://dev.mehadedu.com/en&quot;, waiting until &quot;load&quot;
@@ -674,7 +674,7 @@ tests/test_qa_comprehensive.py:2134: in test_qa06_all_requests_use_https
            ^^^^^^^^^^^^
 E   playwright._impl._errors.TimeoutError: Page.goto: Timeout 15000ms exceeded.
 E   Call log:
-E     - navigating to &quot;https://dev.mehadedu.com/en&quot;, waiting until &quot;load&quot;</div></div></div></div><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa06_homepage_returns_2xx</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2026-12-31 05:14:22</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-06 -002">QA-06 -002</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Homepage initial response must be 2xx — verified against https://dev.mehadedu.com/en.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Homepage initial response must be 2xx.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">The test could not load the page within 15000ms — the server is too slow or unreachable.</div></div></div><button class="trace-toggle" onclick="var w=this.nextElementSibling;w.style.display=w.style.display==='block'?'none':'block';this.querySelector('.arr').textContent=w.style.display==='block'?'▼':'▶';"><span>Traceback / Error</span><span class="arr">▶</span></button><div style="display:none"><div class="codebox">           ^^^^^^^^^^^^
+E     - navigating to &quot;https://dev.mehadedu.com/en&quot;, waiting until &quot;load&quot;</div></div></div></div><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa06_homepage_returns_2xx</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2027-01-01 05:14:43</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-06 -002">QA-06 -002</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Homepage initial response must be 2xx — verified against https://dev.mehadedu.com/en.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Homepage initial response must be 2xx.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">The test could not load the page within 15000ms — the server is too slow or unreachable.</div></div></div><button class="trace-toggle" onclick="var w=this.nextElementSibling;w.style.display=w.style.display==='block'?'none':'block';this.querySelector('.arr').textContent=w.style.display==='block'?'▼':'▶';"><span>Traceback / Error</span><span class="arr">▶</span></button><div style="display:none"><div class="codebox">           ^^^^^^^^^^^^
 E   playwright._impl._errors.TimeoutError: Page.goto: Timeout 15000ms exceeded.
 E   Call log:
 E     - navigating to &quot;https://dev.mehadedu.com/en&quot;, waiting until &quot;load&quot;
@@ -701,7 +701,7 @@ tests/test_qa_comprehensive.py:2142: in test_qa06_homepage_returns_2xx
            ^^^^^^^^^^^^
 E   playwright._impl._errors.TimeoutError: Page.goto: Timeout 15000ms exceeded.
 E   Call log:
-E     - navigating to &quot;https://dev.mehadedu.com/en&quot;, waiting until &quot;load&quot;</div></div></div></div><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa06_no_5xx_responses_during_load</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2026-12-31 05:14:22</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-06 -003">QA-06 -003</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">No network response must be 5xx on full homepage load — verified against https://dev.mehadedu.com/en.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">No network response must be 5xx on full homepage load.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">The test could not load the page within 15000ms — the server is too slow or unreachable.</div></div></div><button class="trace-toggle" onclick="var w=this.nextElementSibling;w.style.display=w.style.display==='block'?'none':'block';this.querySelector('.arr').textContent=w.style.display==='block'?'▼':'▶';"><span>Traceback / Error</span><span class="arr">▶</span></button><div style="display:none"><div class="codebox">           ^^^^^^^^^^^^
+E     - navigating to &quot;https://dev.mehadedu.com/en&quot;, waiting until &quot;load&quot;</div></div></div></div><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa06_no_5xx_responses_during_load</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2027-01-01 05:14:43</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-06 -003">QA-06 -003</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">No network response must be 5xx on full homepage load — verified against https://dev.mehadedu.com/en.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">No network response must be 5xx on full homepage load.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">The test could not load the page within 15000ms — the server is too slow or unreachable.</div></div></div><button class="trace-toggle" onclick="var w=this.nextElementSibling;w.style.display=w.style.display==='block'?'none':'block';this.querySelector('.arr').textContent=w.style.display==='block'?'▼':'▶';"><span>Traceback / Error</span><span class="arr">▶</span></button><div style="display:none"><div class="codebox">           ^^^^^^^^^^^^
 E   playwright._impl._errors.TimeoutError: Page.goto: Timeout 15000ms exceeded.
 E   Call log:
 E     - navigating to &quot;https://dev.mehadedu.com/en&quot;, waiting until &quot;load&quot;
@@ -727,7 +727,7 @@ tests/test_qa_comprehensive.py:2151: in test_qa06_no_5xx_responses_during_load
            ^^^^^^^^^^^^
 E   playwright._impl._errors.TimeoutError: Page.goto: Timeout 15000ms exceeded.
 E   Call log:
-E     - navigating to &quot;https://dev.mehadedu.com/en&quot;, waiting until &quot;load&quot;</div></div></div></div><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa06_content_type_header_present</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2026-12-31 05:14:22</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-06 -004">QA-06 -004</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Homepage HTML response must include Content-Type header — verified against https://dev.mehadedu.com/en.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Homepage HTML response must include Content-Type header.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">The test could not load the page within 15000ms — the server is too slow or unreachable.</div></div></div><button class="trace-toggle" onclick="var w=this.nextElementSibling;w.style.display=w.style.display==='block'?'none':'block';this.querySelector('.arr').textContent=w.style.display==='block'?'▼':'▶';"><span>Traceback / Error</span><span class="arr">▶</span></button><div style="display:none"><div class="codebox">           ^^^^^^^^^^^^
+E     - navigating to &quot;https://dev.mehadedu.com/en&quot;, waiting until &quot;load&quot;</div></div></div></div><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa06_content_type_header_present</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2027-01-01 05:14:43</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-06 -004">QA-06 -004</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Homepage HTML response must include Content-Type header — verified against https://dev.mehadedu.com/en.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Homepage HTML response must include Content-Type header.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">The test could not load the page within 15000ms — the server is too slow or unreachable.</div></div></div><button class="trace-toggle" onclick="var w=this.nextElementSibling;w.style.display=w.style.display==='block'?'none':'block';this.querySelector('.arr').textContent=w.style.display==='block'?'▼':'▶';"><span>Traceback / Error</span><span class="arr">▶</span></button><div style="display:none"><div class="codebox">           ^^^^^^^^^^^^
 E   playwright._impl._errors.TimeoutError: Page.goto: Timeout 15000ms exceeded.
 E   Call log:
 E     - navigating to &quot;https://dev.mehadedu.com/en&quot;, waiting until &quot;load&quot;
@@ -754,7 +754,7 @@ tests/test_qa_comprehensive.py:2157: in test_qa06_content_type_header_present
            ^^^^^^^^^^^^
 E   playwright._impl._errors.TimeoutError: Page.goto: Timeout 15000ms exceeded.
 E   Call log:
-E     - navigating to &quot;https://dev.mehadedu.com/en&quot;, waiting until &quot;load&quot;</div></div></div></div><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa06_no_sensitive_headers_exposed</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2026-12-31 05:14:22</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-06 -005">QA-06 -005</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Response headers must not expose server technology details — verified against https://dev.mehadedu.com/en.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Response headers must not expose server technology details.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">The test could not load the page within 15000ms — the server is too slow or unreachable.</div></div></div><button class="trace-toggle" onclick="var w=this.nextElementSibling;w.style.display=w.style.display==='block'?'none':'block';this.querySelector('.arr').textContent=w.style.display==='block'?'▼':'▶';"><span>Traceback / Error</span><span class="arr">▶</span></button><div style="display:none"><div class="codebox">           ^^^^^^^^^^^^
+E     - navigating to &quot;https://dev.mehadedu.com/en&quot;, waiting until &quot;load&quot;</div></div></div></div><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa06_no_sensitive_headers_exposed</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2027-01-01 05:14:43</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-06 -005">QA-06 -005</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Response headers must not expose server technology details — verified against https://dev.mehadedu.com/en.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Response headers must not expose server technology details.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">The test could not load the page within 15000ms — the server is too slow or unreachable.</div></div></div><button class="trace-toggle" onclick="var w=this.nextElementSibling;w.style.display=w.style.display==='block'?'none':'block';this.querySelector('.arr').textContent=w.style.display==='block'?'▼':'▶';"><span>Traceback / Error</span><span class="arr">▶</span></button><div style="display:none"><div class="codebox">           ^^^^^^^^^^^^
 E   playwright._impl._errors.TimeoutError: Page.goto: Timeout 15000ms exceeded.
 E   Call log:
 E     - navigating to &quot;https://dev.mehadedu.com/en&quot;, waiting until &quot;load&quot;
@@ -781,7 +781,7 @@ tests/test_qa_comprehensive.py:2165: in test_qa06_no_sensitive_headers_exposed
            ^^^^^^^^^^^^
 E   playwright._impl._errors.TimeoutError: Page.goto: Timeout 15000ms exceeded.
 E   Call log:
-E     - navigating to &quot;https://dev.mehadedu.com/en&quot;, waiting until &quot;load&quot;</div></div></div></div><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa06_api_calls_on_load_are_reasonable</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2026-12-31 05:14:22</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-06 -006">QA-06 -006</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Homepage must not make an excessive number of API calls (&gt; 50) on load — verified against https://dev.mehadedu.com/en.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Homepage must not make an excessive number of API calls (&gt; 50) on load.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">The test could not load the page within 15000ms — the server is too slow or unreachable.</div></div></div><button class="trace-toggle" onclick="var w=this.nextElementSibling;w.style.display=w.style.display==='block'?'none':'block';this.querySelector('.arr').textContent=w.style.display==='block'?'▼':'▶';"><span>Traceback / Error</span><span class="arr">▶</span></button><div style="display:none"><div class="codebox">           ^^^^^^^^^^^^
+E     - navigating to &quot;https://dev.mehadedu.com/en&quot;, waiting until &quot;load&quot;</div></div></div></div><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa06_api_calls_on_load_are_reasonable</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2027-01-01 05:14:43</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-06 -006">QA-06 -006</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Homepage must not make an excessive number of API calls (&gt; 50) on load — verified against https://dev.mehadedu.com/en.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Homepage must not make an excessive number of API calls (&gt; 50) on load.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">The test could not load the page within 15000ms — the server is too slow or unreachable.</div></div></div><button class="trace-toggle" onclick="var w=this.nextElementSibling;w.style.display=w.style.display==='block'?'none':'block';this.querySelector('.arr').textContent=w.style.display==='block'?'▼':'▶';"><span>Traceback / Error</span><span class="arr">▶</span></button><div style="display:none"><div class="codebox">           ^^^^^^^^^^^^
 E   playwright._impl._errors.TimeoutError: Page.goto: Timeout 15000ms exceeded.
 E   Call log:
 E     - navigating to &quot;https://dev.mehadedu.com/en&quot;, waiting until &quot;load&quot;
@@ -807,7 +807,7 @@ tests/test_qa_comprehensive.py:2181: in test_qa06_api_calls_on_load_are_reasonab
            ^^^^^^^^^^^^
 E   playwright._impl._errors.TimeoutError: Page.goto: Timeout 15000ms exceeded.
 E   Call log:
-E     - navigating to &quot;https://dev.mehadedu.com/en&quot;, waiting until &quot;load&quot;</div></div></div></div><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa06_find_tutors_api_returns_data</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2026-12-31 05:14:22</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-06 -007">QA-06 -007</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Find-tutors page must issue at least one API/data fetch request — verified against https://dev.mehadedu.com/en.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Find-tutors page must issue at least one API/data fetch request.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">The test could not load the page within 15000ms — the server is too slow or unreachable.</div></div></div><button class="trace-toggle" onclick="var w=this.nextElementSibling;w.style.display=w.style.display==='block'?'none':'block';this.querySelector('.arr').textContent=w.style.display==='block'?'▼':'▶';"><span>Traceback / Error</span><span class="arr">▶</span></button><div style="display:none"><div class="codebox">           ^^^^^^^^^^^^
+E     - navigating to &quot;https://dev.mehadedu.com/en&quot;, waiting until &quot;load&quot;</div></div></div></div><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa06_find_tutors_api_returns_data</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2027-01-01 05:14:43</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-06 -007">QA-06 -007</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Find-tutors page must issue at least one API/data fetch request — verified against https://dev.mehadedu.com/en.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Find-tutors page must issue at least one API/data fetch request.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">The test could not load the page within 15000ms — the server is too slow or unreachable.</div></div></div><button class="trace-toggle" onclick="var w=this.nextElementSibling;w.style.display=w.style.display==='block'?'none':'block';this.querySelector('.arr').textContent=w.style.display==='block'?'▼':'▶';"><span>Traceback / Error</span><span class="arr">▶</span></button><div style="display:none"><div class="codebox">           ^^^^^^^^^^^^
 E   playwright._impl._errors.TimeoutError: Page.goto: Timeout 15000ms exceeded.
 E   Call log:
 E     - navigating to &quot;https://dev.mehadedu.com/en/find-tutors&quot;, waiting until &quot;load&quot;
@@ -833,7 +833,7 @@ tests/test_qa_comprehensive.py:2192: in test_qa06_find_tutors_api_returns_data
            ^^^^^^^^^^^^
 E   playwright._impl._errors.TimeoutError: Page.goto: Timeout 15000ms exceeded.
 E   Call log:
-E     - navigating to &quot;https://dev.mehadedu.com/en/find-tutors&quot;, waiting until &quot;load&quot;</div></div></div></div><div class="test" data-outcome="fail" data-pri="p1"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa06_no_auth_tokens_in_url_params</div></div><span class="tag p1">P1</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2026-12-31 05:14:22</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-06 -008">QA-06 -008</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P1</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Auth tokens must never appear in URL query parameters — verified against https://dev.mehadedu.com/en.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Auth tokens must never appear in URL query parameters.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">The test could not load the page within 15000ms — the server is too slow or unreachable.</div></div></div><button class="trace-toggle" onclick="var w=this.nextElementSibling;w.style.display=w.style.display==='block'?'none':'block';this.querySelector('.arr').textContent=w.style.display==='block'?'▼':'▶';"><span>Traceback / Error</span><span class="arr">▶</span></button><div style="display:none"><div class="codebox">           ^^^^^^^^^^^^
+E     - navigating to &quot;https://dev.mehadedu.com/en/find-tutors&quot;, waiting until &quot;load&quot;</div></div></div></div><div class="test" data-outcome="fail" data-pri="p1"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa06_no_auth_tokens_in_url_params</div></div><span class="tag p1">P1</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2027-01-01 05:14:43</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-06 -008">QA-06 -008</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P1</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Auth tokens must never appear in URL query parameters — verified against https://dev.mehadedu.com/en.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Auth tokens must never appear in URL query parameters.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">The test could not load the page within 15000ms — the server is too slow or unreachable.</div></div></div><button class="trace-toggle" onclick="var w=this.nextElementSibling;w.style.display=w.style.display==='block'?'none':'block';this.querySelector('.arr').textContent=w.style.display==='block'?'▼':'▶';"><span>Traceback / Error</span><span class="arr">▶</span></button><div style="display:none"><div class="codebox">           ^^^^^^^^^^^^
 E   playwright._impl._errors.TimeoutError: Page.goto: Timeout 15000ms exceeded.
 E   Call log:
 E     - navigating to &quot;https://dev.mehadedu.com/en&quot;, waiting until &quot;load&quot;
@@ -859,7 +859,7 @@ tests/test_qa_comprehensive.py:2203: in test_qa06_no_auth_tokens_in_url_params
            ^^^^^^^^^^^^
 E   playwright._impl._errors.TimeoutError: Page.goto: Timeout 15000ms exceeded.
 E   Call log:
-E     - navigating to &quot;https://dev.mehadedu.com/en&quot;, waiting until &quot;load&quot;</div></div></div></div><div class="test" data-outcome="fail" data-pri="p3"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa06_csp_header_present_or_meta</div></div><span class="tag p3">P3</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2026-12-31 05:14:22</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-06 -009">QA-06 -009</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P3</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Content-Security-Policy should be set (header or meta tag) — verified against https://dev.mehadedu.com/en.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Content-Security-Policy should be set (header or meta tag).</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">The test could not load the page within 15000ms — the server is too slow or unreachable.</div></div></div><button class="trace-toggle" onclick="var w=this.nextElementSibling;w.style.display=w.style.display==='block'?'none':'block';this.querySelector('.arr').textContent=w.style.display==='block'?'▼':'▶';"><span>Traceback / Error</span><span class="arr">▶</span></button><div style="display:none"><div class="codebox">           ^^^^^^^^^^^^
+E     - navigating to &quot;https://dev.mehadedu.com/en&quot;, waiting until &quot;load&quot;</div></div></div></div><div class="test" data-outcome="fail" data-pri="p3"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa06_csp_header_present_or_meta</div></div><span class="tag p3">P3</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2027-01-01 05:14:43</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-06 -009">QA-06 -009</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P3</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Content-Security-Policy should be set (header or meta tag) — verified against https://dev.mehadedu.com/en.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Content-Security-Policy should be set (header or meta tag).</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">The test could not load the page within 15000ms — the server is too slow or unreachable.</div></div></div><button class="trace-toggle" onclick="var w=this.nextElementSibling;w.style.display=w.style.display==='block'?'none':'block';this.querySelector('.arr').textContent=w.style.display==='block'?'▼':'▶';"><span>Traceback / Error</span><span class="arr">▶</span></button><div style="display:none"><div class="codebox">           ^^^^^^^^^^^^
 E   playwright._impl._errors.TimeoutError: Page.goto: Timeout 15000ms exceeded.
 E   Call log:
 E     - navigating to &quot;https://dev.mehadedu.com/en&quot;, waiting until &quot;load&quot;
@@ -886,7 +886,7 @@ tests/test_qa_comprehensive.py:2213: in test_qa06_csp_header_present_or_meta
            ^^^^^^^^^^^^
 E   playwright._impl._errors.TimeoutError: Page.goto: Timeout 15000ms exceeded.
 E   Call log:
-E     - navigating to &quot;https://dev.mehadedu.com/en&quot;, waiting until &quot;load&quot;</div></div></div></div><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa06_find_tutors_no_cors_error</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2026-12-31 05:14:22</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-06 -010">QA-06 -010</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Find-tutors page must not log CORS errors in the console — verified against https://dev.mehadedu.com/en.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Find-tutors page must not log CORS errors in the console.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">The test could not load the page within 15000ms — the server is too slow or unreachable.</div></div></div><button class="trace-toggle" onclick="var w=this.nextElementSibling;w.style.display=w.style.display==='block'?'none':'block';this.querySelector('.arr').textContent=w.style.display==='block'?'▼':'▶';"><span>Traceback / Error</span><span class="arr">▶</span></button><div style="display:none"><div class="codebox">           ^^^^^^^^^^^^
+E     - navigating to &quot;https://dev.mehadedu.com/en&quot;, waiting until &quot;load&quot;</div></div></div></div><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa06_find_tutors_no_cors_error</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2027-01-01 05:14:43</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-06 -010">QA-06 -010</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Find-tutors page must not log CORS errors in the console — verified against https://dev.mehadedu.com/en.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Find-tutors page must not log CORS errors in the console.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">The test could not load the page within 15000ms — the server is too slow or unreachable.</div></div></div><button class="trace-toggle" onclick="var w=this.nextElementSibling;w.style.display=w.style.display==='block'?'none':'block';this.querySelector('.arr').textContent=w.style.display==='block'?'▼':'▶';"><span>Traceback / Error</span><span class="arr">▶</span></button><div style="display:none"><div class="codebox">           ^^^^^^^^^^^^
 E   playwright._impl._errors.TimeoutError: Page.goto: Timeout 15000ms exceeded.
 E   Call log:
 E     - navigating to &quot;https://dev.mehadedu.com/en/find-tutors&quot;, waiting until &quot;load&quot;
@@ -912,7 +912,7 @@ tests/test_qa_comprehensive.py:2226: in test_qa06_find_tutors_no_cors_error
            ^^^^^^^^^^^^
 E   playwright._impl._errors.TimeoutError: Page.goto: Timeout 15000ms exceeded.
 E   Call log:
-E     - navigating to &quot;https://dev.mehadedu.com/en/find-tutors&quot;, waiting until &quot;load&quot;</div></div></div></div><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa06_json_responses_are_well_formed</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2026-12-31 05:14:22</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-06 -011">QA-06 -011</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Every application/json response on homepage load must parse and
+E     - navigating to &quot;https://dev.mehadedu.com/en/find-tutors&quot;, waiting until &quot;load&quot;</div></div></div></div><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa06_json_responses_are_well_formed</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2027-01-01 05:14:43</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-06 -011">QA-06 -011</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Every application/json response on homepage load must parse and
 be a dict or list (not a stray string or null). Catches malformed
 JSON, accidental HTML error pages served with json content-type,
 and truncated responses — verified against https://dev.mehadedu.com/en.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Every application/json response on homepage load must parse and</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">ModuleNotFoundError: No module named 'jsonschema'</div></div></div><button class="trace-toggle" onclick="var w=this.nextElementSibling;w.style.display=w.style.display==='block'?'none':'block';this.querySelector('.arr').textContent=w.style.display==='block'?'▼':'▶';"><span>Traceback / Error</span><span class="arr">▶</span></button><div style="display:none"><div class="codebox">tests/test_qa_comprehensive.py:2241: in test_qa06_json_responses_are_well_formed
@@ -921,7 +921,7 @@ E   ModuleNotFoundError: No module named 'jsonschema'
 
 tests/test_qa_comprehensive.py:2241: in test_qa06_json_responses_are_well_formed
     from jsonschema import validate, ValidationError
-E   ModuleNotFoundError: No module named 'jsonschema'</div></div></div></div><div class="test" data-outcome="fail" data-pri="p1"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa06_api_rejects_invalid_student_otp_without_token</div></div><span class="tag p1">P1</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2026-12-31 05:14:22</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-06 -012">QA-06 -012</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P1</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Real auth API must reject bad OTP and must not return any access token — verified against https://dev.mehadedu.com/en.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Real auth API must reject bad OTP and must not return any access token.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">urllib.error.URLError: &lt;urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'api-tamkeen.prowhats.com'. (_ssl.c:1011)&gt;</div></div></div><button class="trace-toggle" onclick="var w=this.nextElementSibling;w.style.display=w.style.display==='block'?'none':'block';this.querySelector('.arr').textContent=w.style.display==='block'?'▼':'▶';"><span>Traceback / Error</span><span class="arr">▶</span></button><div style="display:none"><div class="codebox">    return self.do_open(http.client.HTTPSConnection, req,
+E   ModuleNotFoundError: No module named 'jsonschema'</div></div></div></div><div class="test" data-outcome="fail" data-pri="p1"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa06_api_rejects_invalid_student_otp_without_token</div></div><span class="tag p1">P1</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2027-01-01 05:14:43</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-06 -012">QA-06 -012</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P1</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Real auth API must reject bad OTP and must not return any access token — verified against https://dev.mehadedu.com/en.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Real auth API must reject bad OTP and must not return any access token.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">urllib.error.URLError: &lt;urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'api-tamkeen.prowhats.com'. (_ssl.c:1011)&gt;</div></div></div><button class="trace-toggle" onclick="var w=this.nextElementSibling;w.style.display=w.style.display==='block'?'none':'block';this.querySelector('.arr').textContent=w.style.display==='block'?'▼':'▶';"><span>Traceback / Error</span><span class="arr">▶</span></button><div style="display:none"><div class="codebox">    return self.do_open(http.client.HTTPSConnection, req,
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py:1360: in do_open
     raise URLError(err)
 E   urllib.error.URLError: &lt;urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'api-tamkeen.prowhats.com'. (_ssl.c:1011)&gt;
@@ -955,7 +955,7 @@ tests/test_qa_comprehensive.py:112: in _qa_api_request
     with urllib.request.urlopen(req, timeout=25) as res:
          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py:215: in urlopen
-    return ope</div></div></div></div><div class="test" data-outcome="fail" data-pri="p1"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa06_api_student_auth_response_has_no_secret_fields</div></div><span class="tag p1">P1</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2026-12-31 05:14:22</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-06 -013">QA-06 -013</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P1</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Real student auth response must contain token/user but never password/OTP fields — verified against https://dev.mehadedu.com/en.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Real student auth response must contain token/user but never password/OTP fields.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">urllib.error.URLError: &lt;urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'api-tamkeen.prowhats.com'. (_ssl.c:1011)&gt;</div></div></div><button class="trace-toggle" onclick="var w=this.nextElementSibling;w.style.display=w.style.display==='block'?'none':'block';this.querySelector('.arr').textContent=w.style.display==='block'?'▼':'▶';"><span>Traceback / Error</span><span class="arr">▶</span></button><div style="display:none"><div class="codebox">    return self.do_open(http.client.HTTPSConnection, req,
+    return ope</div></div></div></div><div class="test" data-outcome="fail" data-pri="p1"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa06_api_student_auth_response_has_no_secret_fields</div></div><span class="tag p1">P1</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2027-01-01 05:14:43</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-06 -013">QA-06 -013</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P1</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Real student auth response must contain token/user but never password/OTP fields — verified against https://dev.mehadedu.com/en.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Real student auth response must contain token/user but never password/OTP fields.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">urllib.error.URLError: &lt;urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'api-tamkeen.prowhats.com'. (_ssl.c:1011)&gt;</div></div></div><button class="trace-toggle" onclick="var w=this.nextElementSibling;w.style.display=w.style.display==='block'?'none':'block';this.querySelector('.arr').textContent=w.style.display==='block'?'▼':'▶';"><span>Traceback / Error</span><span class="arr">▶</span></button><div style="display:none"><div class="codebox">    return self.do_open(http.client.HTTPSConnection, req,
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py:1360: in do_open
     raise URLError(err)
 E   urllib.error.URLError: &lt;urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'api-tamkeen.prowhats.com'. (_ssl.c:1011)&gt;
@@ -989,7 +989,7 @@ tests/test_qa_comprehensive.py:2289: in test_qa06_api_student_auth_response_has_
 tests/test_qa_comprehensive.py:126: in _qa_api_auth
     _qa_api_request(&quot;POST&quot;, f&quot;/auth/login/{role}&quot;, {&quot;phoneNumber&quot;: api_phone})
 tests/test_qa_comprehensive.py:112: in _qa_api_request
-    with urllib.request.ur</div></div></div></div><div class="test" data-outcome="fail" data-pri="p1"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa06_api_protected_tutor_calendar_requires_auth</div></div><span class="tag p1">P1</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2026-12-31 05:14:22</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-06 -014">QA-06 -014</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P1</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Tutor calendar API must reject unauthenticated direct access — verified against https://dev.mehadedu.com/en.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Tutor calendar API must reject unauthenticated direct access.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">urllib.error.URLError: &lt;urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'api-tamkeen.prowhats.com'. (_ssl.c:1011)&gt;</div></div></div><button class="trace-toggle" onclick="var w=this.nextElementSibling;w.style.display=w.style.display==='block'?'none':'block';this.querySelector('.arr').textContent=w.style.display==='block'?'▼':'▶';"><span>Traceback / Error</span><span class="arr">▶</span></button><div style="display:none"><div class="codebox">    return self.do_open(http.client.HTTPSConnection, req,
+    with urllib.request.ur</div></div></div></div><div class="test" data-outcome="fail" data-pri="p1"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa06_api_protected_tutor_calendar_requires_auth</div></div><span class="tag p1">P1</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2027-01-01 05:14:43</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-06 -014">QA-06 -014</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P1</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Tutor calendar API must reject unauthenticated direct access — verified against https://dev.mehadedu.com/en.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Tutor calendar API must reject unauthenticated direct access.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">urllib.error.URLError: &lt;urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'api-tamkeen.prowhats.com'. (_ssl.c:1011)&gt;</div></div></div><button class="trace-toggle" onclick="var w=this.nextElementSibling;w.style.display=w.style.display==='block'?'none':'block';this.querySelector('.arr').textContent=w.style.display==='block'?'▼':'▶';"><span>Traceback / Error</span><span class="arr">▶</span></button><div style="display:none"><div class="codebox">    return self.do_open(http.client.HTTPSConnection, req,
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py:1360: in do_open
     raise URLError(err)
 E   urllib.error.URLError: &lt;urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'api-tamkeen.prowhats.com'. (_ssl.c:1011)&gt;
@@ -1024,7 +1024,7 @@ tests/test_qa_comprehensive.py:112: in _qa_api_request
          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py:215: in urlopen
     return opener.open(url, data, timeout)
-           ^^</div></div></div></div><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa06_api_can_generate_real_tutor_slot_and_calendar_contract</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2026-12-31 05:14:22</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-06 -015">QA-06 -015</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Real tutor API must create/find an availability slot with stable calendar fields — verified against https://dev.mehadedu.com/en.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Real tutor API must create/find an availability slot with stable calendar fields.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">urllib.error.URLError: &lt;urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'api-tamkeen.prowhats.com'. (_ssl.c:1011)&gt;</div></div></div><button class="trace-toggle" onclick="var w=this.nextElementSibling;w.style.display=w.style.display==='block'?'none':'block';this.querySelector('.arr').textContent=w.style.display==='block'?'▼':'▶';"><span>Traceback / Error</span><span class="arr">▶</span></button><div style="display:none"><div class="codebox">    return self.do_open(http.client.HTTPSConnection, req,
+           ^^</div></div></div></div><div class="test" data-outcome="fail" data-pri="p2"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa06_api_can_generate_real_tutor_slot_and_calendar_contract</div></div><span class="tag p2">P2</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2027-01-01 05:14:43</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-06 -015">QA-06 -015</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P2</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Real tutor API must create/find an availability slot with stable calendar fields — verified against https://dev.mehadedu.com/en.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Real tutor API must create/find an availability slot with stable calendar fields.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">urllib.error.URLError: &lt;urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'api-tamkeen.prowhats.com'. (_ssl.c:1011)&gt;</div></div></div><button class="trace-toggle" onclick="var w=this.nextElementSibling;w.style.display=w.style.display==='block'?'none':'block';this.querySelector('.arr').textContent=w.style.display==='block'?'▼':'▶';"><span>Traceback / Error</span><span class="arr">▶</span></button><div style="display:none"><div class="codebox">    return self.do_open(http.client.HTTPSConnection, req,
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py:1360: in do_open
     raise URLError(err)
 E   urllib.error.URLError: &lt;urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'api-tamkeen.prowhats.com'. (_ssl.c:1011)&gt;
@@ -1058,7 +1058,7 @@ tests/test_qa_comprehensive.py:2309: in test_qa06_api_can_generate_real_tutor_sl
 tests/test_qa_comprehensive.py:126: in _qa_api_auth
     _qa_api_request(&quot;POST&quot;, f&quot;/auth/login/{role}&quot;, {&quot;phoneNumber&quot;: api_phone})
 tests/test_qa_comprehensive.py:112: in _qa_api_request
-    with urllib.requ</div></div></div></div><div class="test" data-outcome="fail" data-pri="p1"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa06_api_booking_checkout_rejects_invalid_payload</div></div><span class="tag p1">P1</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2026-12-31 05:14:22</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-06 -016">QA-06 -016</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P1</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Booking checkout API must validate required IDs and never create booking for bad payload — verified against https://dev.mehadedu.com/en.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Booking checkout API must validate required IDs and never create booking for bad payload.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">urllib.error.URLError: &lt;urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'api-tamkeen.prowhats.com'. (_ssl.c:1011)&gt;</div></div></div><button class="trace-toggle" onclick="var w=this.nextElementSibling;w.style.display=w.style.display==='block'?'none':'block';this.querySelector('.arr').textContent=w.style.display==='block'?'▼':'▶';"><span>Traceback / Error</span><span class="arr">▶</span></button><div style="display:none"><div class="codebox">    return self.do_open(http.client.HTTPSConnection, req,
+    with urllib.requ</div></div></div></div><div class="test" data-outcome="fail" data-pri="p1"><div class="test-row"><span class="chev">▶</span><div class="statdot fail">✗</div><div class="name-cell"><div class="tname">test_qa06_api_booking_checkout_rejects_invalid_payload</div></div><span class="tag p1">P1</span></div><div class="test-body"><div class="meta-grid"><div class="meta-cell"><div class="k">URL</div><div class="v" style="word-break:break-all">https://dev.mehadedu.com/en</div></div><div class="meta-cell"><div class="k">Timestamp</div><div class="v">2027-01-01 05:14:43</div></div><div class="meta-cell"><div class="k">Bug ID</div><div class="v"><a href="#QA-06 -016">QA-06 -016</a></div></div><div class="meta-cell"><div class="k">Priority</div><div class="v">P1</div></div></div><p style="font-size:13px;color:var(--ink-1);margin-bottom:12px">Booking checkout API must validate required IDs and never create booking for bad payload — verified against https://dev.mehadedu.com/en.</p><div class="er-grid"><div class="er-card ok"><div class="k">Expected</div><div class="v">Booking checkout API must validate required IDs and never create booking for bad payload.</div></div><div class="er-card bad"><div class="k">Actual</div><div class="v">urllib.error.URLError: &lt;urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'api-tamkeen.prowhats.com'. (_ssl.c:1011)&gt;</div></div></div><button class="trace-toggle" onclick="var w=this.nextElementSibling;w.style.display=w.style.display==='block'?'none':'block';this.querySelector('.arr').textContent=w.style.display==='block'?'▼':'▶';"><span>Traceback / Error</span><span class="arr">▶</span></button><div style="display:none"><div class="codebox">    return self.do_open(http.client.HTTPSConnection, req,
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py:1360: in do_open
     raise URLError(err)
 E   urllib.error.URLError: &lt;urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'api-tamkeen.prowhats.com'. (_ssl.c:1011)&gt;
@@ -1151,8 +1151,8 @@ tests/test_qa_comprehensive.py:112: in _qa_api_request
       <div class="bug-meta">
         <span><a href="https://dev.mehadedu.com/en" target="_blank">https://dev.mehadedu.com/en</a></span>
         <span><code>test_qa06_all_requests_use_https</code></span>
-        <span>2026-12-31 05:14:22</span>
-        <span>15.01s</span>
+        <span>2027-01-01 05:14:43</span>
+        <span>15.02s</span>
         
         
       </div>
@@ -1249,8 +1249,8 @@ E     - navigating to &quot;https://dev.mehadedu.com/en&quot;, waiting until &qu
       <div class="bug-meta">
         <span><a href="https://dev.mehadedu.com/en" target="_blank">https://dev.mehadedu.com/en</a></span>
         <span><code>test_qa06_homepage_returns_2xx</code></span>
-        <span>2026-12-31 05:14:22</span>
-        <span>15.01s</span>
+        <span>2027-01-01 05:14:43</span>
+        <span>15.00s</span>
         
         
       </div>
@@ -1348,7 +1348,7 @@ E     - navigating to &quot;https://dev.mehadedu.com/en&quot;, waiting until &qu
       <div class="bug-meta">
         <span><a href="https://dev.mehadedu.com/en" target="_blank">https://dev.mehadedu.com/en</a></span>
         <span><code>test_qa06_no_5xx_responses_during_load</code></span>
-        <span>2026-12-31 05:14:22</span>
+        <span>2027-01-01 05:14:43</span>
         <span>15.01s</span>
         
         
@@ -1446,8 +1446,8 @@ E     - navigating to &quot;https://dev.mehadedu.com/en&quot;, waiting until &qu
       <div class="bug-meta">
         <span><a href="https://dev.mehadedu.com/en" target="_blank">https://dev.mehadedu.com/en</a></span>
         <span><code>test_qa06_content_type_header_present</code></span>
-        <span>2026-12-31 05:14:22</span>
-        <span>15.00s</span>
+        <span>2027-01-01 05:14:43</span>
+        <span>15.01s</span>
         
         
       </div>
@@ -1545,7 +1545,7 @@ E     - navigating to &quot;https://dev.mehadedu.com/en&quot;, waiting until &qu
       <div class="bug-meta">
         <span><a href="https://dev.mehadedu.com/en" target="_blank">https://dev.mehadedu.com/en</a></span>
         <span><code>test_qa06_no_sensitive_headers_exposed</code></span>
-        <span>2026-12-31 05:14:22</span>
+        <span>2027-01-01 05:14:43</span>
         <span>15.00s</span>
         
         
@@ -1644,7 +1644,7 @@ E     - navigating to &quot;https://dev.mehadedu.com/en&quot;, waiting until &qu
       <div class="bug-meta">
         <span><a href="https://dev.mehadedu.com/en" target="_blank">https://dev.mehadedu.com/en</a></span>
         <span><code>test_qa06_api_calls_on_load_are_reasonable</code></span>
-        <span>2026-12-31 05:14:22</span>
+        <span>2027-01-01 05:14:43</span>
         <span>15.00s</span>
         
         
@@ -1742,8 +1742,8 @@ E     - navigating to &quot;https://dev.mehadedu.com/en&quot;, waiting until &qu
       <div class="bug-meta">
         <span><a href="https://dev.mehadedu.com/en" target="_blank">https://dev.mehadedu.com/en</a></span>
         <span><code>test_qa06_find_tutors_api_returns_data</code></span>
-        <span>2026-12-31 05:14:22</span>
-        <span>15.00s</span>
+        <span>2027-01-01 05:14:43</span>
+        <span>15.01s</span>
         
         
       </div>
@@ -1836,7 +1836,7 @@ E     - navigating to &quot;https://dev.mehadedu.com/en/find-tutors&quot;, waiti
       <div class="bug-meta">
         <span><a href="https://dev.mehadedu.com/en" target="_blank">https://dev.mehadedu.com/en</a></span>
         <span><code>test_qa06_no_auth_tokens_in_url_params</code></span>
-        <span>2026-12-31 05:14:22</span>
+        <span>2027-01-01 05:14:43</span>
         <span>15.00s</span>
         
         
@@ -1934,7 +1934,7 @@ E     - navigating to &quot;https://dev.mehadedu.com/en&quot;, waiting until &qu
       <div class="bug-meta">
         <span><a href="https://dev.mehadedu.com/en" target="_blank">https://dev.mehadedu.com/en</a></span>
         <span><code>test_qa06_csp_header_present_or_meta</code></span>
-        <span>2026-12-31 05:14:22</span>
+        <span>2027-01-01 05:14:43</span>
         <span>15.00s</span>
         
         
@@ -2033,8 +2033,8 @@ E     - navigating to &quot;https://dev.mehadedu.com/en&quot;, waiting until &qu
       <div class="bug-meta">
         <span><a href="https://dev.mehadedu.com/en" target="_blank">https://dev.mehadedu.com/en</a></span>
         <span><code>test_qa06_find_tutors_no_cors_error</code></span>
-        <span>2026-12-31 05:14:22</span>
-        <span>15.01s</span>
+        <span>2027-01-01 05:14:43</span>
+        <span>15.00s</span>
         
         
       </div>
@@ -2127,7 +2127,7 @@ E     - navigating to &quot;https://dev.mehadedu.com/en/find-tutors&quot;, waiti
       <div class="bug-meta">
         <span><a href="https://dev.mehadedu.com/en" target="_blank">https://dev.mehadedu.com/en</a></span>
         <span><code>test_qa06_json_responses_are_well_formed</code></span>
-        <span>2026-12-31 05:14:22</span>
+        <span>2027-01-01 05:14:43</span>
         <span>0.00s</span>
         
         
@@ -2208,8 +2208,8 @@ E   ModuleNotFoundError: No module named 'jsonschema'</pre>
       <div class="bug-meta">
         <span><a href="https://dev.mehadedu.com/en" target="_blank">https://dev.mehadedu.com/en</a></span>
         <span><code>test_qa06_api_rejects_invalid_student_otp_without_token</code></span>
-        <span>2026-12-31 05:14:22</span>
-        <span>0.61s</span>
+        <span>2027-01-01 05:14:43</span>
+        <span>0.46s</span>
         
         
       </div>
@@ -2310,8 +2310,8 @@ tests/test_qa_comprehensive.py:112: in _qa_api_request
       <div class="bug-meta">
         <span><a href="https://dev.mehadedu.com/en" target="_blank">https://dev.mehadedu.com/en</a></span>
         <span><code>test_qa06_api_student_auth_response_has_no_secret_fields</code></span>
-        <span>2026-12-31 05:14:22</span>
-        <span>0.50s</span>
+        <span>2027-01-01 05:14:43</span>
+        <span>0.35s</span>
         
         
       </div>
@@ -2412,8 +2412,8 @@ tests/test_qa_comprehensive.py:112: in _qa_api_request
       <div class="bug-meta">
         <span><a href="https://dev.mehadedu.com/en" target="_blank">https://dev.mehadedu.com/en</a></span>
         <span><code>test_qa06_api_protected_tutor_calendar_requires_auth</code></span>
-        <span>2026-12-31 05:14:22</span>
-        <span>0.76s</span>
+        <span>2027-01-01 05:14:43</span>
+        <span>0.41s</span>
         
         
       </div>
@@ -2515,8 +2515,8 @@ tests/test_qa_comprehensive.py:112: in _qa_api_request
       <div class="bug-meta">
         <span><a href="https://dev.mehadedu.com/en" target="_blank">https://dev.mehadedu.com/en</a></span>
         <span><code>test_qa06_api_can_generate_real_tutor_slot_and_calendar_contract</code></span>
-        <span>2026-12-31 05:14:22</span>
-        <span>0.60s</span>
+        <span>2027-01-01 05:14:43</span>
+        <span>0.38s</span>
         
         
       </div>
@@ -2617,8 +2617,8 @@ tests/test_qa_comprehensive.py:112: in _qa_api_request
       <div class="bug-meta">
         <span><a href="https://dev.mehadedu.com/en" target="_blank">https://dev.mehadedu.com/en</a></span>
         <span><code>test_qa06_api_booking_checkout_rejects_invalid_payload</code></span>
-        <span>2026-12-31 05:14:22</span>
-        <span>0.50s</span>
+        <span>2027-01-01 05:14:43</span>
+        <span>0.40s</span>
         
         
       </div>
@@ -2753,8 +2753,8 @@ tests/test_qa_comprehensive.py:112: in _qa_api_request
   <div class="card" style="margin-bottom:16px">
     <div class="card-head"><h4>Run Info</h4></div>
     <dl class="run-dl">
-      <dt>Run #</dt><dd>316</dd>
-      <dt>Date</dt><dd>2026-12-31 05:14:25</dd>
+      <dt>Run #</dt><dd>317</dd>
+      <dt>Date</dt><dd>2027-01-01 05:14:45</dd>
       <dt>Target URL</dt><dd style="word-break:break-all">https://dev.mehadedu.com/en</dd>
       <dt>AI Model</dt><dd>qwen2.5-coder:7b</dd>
       <dt>Browser</dt><dd>Chromium (headless)</dd>
@@ -2803,9 +2803,9 @@ tests/test_qa_comprehensive.py:112: in _qa_api_request
     </div>
   </div>
   <div>
-    <div class="col-head">Run #316</div>
+    <div class="col-head">Run #317</div>
     <div style="font-size:12px;color:var(--ink-3);line-height:1.8">
-      2026-12-31 05:14:25<br/>
+      2027-01-01 05:14:45<br/>
       16 tests<br/>
       1 specs<br/>
       0.0% pass rate
